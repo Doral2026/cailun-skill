@@ -1,34 +1,69 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 Doral · MIT · github.com/Doral2026/Doral-video-lecture-to-qa
+# Copyright (c) 2026 Doral (多乐) · MIT · 蔡伦.skill (CaiLun)
 __author__ = "Doral"
 # -*- coding: utf-8 -*-
-# Doral / 多乐 · 阶段9 成品总检（Doral QC）
+# 蔡伦.skill (CaiLun) · 阶段9 成品全量质检（双模式 QC）
 """阶段9：成品总检（交付前必跑）。
 
 用法：
-    python3 09_qc.py --root <工作区>
+    python3 scripts/09_qc.py --root <工作区> [--mode auto|lecture|qa]
 
-检查项（任一不达标都算问题，逐条列出）：
-  1. @@ 占位符残留
-  2. 题号重复 / 跳号（重复是硬伤；跳号仅提示，可能是题目本身缺页）
-  3. 缺"答案："行、答案为空
-  4. 答案字母不在 A-D（"未能确定（…）"除外），或该选项文字为空
-  5. 【老师原话】整段缺失（只有兜底句的记为"静音题"，单独统计）
-  6. 选项未写成单行 A. B. C. D.（多行/A: 独立行都会在这里暴露）
+检查项：
+  [lecture 模式 - 转写结果/课程讲义/*.md]
+    1. @@ 占位符残留
+    2. 一句话速览缺失或为空
+    3. 章节数 > 0 且无空章节总结
+    4. 嵌入的关键帧图片路径均真实存在
+  [qa 模式 - 转写结果/老师风格解析/*.txt]
+    1. @@ 占位符残留
+    2. 题号重复
+    3. 缺"答案："行、答案为空
+    4. 答案字母不在 A-D（"未能确定（…）"除外），或该选项文字为空
+    5. 选项未写成单行 A. B. C. D.
+    6. 【老师原话】完整统计
 
-输出一行汇总 + 问题清单；有问题时 exit 1。
+任一模式发现硬伤时 exit 1。
 """
-import argparse, json, re, sys
+import argparse
+import re
+import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from common import add_root, root_of, parse_dir
+from common import add_root, add_mode, root_of, parse_dir, lecture_dir
 
 MUTE = '（本段为静音/做题画面，无语音讲解）'
-EMPTY_SUM = '（老师本题讲解较少，未展开分析）'
 
 
-def check_file(p: Path):
+def check_lecture_file(p: Path):
+    t = p.read_text(encoding='utf-8')
+    issues = []
+
+    left = re.findall(r'@@[A-Z0-9_]+@@', t)
+    if left:
+        issues.append(f'占位符残留 {len(left)} 个: {left[:3]}')
+
+    tldr_m = re.search(r'## 一句话速览.*?\n\n(.*?)\n\n## 目录', t, re.S)
+    if not tldr_m or len(tldr_m.group(1).strip()) < 10:
+        issues.append('一句话速览缺失或过短')
+
+    secs = re.findall(r'^## (\d+)\.\s+(.+)$', t, flags=re.M)
+    if not secs:
+        issues.append('未检测到任何章节')
+
+    imgs = re.findall(r'!\[[^\]]*\]\(([^)]+)\)', t)
+    missing_imgs = [img for img in imgs if not (p.parent / img).exists()]
+    if missing_imgs:
+        issues.append(f'缺失配图 {len(missing_imgs)} 张: {missing_imgs[:3]}')
+
+    empty_sums = re.findall(r'### 核心要点提炼\n\n(?=<details>|$)', t)
+    if empty_sums:
+        issues.append(f'存在 {len(empty_sums)} 个空要点提炼')
+
+    return issues, {'节数': len(secs), '配图数': len(imgs), '缺图': len(missing_imgs)}
+
+
+def check_qa_file(p: Path):
     t = p.read_text(encoding='utf-8')
     issues = []
 
@@ -36,7 +71,6 @@ def check_file(p: Path):
     if left:
         issues.append(f'占位符残留 {len(left)} 个')
 
-    # 按 Q 切块
     blocks = re.split(r'^Q(\d+)', t, flags=re.M)
     qnos, pairs = [], []
     for i in range(1, len(blocks), 2):
@@ -73,21 +107,15 @@ def check_file(p: Path):
         if om:
             for m2 in re.finditer(r'([A-D])[\.:：]\s*([^A-D]*?)(?=\s{2,}[A-D][\.:：]|$)', om.group(1)):
                 vmap[m2.group(1)] = m2.group(2).strip()
-        # 四个选项全空且答案注明"图形选项"等 -> 判断推理图形题，不算问题
         graphic = (vmap and not any(vmap.values())) or '图形' in a
         if letter in vmap and not vmap[letter] and not graphic:
             n_emptyopt += 1
             issues.append(f'Q{n} 答案选中的 {letter} 选项为空')
-
-        # 选项必须写在同一行（分隔符允许 A. / A: / A：）
         if om and not all(re.search(rf'{L}[\.:：]', om.group(1)) for L in 'BCD'):
             issues.append(f'Q{n} 选项疑似未写成单行四选项')
-
         said = re.search(r'【老师原话】\n(.*?)\n\n', body, re.S)
         if not said or MUTE in said.group(1):
             n_mute += 1
-        if EMPTY_SUM in body:
-            pass
 
     return issues, {'题数': len(qnos), '有答案': n_ans, '未确定': n_undet,
                     '静音题': n_mute, '选中项为空': n_emptyopt}
@@ -96,36 +124,56 @@ def check_file(p: Path):
 def main():
     ap = argparse.ArgumentParser()
     add_root(ap)
+    add_mode(ap, default='auto')
     args = ap.parse_args()
 
     r = root_of(args)
-    od = parse_dir(r)
-    files = sorted(od.glob('*.txt'))
-    if not files:
+    any_checked = False
+    has_bad = False
+
+    if args.mode in ('auto', 'lecture') and lecture_dir(r).exists():
+        files = sorted(p for p in lecture_dir(r).glob('*.md') if not p.name.startswith('00_'))
+        if files:
+            any_checked = True
+            tot = {'节数': 0, '配图数': 0, '缺图': 0}
+            bad = []
+            for f in files:
+                issues, st = check_lecture_file(f)
+                for k in tot:
+                    tot[k] += st.get(k, 0)
+                if issues:
+                    bad.append((f.name, issues))
+            print(f"[lecture] 成品 {len(files)} 份 | 章节 {tot['节数']} | 嵌入关键帧 {tot['配图数']} | 缺图 {tot['缺图']}")
+            if bad:
+                has_bad = True
+                for name, issues in bad[:30]:
+                    print(f'  FAIL {name[:52]}: ' + '; '.join(issues))
+
+    if args.mode in ('auto', 'qa') and parse_dir(r).exists():
+        files = sorted(parse_dir(r).glob('*.txt'))
+        if files:
+            any_checked = True
+            tot = {'题数': 0, '有答案': 0, '未确定': 0, '静音题': 0, '选中项为空': 0}
+            bad = []
+            for f in files:
+                issues, st = check_qa_file(f)
+                for k in tot:
+                    tot[k] += st.get(k, 0)
+                if issues:
+                    bad.append((f.name, issues))
+            print(f"[qa] 成品 {len(files)} 份 | 题数 {tot['题数']} | 有答案 {tot['有答案']} "
+                  f"| 未确定 {tot['未确定']} ({tot['未确定']*100//max(tot['题数'],1)}%) "
+                  f"| 静音题 {tot['静音题']} | 选中项为空 {tot['选中项为空']}")
+            if bad:
+                has_bad = True
+                for name, issues in bad[:30]:
+                    print(f'  FAIL {name[:52]}: ' + '; '.join(issues))
+
+    if not any_checked:
         sys.exit('没有成品可检')
-
-    tot = {'题数': 0, '有答案': 0, '未确定': 0, '静音题': 0, '选中项为空': 0}
-    bad = []
-    for f in files:
-        issues, st = check_file(f)
-        for k in tot:
-            tot[k] += st.get(k, 0)
-        if issues:
-            bad.append((f.name, issues))
-
-    print(f"成品 {len(files)} 份 | 题数 {tot['题数']} | 有答案 {tot['有答案']} "
-          f"| 未确定 {tot['未确定']} ({tot['未确定']*100//max(tot['题数'],1)}%) "
-          f"| 静音题 {tot['静音题']} | 选中项为空 {tot['选中项为空']}")
-    if bad:
-        print(f"\n有问题的成品 {len(bad)} 份：")
-        for name, issues in bad[:40]:
-            print(f"  {name[:52]}")
-            for i in issues[:5]:
-                print(f"     - {i}")
-        if len(bad) > 40:
-            print(f"  ……另有 {len(bad)-40} 份")
+    if has_bad:
         sys.exit(1)
-    print("\n全部通过。（Doral / 多乐 QC v1）")
+    print('\n全部通过。（蔡伦.skill · CaiLun QC v2）')
 
 
 if __name__ == '__main__':

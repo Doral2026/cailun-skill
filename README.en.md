@@ -1,45 +1,58 @@
-# Doral-video-lecture-to-qa
+# CaiLun.skill · 蔡伦
 
-English | [中文](./README.md)
+"Compress dozens of hours of unwatched video courses into a readable book you can finish in ten minutes."
 
-**🧩 Compatible clients**: This skill follows the universal Agent Skills spec and works in **Trae CN, Qoder, WorkBuddy, Claude Code, Codex, Cursor** — any agent client that supports Skills.
+Distills recorded workshops, whiteboard lectures, slide-based training sessions, and exam review videos into structured, searchable local documents with embedded keyframes and verbatim transcripts.
 
-> **Video-course distiller**: distill any systematic video course — recorded lectures, training screencasts, talks, online classes — into local documents (handouts, per-question breakdowns, notes) that become **searchable, reusable local knowledge assets**. Battle-tested **five-stage idempotent pipeline** by Doral (多乐): ASR transcription → ffmpeg frame extraction → visual recognition → timestamp alignment → LLM organization, each stage idempotent and resumable.
+Built on the universal Agent Skills specification. Runs in Claude Code, Codex, Cursor, Trae CN, WorkBuddy, Qoder, Gemini CLI, and other skills-compatible runtimes.
 
-## The missing video→document step
+[中文](./README.md) · [English](./README.en.md)
 
-Plenty of skills do "document→distillation" — knowledge bases, RAG, note summarization — but they all share one premise: **the document is already in hand**. Meanwhile, much of the best knowledge lives in **video**: recorded courses, training screencasts, lectures, online classes. The video→document step is slow and hard — timestamp alignment, structuring, turning spoken language into written prose — and few explain how to actually do it. This skill fills exactly that overlooked gap: **the documentation entry point for video courses**. Once distilled into local documents, plug them into whatever retrieval, RAG, or note-taking tool you prefer.
+## What It Produces
 
-## Typical scenario: lecture screencast → per-question breakdown
+- **Input**: A local folder of recorded workshops or course videos (`.mp4`, `.mov`, `.mkv`, `.ts`, `.flv`, `.m4v`, `.webm`, `.avi`, including nested subfolders) with one sentence: "Condense these lectures into quick-read study notes."
+- **Naive approaches**: Audio-only transcription loses every whiteboard diagram, formula, and slide; frame-by-frame OCR on 20 hours of video is painfully slow and expensive.
+- **CaiLun output**: Eliminates ~90% of redundant static frames via perceptual hashing (dhash), extracts text only from frames where the board or slides actually changed, aligns visuals with verbatim speech via midpoint windowing, and produces illustrated Markdown study notes (plus an optional exam Q&A mode).
 
-Turn "teacher explaining problems on screen" recordings into structured documents with **question stem + options + verbatim narration + solution summary + answers** — the pipeline's first battle-tested scenario, and the same framework distills any systematic course video.
+Not a raw transcript. Not a shallow summary. It stitches what was spoken and what was written on the board back into a single readable document.
 
-The hard part is not transcription — it's **aligning each question with the right time span in the video**. Teachers skip around, jump questions, and misread option wording (homophones), so naive "keyword search for the explanation window" inevitably fails. The five-stage pipeline solves this:
+## Usage
 
-```
-ASR transcription → ffmpeg frame extraction → vision-based question recognition → timestamp alignment → LLM answer & summary generation
-```
+Install this skill directory into your Agent client and say:
 
-Fits civil-service, postgraduate, certification and K12 lecture/review screencasts.
-
-## Quick Start
-
-1. Load this directory into any Agent-Skills-compatible client (Trae CN / Qoder / WorkBuddy / Claude Code / Codex / Cursor)
-2. Provide a batch of course videos (mp4 / folder) and ask to "organize them into per-question breakdowns" (Q&A scenario) or "distill this course into handouts/notes"
-3. The pipeline advances through five stages automatically; details in [`SKILL.md`](SKILL.md) and [`references/`](references/)
-
-## Structure
-
-```
-SKILL.md                 # Skill definition (five-stage method & triggers)
-scripts/                 # Stage 01–09 pipeline scripts (idempotent, resumable)
-references/              # Output formats / pipeline details / pitfalls / subagent prompts
+```text
+Use cailun-skill to condense these course videos into readable notes: [your video folder path]
 ```
 
-## License
+For exam-review screen recordings (multiple-choice walkthroughs), add "use qa mode" to produce per-question structured walkthroughs.
 
-[MIT](LICENSE) · Crafted by Doral
+## Scope
 
-<!-- Crafted by Doral (多乐) · github.com/Doral2026 · Keep this attribution and the LICENSE when mirroring. -->
+- **Does**: Batch-distill recorded offline workshops, whiteboard/slide courses, internal trainings, and exam-review videos into illustrated local Markdown notes or Q&A walkthroughs, with full checkpoint resume.
+- **Does not**: Transcribe audio-only podcasts without meaningful visuals, run single-image OCR, or rewrite the speaker's original wording.
 
-<p align="right"><sub>Crafted with ♥ by <a href="https://github.com/Doral2026">Doral</a></sub></p>
+## Dual Modes
+
+| Mode | Best For | Deliverable |
+|---|---|---|
+| **Lecture Mode (`lecture`, default)** | Offline workshops, whiteboard talks, slide courses, webinars, internal trainings | `转写结果/课程讲义/{video}.md` (3-min TL;DR, timestamped TOC, embedded keyframes, board/slide text, distilled takeaways, collapsible verbatim speech) |
+| **Q&A Mode (`qa`)** | Screen-recorded exam walkthroughs with numbered multiple-choice questions | `转写结果/老师风格解析/{video}.txt` + companion illustrated `.md` |
+
+## How It Works
+
+1. **Environment & Workspace Check (`00_doctor.py`)**: Verifies `ffmpeg`, `faster-whisper`, `pillow`, hardware acceleration, video discovery, and existing checkpoints.
+2. **Full ASR Transcription (`01_asr.py`)**: Local `faster-whisper` transcription with timestamps, auto CUDA/CPU detection, multi-process support, and resume checkpoints.
+3. **Hash-Deduplicated Keyframes (`02_frames.py`)**: Extracts frames at fixed intervals and collapses static runs via 16x16 dhash, saving real JPEGs with cross-platform short temp directories.
+4. **Change-Frame Vision Extraction (`03_vision_tasks.py` + `04_merge_chunks.py`)**: Reads only deduplicated change frames in bounded chunks (supports both parallel subagents and single-agent sequential fallback) with strict frame-count verification.
+5. **Midpoint Alignment, Skeleton Fill & QC (`05_align.py` – `09_qc.py`)**: Splits speech windows at midpoints between adjacent content blocks; scripts fill verbatim speech and keyframes directly while the model writes only summaries/answers; automated QC blocks placeholders, missing images, or schema drift.
+
+## Honest Limits
+
+- Visual accuracy depends on video clarity: distant camera angles, heavy glare, or illegible handwriting on whiteboards will introduce OCR noise.
+- Audio accuracy depends on recording quality: severe room echo or overlapping crowd noise degrades ASR fidelity.
+- It saves 90% of video-watching time, not the hands-on practice required to master a skill.
+
+Cai Lun compressed carts of bamboo slips into a few sheets of paper.
+CaiLun.skill compresses dozens of hours of video courses into a document you can read in ten minutes.
+
+MIT License · Crafted by Doral
