@@ -56,3 +56,13 @@ Cai Lun compressed carts of bamboo slips into a few sheets of paper.
 CaiLun.skill compresses dozens of hours of video courses into a document you can read in ten minutes.
 
 MIT License · Crafted by Doral
+
+## About the Author
+
+**Doral (`多乐Doral`)** — builds practical AI agent workbenches, RAG knowledge bases, business ledgers and reusable Agent Skills for office teams and business owners.
+
+- GitHub: [https://github.com/Doral2026](https://github.com/Doral2026)
+- WeChat: `DORAL2026`
+
+---
+

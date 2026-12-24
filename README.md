@@ -56,3 +56,13 @@
 蔡伦.skill 把几十小时视频课压成十分钟能看完的文档。
 
 MIT License · Crafted by Doral（多乐）
+
+## 关于作者
+
+**多乐Doral** — 专注为办公人群与企业老板打造顺手的 AI 智能体工作台、RAG 知识库、业务台账与实用 Agent Skills。
+
+- GitHub：[https://github.com/Doral2026](https://github.com/Doral2026)
+- 微信：`DORAL2026`
+
+---
+
