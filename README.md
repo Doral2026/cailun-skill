@@ -1,5 +1,7 @@
 # 蔡伦.skill · CaiLun
 
+**Distill hour-long course videos into searchable notes & docs — ASR, frame OCR, time alignment, LLM.**
+
 「把几十小时没空看的视频课，压成十分钟能读完的书。」
 
 将线下分享录屏、黑板板书课、PPT 干货课、内部培训与系列网课，通过**本地 ASR 语音转写 + 哈希去重抓变化帧 + 时间中点对齐**，蒸馏为带关键帧原图的速读讲义与**双击浏览器就能打开的离线 HTML 电子书**。
@@ -90,4 +92,3 @@ MIT License · Crafted by Doral（多乐）
 - 微信：`DORAL2026`
 
 ---
-
