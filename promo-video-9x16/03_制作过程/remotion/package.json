@@ -1,0 +1,14 @@
+{
+  "name": "cailun-promo-9x16",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "render": "remotion render src/index.ts CailunPromo9x16"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.515",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "remotion": "4.0.515"
+  }
+}

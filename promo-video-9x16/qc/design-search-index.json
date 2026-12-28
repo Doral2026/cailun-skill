@@ -1,0 +1,69 @@
+{
+  "version": {
+    "fred": "2d8141c738dcfcd6e2ad59f0d8bab3f6301ea50d869d8db516636251ea5c2a2a",
+    "local": "1986b27d6a74d018af40c05a73d830ccdc9d7521d107c5a511ff8d527cd33a86",
+    "grade": "418e5e262f20698c7ccf9e6c0209f1a7c58a9de8653afe3aed6f1e8d8fb15afb"
+  },
+  "scenes": {
+    "S01": [
+      {
+        "path": "qc/design-searches/51da7e846de4ffbcf9551b10385c0b86cf3a3312a56fa73647dd8cb104f36846.json",
+        "sha256": "76ba0be2878c4c80a409a52e72841f3eb23f9b34e67c402e6b7e401cece6b83b"
+      },
+      {
+        "path": "qc/design-searches/782d9b8d890ad1029c7c129afe9d627ef2d7f58004563305422c010f1d865b0e.json",
+        "sha256": "8001067c0f1429638bb98f1e855699946643549a657ec7917f51450913f18e83"
+      }
+    ],
+    "S02": [
+      {
+        "path": "qc/design-searches/fd058814b816f8c4427364df0c56c431b9c388c1437f986b6a1dc0696014d496.json",
+        "sha256": "9a1f7d40e44cddefaa7c263099aae48f8ec6e1ae3b3e851264cfac3d1534a256"
+      },
+      {
+        "path": "qc/design-searches/7db2ea21a6b0f67815bd1bf8143904600474d8c1fc8303af69a6e49d8cda0dfd.json",
+        "sha256": "51272c83e4b267cba6250ee3d000d92d316485648bce1c1715923bc25d81a9ea"
+      }
+    ],
+    "S03": [
+      {
+        "path": "qc/design-searches/d74dd8477f8346b61e0b1c049d28ce392144afe5f5dcf7028a890d687031af59.json",
+        "sha256": "cc37809502e2be353669bbb1ef9a85607e3cc08deff7375eee654aedfed52aae"
+      },
+      {
+        "path": "qc/design-searches/d00d29988fb2c2469c3c692e2be9b81ef0f44973b385bffd7a36137dccfb67a0.json",
+        "sha256": "bdbcefd0cb68ba2750d05012dfa2ade1648bf0d03edb149805cdd0ebfb857182"
+      }
+    ],
+    "S04": [
+      {
+        "path": "qc/design-searches/e8cb8bde6968fea8f8445ae2d6e031dcb51e4896eefe9e96b6c675d5e9f020fa.json",
+        "sha256": "c9e740fc2c0f8baff53bdbb68048f9a2f946c64f14fa3cfc9aff09ef54de0974"
+      },
+      {
+        "path": "qc/design-searches/9ba46550f70ef91fe02520aa953678359486e1528dd908cc236d41f053cfde33.json",
+        "sha256": "a188b6d888c8b9506c59bc8d7cba8e579ae40ab6cbfd5dccb9c75dfdd08b5eab"
+      }
+    ],
+    "S05": [
+      {
+        "path": "qc/design-searches/743d2f72b42bfac291579f0f832bd2bce36a6acaaeca44decc3b508ad706d393.json",
+        "sha256": "f66b04e6a83f92b94a5f89f214faacc067b97f0b242d4a2a56edad31c14b25cf"
+      },
+      {
+        "path": "qc/design-searches/c2f8bea4d397cec40a9de1f79b3fac6c95dc33b0e48ace5020c44c6dbf6a3801.json",
+        "sha256": "4182fb740ebbe5e024a1eeecbbbb612bf3ac28c5ab70a3caa70ec2f2e69c840b"
+      }
+    ],
+    "S06": [
+      {
+        "path": "qc/design-searches/f2171188f3878e524a39e4ba18e12d4f5dce0af0b9a124c7674d0759aaf1b7eb.json",
+        "sha256": "36355f65cab5807e277ab807bef14c2fa3d29c19d531e6d90e8186602fb300c8"
+      },
+      {
+        "path": "qc/design-searches/c4e6b3359ab51a23c9bfff3e2a20adfbc071ea2faf129ae61adf8e67b87cd0c3.json",
+        "sha256": "ba85d5377eeed7723a15005a4984fcc825ab75dfd1740ddb550ba4f7fe98f515"
+      }
+    ]
+  }
+}

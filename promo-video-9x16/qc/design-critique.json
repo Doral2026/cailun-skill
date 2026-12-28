@@ -1,0 +1,321 @@
+{
+  "firstPassSha256": "23775082b185b8cddbfa0d31350328678adcf0f157ec661a34ae963f0036b55e",
+  "scenes": [
+    {
+      "scene": "S01",
+      "broll": {
+        "decision": "revise",
+        "challenge": "初稿让视频堆积与 Token 下跌挤在同一静态画面，缺少「买完没打开」到「传给 AI 吸干额度」的两拍因果转折。",
+        "alternative": "拆成两拍：先演带时长与未看红点的课程视频卡在硬盘夹堆积，再演推入云端 AI 触发宽幅 Token 槽骤降至红区告警。",
+        "reason": "两拍因果更契合前 3 秒钩子与口播递进，静音观看也能立刻读懂为什么不能直接把视频丢给 AI。",
+        "final": "两拍痛点反差演出因果：第一拍上半区出现 4 张带时长标签（3h42m、5h10m 等）的未读课程视频卡堆积在「硬盘课程夹」内并覆未看红点；第二拍视频卡直接涌入云端 AI 入口，下区宽幅 Token 额度槽从 100% 剧烈下跌至红区告警（示意标注），静音即可一眼看清「吃灰视频 → 直接喂 AI → 额度吸干」因果。"
+      },
+      "motion": {
+        "decision": "revise",
+        "challenge": "初稿在 9:16 竖屏把 Token 计量条放在右侧，会严重挤压视频卡片与数字宽度，竖屏小字难以辨认。",
+        "alternative": "改为竖屏上下主次结构：顶留 26% 呼吸区、中区演视频堆积推入、下区避开字幕安全区横置宽幅额度槽并做外框→液面骤降→红标滞后 3 帧弹出。",
+        "reason": "原生竖版上下分区能保证手机端字号与计量条视觉冲击力，同时留足底部字幕安全区。",
+        "final": "9:16 竖屏采用上下主次排版：顶部留 26% 普鲁士蓝柔光呼吸区，中区 42% 演视频卡片按 60ms 错峰入堆并推向云端入口，下区（避开底部 22% 字幕安全区）横置宽幅 Token 额度槽；外框先绘出、液面按加速急停曲线骤降、告警红标滞后 3 帧弹出，全程画布构图稳定不整屏晃动。"
+      },
+      "routing": {
+        "mode": "mixed",
+        "final": "采用 mixed 混合路由：背景层复用本地原生 9:16 普鲁士蓝演播厅字墙 local:mf-doral-perspective-text-wall（低饱和定制 CAILUN 滚动底景）；前景「未读视频堆积→云端 AI→Token 骤降告警」因候选组件语义或方向不完全匹配，按 9:16 竖屏自制分层解释动画。",
+        "reason": "本地 mf-doral-perspective-text-wall 原生支持 9:16 普鲁士蓝聚光底景，直接复用；Fred T20b 会提前剧透结果、本地 ruler-progress 为正向推进与骤降相反，故前景自制。",
+        "selected": [
+          "local:mf-doral-perspective-text-wall"
+        ],
+        "considered": [
+          {
+            "library": "fred",
+            "id": "fred-wave2-42-t20b",
+            "fit": "no-fit",
+            "reason": "T20b-PainContrast.tsx 为横版「旧痛点一刀切轻松结果」，S01 尚未揭示轻松结果，直接套用会提前剧透且比例失衡。",
+            "reference": {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/components/T20b-PainContrast.tsx",
+              "sha256": "69b788aa2abceb35c103e4626a304a0b061faa5be48091e1f2e1097f31619852"
+            }
+          },
+          {
+            "library": "local",
+            "id": "vm-ruler-progress",
+            "fit": "no-fit",
+            "reason": "DemoMotionScene.jsx 为正向刻度尺推进动画，与 Token 额度从满格急坠红区告警的负向消耗语义相反。",
+            "reference": {
+              "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/VibeMotion官方源码/ruler-progress-animator/shared/features/demoMotion/scenes/DemoMotionScene.jsx",
+              "sha256": "51e9859f2976323edb57c8dd91117026b9f74d7271870f7a5c28e5f7545ed9cc"
+            }
+          },
+          {
+            "library": "local",
+            "id": "mf-doral-perspective-text-wall",
+            "fit": "fit",
+            "reason": "engine.js 原生支持 9:16 五画幅与普鲁士蓝 #0F4872/#021628/#20567E 演播厅聚光，可直接做全片统一低饱和底景。",
+            "reference": {
+              "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/MotionFace-DORAL透视滚动文字墙-复刻组件/engine.js",
+              "sha256": "1c981516f91fef99f419eb0ca18d8c2a90b9bc8bac34971ecf86f98baee7cc55"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "scene": "S02",
+      "broll": {
+        "decision": "revise",
+        "challenge": "初稿用抽象方块表达云端烧 Token，没有把「逐帧看画面 + 听长音频」为什么昂贵的可见物理负载演出来。",
+        "alternative": "在上半区明确绘出密集视频胶片帧与长音频波形涌入云端触发计费跳表，再把四个具象重活剥离落入下半区本地盒并让云端负载清空。",
+        "reason": "把抽象的 Token 消耗具象成胶片帧流与长波形流，观众无需懂技术也能秒懂本地挂跑省钱的底层逻辑。",
+        "final": "上下分屏演出「算力职责切分」机制：上半区呈现云端大模型逐帧吞入密集视频胶片帧与长音频波形、右侧 Token 计费快跳（示意标注）；随后暖卡其分界线展开，把语音转写、抽画面、砍重复帧、对齐时间轴 4 个带图标的任务模块拉落至下半区「本地电脑挂跑 · 0 Token」框内稳定运转，云端负载同步清空。"
+      },
+      "motion": {
+        "decision": "revise",
+        "challenge": "初稿让四个模块一次性同时脱离，缺少云端过载与逐项减负的因果联动节拍。",
+        "alternative": "先演 1.2s 云端过载跳表，再绘卡其分界线，四模块按 90ms 错峰逐个下沉且每落定一项就让上方云端负载条同步降格，末留 0.8s 停读。",
+        "reason": "因果联动让「移到本地 = 立刻降负」在视觉上形成可验证的闭环。",
+        "final": "第一拍上半区胶片帧与音频波形匀速涌入云端并触发计费跳表（约 1.2s）；第二拍卡其分界线自左向右 stroke 绘制完成（0.35s），四个任务模块按 90ms 错峰从云端解耦下沉至下半区本地盒内，每落定一项上方云端负载条同步降格；全部落定后留 0.8s 停读确认本地 0 Token 分工。"
+      },
+      "routing": {
+        "mode": "mixed",
+        "final": "采用 mixed 混合路由：复用本地原生 9:16 上下分屏骨架 local:rc-split-screen 承担「云端硬扛 vs 本地 0 Token」上下对照结构，内部叠加自制视频胶片帧、音频波形与四模块解耦下沉动画。",
+        "reason": "本地 rc-split-screen 已完成原生 9:16 竖屏分屏适配，可作上下分工骨架；Fred T05h 讲版本同步、T05b2 会把旧步骤收叠隐藏，均不符本地四模块可见运行需求。",
+        "selected": [
+          "local:rc-split-screen"
+        ],
+        "considered": [
+          {
+            "library": "fred",
+            "id": "fred-wave3-40-t05h",
+            "fit": "no-fit",
+            "reason": "T05h-SyncVsCopy.tsx 表达「同源更新→拷贝滞后 vs 同步跟进」，语义为数据同步而非云端/本地算力分工。",
+            "reference": {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/components/T05h-SyncVsCopy.tsx",
+              "sha256": "2e1db173f80f70a7d9b002a10b0bfaeaf2b5508ca99e2d64dff1cf3276145b73"
+            }
+          },
+          {
+            "library": "fred",
+            "id": "fred-wave2-fix5-t05b2",
+            "fit": "no-fit",
+            "reason": "T05b2-BeforeNow.tsx 会把多步收成一叠退后由一句话接管，但 S02 需要让本地四个重活清晰可见地运行。",
+            "reference": {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/member-components/fred-wave2-fix5-20261012/fred-wave2-fix5-20261012/src/components/T05b2-BeforeNow.tsx",
+              "sha256": "185f36018d74110341d4e159efebd5f8d23a4b46f209e10fad9d5b3ca3babc73"
+            }
+          },
+          {
+            "library": "local",
+            "id": "rc-split-screen",
+            "fit": "fit",
+            "reason": "SplitScreen.tsx 具备 9:16 竖版上下分屏布局与平滑分割过渡，适合作为云端 vs 本地职责切分容器。",
+            "reference": {
+              "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/官方模板横竖画幅适配-RenderComp/SplitScreen.tsx",
+              "sha256": "5d4c6ccbaca85ba9be419b3a89d23b217290ec09e4e18b50897ef14c38a06041"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "scene": "S03",
+      "broll": {
+        "decision": "revise",
+        "challenge": "初稿遗漏了口播前半句「高精度本地转写 / 现成字幕 0.1 秒秒导」，且仅画单条时间轴难以呈现老师走动遮挡过滤。",
+        "alternative": "升级为三阶竖向流水线：顶段补齐本地转写与 0.1s 秒导双轨入口，中段 5×2 帧矩阵直观区分静态重复帧、遮挡帧与黑板变化帧，底段汇聚至 AI 节点。",
+        "reason": "完整覆盖口播每个技术卖点，同时让 90% 废帧拦截在静音状态下也具备极强视觉说服力。",
+        "final": "9:16 竖向三阶流水线演出完整过滤因果：顶段「课程文件夹」进入双轨入口（左轨 faster-whisper 本地转写 / 右轨现成 .srt 0.1s 秒导打勾）；中段 5×2 视频缩略帧矩阵经 dhash 扫描，8 张静态重复帧与 1 张老师走动遮挡帧被拦下推到侧边淡出（标注「砍掉 ~90% 废帧」），仅放行 2 张黑板/PPT 真正变化的高清帧；底段极简进入「AI 识字与提炼要点」节点。"
+      },
+      "motion": {
+        "decision": "revise",
+        "challenge": "初稿在 9:16 竖屏里横排 10 张缩略图，单张宽度不足 80px，观众根本看不清黑板是否变化或是否有老师遮挡。",
+        "alternative": "改为竖屏双行 5×2 缩略帧矩阵配合纵向扫描光带，废帧标灰叉右滑退场，保留的 2 帧居中放大聚拢连向底部 AI 节点。",
+        "reason": "5×2 矩阵大幅提升单帧可读性，纵向扫帧与横向剔除的运动方向正交，视觉层次干净利落。",
+        "final": "顶部「蔡伦.skill」卡其主标与双轨入口先轻柔亮起汇合（0.6s）；中段 5×2 缩略帧矩阵按 40ms 错峰展开，卡其色 dhash 扫描光带纵向匀速扫过，重复帧与遮挡帧先标灰叉再向右侧滑出退场，放行的 2 张清晰变化帧居中放大聚拢（spring 缓动）并沿单条卡其连线汇入底部 AI 节点。"
+      },
+      "routing": {
+        "mode": "mixed",
+        "final": "采用 mixed 混合路由：复用 Fred 上传前拦截组件 fred:fred-wave3-40-t09k 的过滤拦下动作节奏与音效结构（适配 9:16 竖向 5×2 矩阵），结合本地原生 9:16 语义流程骨架 local:doral-semantic-kinetic-grammar 串联三阶步骤。",
+        "reason": "Fred T09k 原生就是「上传前拦下多余文件、只放行目标项」，本地 doral-semantic-kinetic-grammar 原生支持 9:16 流程步骤沉降，两者组合最贴合三阶过滤流水线。",
+        "selected": [
+          "fred:fred-wave3-40-t09k",
+          "local:doral-semantic-kinetic-grammar"
+        ],
+        "considered": [
+          {
+            "library": "fred",
+            "id": "fred-wave3-40-t09k",
+            "fit": "fit",
+            "reason": "T09k-FileFilter.tsx 核心动作「待上传列表→拦截无关项→仅放行目标项」与本地砍掉 90% 废帧再送 AI 高度同构。",
+            "reference": {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/components/T09k-FileFilter.tsx",
+              "sha256": "efdf6f43184f7d6576088cf09f96bf20b5695347cd12f831188977a134134245"
+            }
+          },
+          {
+            "library": "local",
+            "id": "doral-semantic-kinetic-grammar",
+            "fit": "fit",
+            "reason": "Doral-语义动效实验室 Components.tsx 原生支持 9:16 竖版且遵循 Doral 语义步骤沉降语法，适合顶部三阶流程骨架。",
+            "reference": {
+              "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-语义动效实验室-候选组件/src/Components.tsx",
+              "sha256": "1b9911763f6b38199c8fceea17de2171b5576a4ef7fddb1139c1f7f82e482271"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "scene": "S04",
+      "broll": {
+        "decision": "revise",
+        "challenge": "初稿没有清晰划定对照卡与真实 HTML 电子书截图的接力边界，容易导致真实成品证据停读不足。",
+        "alternative": "改为明确的两段式接力：先同尺度上下对照演「缺公式 vs 时间中点缝合」，再切全宽真实离线 HTML 电子书截图（保留浏览器原色）演目录、灯箱放大与全课总览。",
+        "reason": "先建立痛点反差再给足真实产物证据时间，让观众一眼相信离线 HTML 电子书的真实可读性。",
+        "final": "两段式证据接力：前半段用同尺度上下对照卡演「仅语音转写（公式与黑板空白残缺）vs 蔡伦时间中点缝合（黑板高清原图 + 画面 OCR 原文 + 老师逐字原话锁扣对齐）」；后半段平滑切换至真实浏览器渲染的离线 HTML 电子书真实截图（保留原色不染色），依次展示左侧目录、光标点击黑板缩略图弹出灯箱放大看清小字，以及多集汇总 `00_全课速通总览.html` 卡片。"
+      },
+      "motion": {
+        "decision": "revise",
+        "challenge": "初稿允许对照卡片左右并排，在 9:16 竖屏会导致黑板公式与逐字原话过小，且缺少光标点击到灯箱放大的具体时长节拍。",
+        "alternative": "锁死上下同尺度对照卡，细化光标移动 0.45s → 点击涟漪 0.15s → 灯箱放大停读 1.2s 的精确交互节拍。",
+        "reason": "竖屏上下对照保证公式小字清晰，完整点击节拍还原真实浏览器的离线阅读手感。",
+        "final": "前半段上下对照卡按 80ms 错峰落位，时间中点卡其对齐线横向穿针将语音段与黑板帧扣合；随后对照卡上推退场，真实 HTML 电子书视窗居中展开，光标匀速移至黑板图（0.45s）→ 点击涟漪（0.15s）→ 灯箱大图居中放大停读 1.2s，末拍右上角轻弹出 `00_全课速通总览.html` 汇总徽标。"
+      },
+      "routing": {
+        "mode": "mixed",
+        "final": "采用 mixed 混合路由：前半段复用本地原生 9:16 竖屏对照组件 local:mf-shot-compare 演纯语音 vs 图文缝合；后半段复用 Fred 光标路径聚焦组件 fred:fred-native-t09a 驱动真实离线 HTML 电子书截图上的点击与灯箱放大特写。",
+        "reason": "本地 mf-shot-compare 原生支持 portrait 540×960 竖屏对照，Fred T09a 原生具备镜头跟随光标点击聚焦逻辑，两者衔接真实 HTML 电子书截图最稳。",
+        "selected": [
+          "fred:fred-native-t09a",
+          "local:mf-shot-compare"
+        ],
+        "considered": [
+          {
+            "library": "fred",
+            "id": "fred-native-t09a",
+            "fit": "fit",
+            "reason": "T09a-ClickPath.tsx 内置 ClickTarget 光标路径与镜头推进聚焦，完美驱动离线 HTML 电子书黑板图点击与灯箱放大。",
+            "reference": {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/member-components/fred-native-16-20261012/fred-native-16-20261012/src/components/T09a-ClickPath.tsx",
+              "sha256": "268f37d6d5d906495f9029717e4ef3a8da1783c804b1dfd0e18c280b00defaa7"
+            }
+          },
+          {
+            "library": "local",
+            "id": "mf-shot-compare",
+            "fit": "fit",
+            "reason": "compare/engine.js 原生检测 portrait 画幅并重排 540×960 竖版对照，适合前半段纯语音 vs 蔡伦缝合对比。",
+            "reference": {
+              "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/MotionFace-知识口播独立镜头-横竖适配B/compare/engine.js",
+              "sha256": "87f94c88341fc3970f5e4eeeaa69c18daf40e7b5e53f5625e77377a31aa342a8"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "scene": "S05",
+      "broll": {
+        "decision": "revise",
+        "challenge": "初稿把多集试点队列与双模式切换同时摆在上下半屏，观众视线分散且单区空间变小。",
+        "alternative": "改为中心视窗连续两幕交接：前半幕聚焦 6 集队列最短集试点确认放行，后半幕收束展开模式下拉切换 lecture → qa 与逐题解析卡预览。",
+        "reason": "单焦点连续交接与口播两句话严格对齐，防返工机制和双模式实用性各自都有完整展示空间。",
+        "final": "同一中心视窗内连续两幕交接：第一幕展示 6 集课程待处理队列，系统自动高亮最短 1 集（如 02_核心概念 12min）先跑样稿并弹出「✓ 样稿通过 → 放行全量」防返工确认；第二幕确认卡收束，展开模式选择器由「通用课程讲义（lecture）」切换至「讲题刷题解析（qa）」，下方预览卡实时切变为「题干 + 选项 + 老师原话 + 答案」结构。"
+      },
+      "motion": {
+        "decision": "revise",
+        "challenge": "初稿未明确最短一集如何视觉脱颖而出，也未写清模式切换器的展开、光标点选与收起节拍。",
+        "alternative": "最短集先上浮 8px 加暖卡其描边跑出 ✓，再触发其余 5 集依次勾选计数；随后下拉展开→光标选 qa→收起改写标签→四块解析错峰刷新。",
+        "reason": "精确的部件级微动作让自动化试点与模式切换显得真实可信，不会像硬切 PPT。",
+        "final": "第一幕 6 行队列按 50ms 错峰列出，最短一集上浮 8px 点亮卡其描边，跑完弹出「✓」后其余 5 集自上而下依次勾选入队并跳动计数；第二幕顶部下拉选择器展开选项列表，光标移至「讲题模式 qa」点击收起并改写原位标签，下方预览卡内题干/选项/原话/答案 4 块按 60ms 错峰刷新。"
+      },
+      "routing": {
+        "mode": "reuse",
+        "final": "采用 reuse 复用路由：第一幕直接复用 Fred 批量队列组件 fred:fred-wave2-42-t09f（最短集试点确认后逐项勾选入队与计数跳动）；第二幕直接复用 Fred 下拉选择器组件 fred:fred-recording-8-t09v（展开选项→光标点选 qa→标签改写与下方卡片切换），均按 9:16 竖屏重排比例。",
+        "reason": "Fred T09f 批量入队与 T09v 下拉切换原生覆盖 S05 两幕精确交互；本地 mf-space-slide 为 3D 透视整屏横移，反而削弱精准 UI 队列与选择器细节。",
+        "selected": [
+          "fred:fred-wave2-42-t09f",
+          "fred:fred-recording-8-t09v"
+        ],
+        "considered": [
+          {
+            "library": "fred",
+            "id": "fred-wave2-42-t09f",
+            "fit": "fit",
+            "reason": "T09f-BatchQueue.tsx 原生实现光标点击、逐项勾选入队与计数跳动，高度契合试点确认后批量放行。",
+            "reference": {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/components/T09f-BatchQueue.tsx",
+              "sha256": "61d28d3abc72abdc595d28d1510c6bd7fad2d50707530f09ab04f3b7dbe7fa6d"
+            }
+          },
+          {
+            "library": "fred",
+            "id": "fred-recording-8-t09v",
+            "fit": "fit",
+            "reason": "T09v-PickerSwitch.tsx 原生实现选择器展开、光标点选目标项、列表收起与原位标签改写，精准匹配 lecture/qa 切换。",
+            "reference": {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/member-components/fred-recording-8-20261018/fred-recording-8-20261018/source/src/components/T09v-PickerSwitch.tsx",
+              "sha256": "0c4868c47afbaa1c527c010d9bcabd15acfa7d890986af52279390691458eab4"
+            }
+          },
+          {
+            "library": "local",
+            "id": "mf-space-slide",
+            "fit": "no-fit",
+            "reason": "3D 空间双屏横移适合整页作品浏览，不适合表达队列试点勾选与下拉模式选择器这类精细状态交互。",
+            "reference": {
+              "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/MotionFace-3D空间页面原生竖版-适配组件/engine.js",
+              "sha256": "1842c851b735fa4acd5346dc01db8ed382c03f52eb8fadd2efe3aae10d6dc524"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "scene": "S06",
+      "broll": {
+        "decision": "revise",
+        "challenge": "初稿「竹简意象」容易被做成跳戏的古风插画，与全片克制的普鲁士蓝×暖卡其科技编辑风割裂，且未明确无链接胶囊层级。",
+        "alternative": "将竹简意象抽象为 7 条暖卡其几何视频时长条向中心压缩成书，书下分两拍落「开源搜索 cailun-skill」与「评论区扣 蔡伦」无链接胶囊。",
+        "reason": "既保留「竹简压成纸、视频压成书」的品牌诗意，又保持全片统一的 Doral 普鲁士蓝×暖卡其高级克制审美。",
+        "final": "普鲁士蓝透视滚动文字墙（CAILUN / DORAL）极淡垫底；屏幕中央 7 条竖排暖卡其厚重视频时长条（克制几何竹简意象，不做廉价古风贴图）向中轴收束压缩，定格为简洁的暖白/卡其封面小书《蔡伦.skill · 十分钟可读》；书下逐拍浮出两条无链接引导胶囊「开源搜索 cailun-skill」与「评论区扣 蔡伦」，右下角轻点缀 Doral 无声 IP 情绪反应（不张口不对嘴型）。"
+      },
+      "motion": {
+        "decision": "revise",
+        "challenge": "初稿压缩成书与获取引导同时落定，结尾停读只有 1.5s，观众可能来不及看清 cailun-skill 英文拼写。",
+        "alternative": "分前半拍 0.7s 压缩成书与后半拍 120ms 错峰落出搜索胶囊，末尾延长至 1.8s 完整静读并配右下角无声 IP 轻定格。",
+        "reason": "给足拼写记忆与行动指引停读时间，直接提升搜索与评论区互动转化率。",
+        "final": "背景滚动字墙保持极低透明度匀速缓行；前半拍 7 条厚重时长条按 ease-in-out 向中心收拢（0.7s）并形变为书页轮廓，主标题与「十分钟可读」逐拍落定；后半拍开源搜索胶囊、评论区提示与「Doral」轻署名错峰 120ms 淡入并留足 1.8s 完整静读，Doral 无声反应图柔和弹入右下角安全区定格。"
+      },
+      "routing": {
+        "mode": "mixed",
+        "final": "采用 mixed 混合路由：背景直接复用本地原生 9:16 普鲁士蓝字墙 local:mf-doral-perspective-text-wall（换字 CAILUN / DORAL）；前景收束结构复用 Fred 总结收尾组件 fred:fred-wave2-42-t21a 的「多条收成一句」落版节奏，叠加几何竹简压缩成书与 Doral 无声 IP 反应点缀。",
+        "reason": "本地 mf-doral-perspective-text-wall 原生 9:16 普鲁士蓝字墙是 Doral 标志性收尾底景，Fred T21a 的「多条收成一句」落版节奏最契合收口总结，两者组合并叠加几何压缩成书。",
+        "selected": [
+          "fred:fred-wave2-42-t21a",
+          "local:mf-doral-perspective-text-wall"
+        ],
+        "considered": [
+          {
+            "library": "fred",
+            "id": "fred-wave2-42-t21a",
+            "fit": "fit",
+            "reason": "T21a-MethodRecap.tsx 专用于「多条要点收束成一句话」的收尾落版，贴合「几十小时压成一本书」的收束动作。",
+            "reference": {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/components/T21a-MethodRecap.tsx",
+              "sha256": "f87c85624e5f0d99c6dbed7665ba64ffb3c8cb14544b6c67374748f91a521a00"
+            }
+          },
+          {
+            "library": "local",
+            "id": "mf-doral-perspective-text-wall",
+            "fit": "fit",
+            "reason": "engine.js 原生支持 9:16 五画幅、普鲁士蓝演播厅聚光与动态换字（CAILUN / DORAL），最适合作为收尾品牌背景层。",
+            "reference": {
+              "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/MotionFace-DORAL透视滚动文字墙-复刻组件/engine.js",
+              "sha256": "1c981516f91fef99f419eb0ca18d8c2a90b9bc8bac34971ecf86f98baee7cc55"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "intent": "relationships",
+  "query": "任务分流 本地处理 节点归类 因果",
+  "searchOk": true,
+  "catalogSha256": "2d8141c738dcfcd6e2ad59f0d8bab3f6301ea50d869d8db516636251ea5c2a2a",
+  "localLibrary": {
+    "status": "available",
+    "catalogSha256": "1986b27d6a74d018af40c05a73d830ccdc9d7521d107c5a511ff8d527cd33a86",
+    "gradeSha256": "418e5e262f20698c7ccf9e6c0209f1a7c58a9de8653afe3aed6f1e8d8fb15afb",
+    "query": "任务分流 本地处理 节点归类 因果",
+    "ids": [],
+    "routerResult": {
+      "query": "任务分流 本地处理 节点归类 因果",
+      "options": {
+        "top": 30
+      },
+      "results": []
+    }
+  },
+  "styleIndexSha256": "e810f35199b7c074c65d2bd84cbcdd8038aba02a2e86dae81b721053b118aa6e",
+  "mechanisms": [
+    "relationship",
+    "sequence"
+  ],
+  "evidenceModes": [
+    "labeled-diagram",
+    "real"
+  ],
+  "nativeMayWin": true,
+  "candidates": [
+    {
+      "id": "fred-wave2-42-t03d",
+      "label": "T03d",
+      "title": "因果链推进",
+      "via": "explain",
+      "useIds": [
+        "explain"
+      ],
+      "inputObjects": [
+        "3–5 步因果"
+      ],
+      "sourceAction": "一个原因 → 一步步推出结果",
+      "nativeSeconds": 5.0,
+      "adaptation": "只通过 props 换文字、素材、数量；新内容先出静帧检查容量与可读性。",
+      "limitations": [
+        "源码包保留真实实现、kit、字体与动作音效；人物素材、实际录屏与每期原片由使用者自备。",
+        "新文字、数量、媒体与口播时码需检查容量、可读性和动态。"
+      ],
+      "timingCheck": null,
+      "styleVariants": [
+        {
+          "id": "component:fred-wave2-42-t03d",
+          "variantId": "v3:fred:component:fred-wave2-42-t03d:16:9",
+          "aspect": "16:9",
+          "library": "fred",
+          "group": "fred",
+          "designTier": "shared-base-theme-adaptation-retains-original-composition",
+          "qa": "still-rendered",
+          "projectRoot": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project",
+          "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+          "entry": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/index.tsx",
+          "entrySha256": "9d15e6595fea9fb86bb4d2b0a5ff8a4739af892fcf3c9ba9f492c8dc243ae122",
+          "composition": "P4-T03d-CauseChain",
+          "mediaPolicy": "no-static-media-reference-found",
+          "sourceOriginal": [
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/components/T03d-CauseChain.tsx",
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/kit/theme.ts",
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/kit/ui.tsx",
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/registry.ts"
+          ],
+          "title": "因果链推进",
+          "designChange": null,
+          "syntheticFixture": false,
+          "sourceFile": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave2-42-20261012/components/T03d-CauseChain.tsx",
+          "sourceFileSha256": "b9a8f6d05941a6a47400bfb8a980820324f1dfad90afd5157cbbb4db3c6a17c6",
+          "still": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/base-v3-stills/P4-T03d-CauseChain.png",
+          "stillSha256": "a108e59b49f4671e9b01ec3389ba8900b0f4885526bbb5555270b1defd855283",
+          "sourceDependencies": [
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/editorial-v3.tsx",
+              "sha256": "f2552a8128f4bebcc1c445e2cfbe93b55ec20a4e959f524b47ccad937a9f2f92"
+            },
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave2-42-20261012/kit/theme.ts",
+              "sha256": "814011bf75bd1041f1d678e3829697b02b2a69c62a5bfe6c2056388fd45fcb2c"
+            },
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave2-42-20261012/kit/ui.tsx",
+              "sha256": "8b248d390f33a664db81600b66b2ee1fed81b93b4946e78ba46838d0d0cf3195"
+            }
+          ]
+        }
+      ],
+      "retainedStyleVariants": [
+        {
+          "id": "component:fred-wave2-42-t03d",
+          "variantId": "fred:P4-T03d-CauseChain",
+          "aspect": "16:9",
+          "library": "fred",
+          "qa": "motion-rendered",
+          "composition": "P4-T03d-CauseChain",
+          "projectRoot": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project",
+          "mediaPolicy": "no-static-media-reference-found",
+          "sourceOriginal": [
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/components/T03d-CauseChain.tsx",
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/kit/theme.ts",
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/kit/ui.tsx",
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/registry.ts"
+          ],
+          "entry": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project/src/index.tsx",
+          "entrySha256": "9d15e6595fea9fb86bb4d2b0a5ff8a4739af892fcf3c9ba9f492c8dc243ae122",
+          "sourceFile": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project/src/packs/fred-wave2-42-20261012/components/T03d-CauseChain.tsx",
+          "sourceFileSha256": "b9a8f6d05941a6a47400bfb8a980820324f1dfad90afd5157cbbb4db3c6a17c6",
+          "note": "Use original semantic source/receipt as reference; variant packaging, real project media, native timing and full actual scene review required.",
+          "still": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/previews/stills/P4-T03d-CauseChain.png",
+          "stillSha256": "05d95af8477583bf47b6f9ce77851af3b0b415fe5db520f91f202c80570ebf1c",
+          "mp4": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/pure-motion-batch/P4-T03d-CauseChain.mp4",
+          "mp4Sha256": "200f16efc43d1cb4a12d4ed014ba5a17b355e01f4876b87ffe33c50c65604e04"
+        }
+      ],
+      "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+      "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+    },
+    {
+      "id": "ep107-selected-02",
+      "label": "107-02",
+      "title": "三项流程收束，接力真实案例",
+      "via": "illustrative-start",
+      "useIds": [
+        "handoff",
+        "explain",
+        "video-entry"
+      ],
+      "inputObjects": [
+        "前后内容",
+        "载体",
+        "文字",
+        "信息结构",
+        "录屏",
+        "视频",
+        "窗口"
+      ],
+      "sourceAction": "三项流程收束，接力真实案例",
+      "nativeSeconds": 2,
+      "adaptation": "衔接前后段的实际对象和终态；用于短交接，不能把整段讲解单纯放慢。",
+      "limitations": [
+        "认可只覆盖所选最终R7区间；新文案、素材与数量变化需实际短样检查。",
+        "原媒体、源帧与字体一起保存；保持连续源时钟，不重启中途状态。",
+        "48–50秒包含49.8167秒开始的下一段原媒体交接。"
+      ],
+      "timingCheck": null,
+      "styleVariants": [],
+      "retainedStyleVariants": [],
+      "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+      "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+    }
+  ],
+  "notice": "这是当前本机候选，不是已选效果。查看具体原画面，并验证素材和完整时序。"
+}

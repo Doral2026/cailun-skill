@@ -1,0 +1,869 @@
+{
+  "intent": "show-result",
+  "query": "进度条 计量 数值急降 告警",
+  "searchOk": true,
+  "catalogSha256": "2d8141c738dcfcd6e2ad59f0d8bab3f6301ea50d869d8db516636251ea5c2a2a",
+  "localLibrary": {
+    "status": "available",
+    "catalogSha256": "1986b27d6a74d018af40c05a73d830ccdc9d7521d107c5a511ff8d527cd33a86",
+    "gradeSha256": "418e5e262f20698c7ccf9e6c0209f1a7c58a9de8653afe3aed6f1e8d8fb15afb",
+    "query": "进度条 计量 数值急降 告警",
+    "ids": [
+      "vm-ruler-progress",
+      "mf-20-blackgold-title"
+    ],
+    "routerResult": {
+      "query": "进度条 计量 数值急降 告警",
+      "options": {
+        "top": 30
+      },
+      "results": [
+        {
+          "asset": {
+            "id": "vm-ruler-progress",
+            "name": "尺子进度 / 清除动画（官方原版源码，含倾斜刻度尺）",
+            "source": "VibeMotion官方源码",
+            "folder": "VibeMotion官方源码/ruler-progress-animator",
+            "aspect": "16:9",
+            "resolution": "1280x720",
+            "durationSec": 6,
+            "fps": 30,
+            "seamlessLoop": false,
+            "categories": [
+              "数据图表",
+              "动态排印"
+            ],
+            "triggers": [
+              "尺子",
+              "进度条",
+              "清除",
+              "刻度",
+              "百分比",
+              "对比",
+              "ruler",
+              "progress"
+            ],
+            "useCases": "任务/导出进度展示、前后文字擦除对比、极简工业风章节过渡",
+            "replaceable": {
+              "text": "左上标签 label、扫描前后文案 beforeText / afterText、底部说明 footerText",
+              "media": "纯代码毫米刻度尺与游标卡尺指针",
+              "theme": "画布背景 bgColor、尺面色 rulerBg、墨色 inkColor、高亮色 accentColor",
+              "limits": "单行文案建议 ≤28 字符以防超出标尺宽度",
+              "aspectNotes": "实际官方Remotion源码以原生540x960 props实渲181帧和关键帧，不裁切原视频。"
+            },
+            "previewHtml": "",
+            "defaultMp4": "VibeMotion官方源码/ruler-progress-animator/default.mp4",
+            "variantAMp4": "",
+            "variantBMp4": "",
+            "compareImg": "",
+            "variantsImg": "VibeMotion官方源码/ruler-progress-animator/variants-preview.jpg",
+            "readme": "VibeMotion官方源码/ruler-progress-animator/",
+            "renderCmd": "cd \"VibeMotion官方源码/ruler-progress-animator\" && ./node_modules/.bin/remotion render remotion/index.jsx ScaffoldDemo30fps default.mp4 --browser-executable=\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\"",
+            "supportsMediaUpload": false,
+            "tier": "A",
+            "availability": "local-rendered",
+            "aspectPolicy": "multi-aspect-verified",
+            "aspectVariants": {
+              "9:16": {
+                "aspect": "9:16",
+                "folder": "VibeMotion官方源码/ruler-progress-animator",
+                "sourceEntry": "VibeMotion官方源码/ruler-progress-animator/shared/features/demoMotion/scenes/DemoMotionScene.jsx",
+                "presetFile": "MotionFace-Vibe与照片墙原生画幅-适配组件/ruler/portrait.json",
+                "previewHtml": "MotionFace-Vibe与照片墙原生画幅-适配组件/ruler/preview.html",
+                "renderCmd": "cd \"VibeMotion官方源码/ruler-progress-animator\" && ./node_modules/.bin/remotion render remotion/index.jsx ScaffoldDemo30fps \"/绝对路径/新输出.mp4\" --props=\"绝对路径/portrait.json\" --muted --overwrite=false",
+                "defaultMp4": "MotionFace-Vibe与照片墙原生画幅-适配组件/输出/vm-ruler-progress-9x16.mp4",
+                "poster": "MotionFace-Vibe与照片墙原生画幅-适配组件/输出/vm-ruler-progress-9x16-2.jpg",
+                "verification": "MotionFace-Vibe与照片墙原生画幅-适配组件/输出/vm-ruler-progress-9x16.verify.json",
+                "resolution": "540x960",
+                "fps": 30,
+                "durationSec": 6.033333333333333,
+                "sourceSha256": "51e9859f2976323edb57c8dd91117026b9f74d7271870f7a5c28e5f7545ed9cc",
+                "verificationSha256": "aa14026760bcbf95a7e72683de0fa95c46e08a981d37e1f9f58d0191cd114c33"
+              }
+            },
+            "supportedAspects": [
+              "16:9",
+              "9:16"
+            ],
+            "aspectNote": "实际官方Remotion源码以原生540x960 props实渲181帧和关键帧，不裁切原视频。",
+            "previewVariants": [
+              {
+                "label": "16:9 原生原版",
+                "aspect": "16:9",
+                "src": "VibeMotion官方源码/ruler-progress-animator/default.mp4"
+              },
+              {
+                "label": "9:16 原生适配",
+                "aspect": "9:16",
+                "src": "MotionFace-Vibe与照片墙原生画幅-适配组件/输出/vm-ruler-progress-9x16.mp4",
+                "previewHtml": "MotionFace-Vibe与照片墙原生画幅-适配组件/ruler/preview.html",
+                "renderCmd": "cd \"VibeMotion官方源码/ruler-progress-animator\" && ./node_modules/.bin/remotion render remotion/index.jsx ScaffoldDemo30fps \"/绝对路径/新输出.mp4\" --props=\"绝对路径/portrait.json\" --muted --overwrite=false"
+              }
+            ],
+            "routeStatus": "registered-source-unverified",
+            "routeOrigin": "native-catalog",
+            "referenceStills": [
+              "VibeMotion官方源码/ruler-progress-animator/variants-preview.jpg"
+            ],
+            "previewOnDisk": true,
+            "styleVariants": [],
+            "retainedStyleVariants": [],
+            "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+            "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+          },
+          "score": 43,
+          "matched": [
+            "进度条 计量 数值急降 告警",
+            "进度条"
+          ]
+        },
+        {
+          "asset": {
+            "id": "mf-20-blackgold-title",
+            "name": "黑金突入 · 动态标题模板",
+            "source": "MotionFace复刻",
+            "folder": "MotionFace-黑金突入-动态标题模板-复刻组件",
+            "aspect": "16:9",
+            "resolution": "1280x720",
+            "durationSec": 6,
+            "fps": 30,
+            "seamlessLoop": false,
+            "categories": [
+              "转场与开场",
+              "动态排印"
+            ],
+            "triggers": [
+              "黑金",
+              "片头",
+              "标题模板",
+              "章节",
+              "Part 01",
+              "科技感",
+              "雷达",
+              "title"
+            ],
+            "useCases": "科技/数码/汽车测评章节片头、高端黑金发布会转场",
+            "replaceable": {
+              "text": "章节编号（Part.01）、主标题、副标题、底部技术参数文字",
+              "media": "纯代码像素心、进度条、旋转七边形雷达与复古机框线稿",
+              "theme": "黑金/赛博蓝/绯红等主色调",
+              "limits": "主标题建议 4–12 字以保证金色残影展开不越界",
+              "aspectNotes": "HUD原生包围竖画面，逐字标题换行，上方标题和进度条、中部雷达、底部设备。"
+            },
+            "previewHtml": "MotionFace-黑金突入-动态标题模板-复刻组件/preview.html",
+            "defaultMp4": "MotionFace-黑金突入-动态标题模板-复刻组件/default.mp4",
+            "variantAMp4": "MotionFace-黑金突入-动态标题模板-复刻组件/variant-a.mp4",
+            "variantBMp4": "MotionFace-黑金突入-动态标题模板-复刻组件/variant-b.mp4",
+            "compareImg": "MotionFace-黑金突入-动态标题模板-复刻组件/compare-reference.jpg",
+            "variantsImg": "MotionFace-黑金突入-动态标题模板-复刻组件/variants-preview.jpg",
+            "readme": "MotionFace-黑金突入-动态标题模板-复刻组件/README.md",
+            "renderCmd": "node \"MotionFace-黑金突入-动态标题模板-复刻组件/render-local.mjs\"",
+            "supportsMediaUpload": false,
+            "tier": "S",
+            "availability": "local-rendered",
+            "aspectPolicy": "multi-aspect-verified",
+            "aspectVariants": {
+              "9:16": {
+                "aspect": "9:16",
+                "folder": "MotionFace-多幕原生双画幅适配-B组/mf-20-blackgold-title/9x16",
+                "sourceEntry": "MotionFace-多幕原生双画幅适配-B组/mf-20-blackgold-title/9x16/engine.js",
+                "componentEntry": "MotionFace-多幕原生双画幅适配-B组/mf-20-blackgold-title/9x16/MotionFaceBlackGoldTitle.jsx",
+                "presetFile": "MotionFace-多幕原生双画幅适配-B组/mf-20-blackgold-title/9x16/presets.js",
+                "previewHtml": "MotionFace-多幕原生双画幅适配-B组/mf-20-blackgold-title/9x16/preview.html",
+                "renderCmd": "python3.12 \"MotionFace-多幕原生双画幅适配-B组/render-local.py\" mf-20-blackgold-title 9:16 \"/tmp/mf-20-blackgold-title-new.mp4\" default",
+                "defaultMp4": "MotionFace-多幕原生双画幅适配-B组/mf-20-blackgold-title/9x16/portrait-landscape-demo.mp4",
+                "poster": "MotionFace-多幕原生双画幅适配-B组/mf-20-blackgold-title/9x16/native-03.jpg",
+                "verification": "MotionFace-多幕原生双画幅适配-B组/mf-20-blackgold-title/9x16/verify-native.json",
+                "resolution": "540x960",
+                "fps": 24,
+                "durationSec": 6.0,
+                "qualification": "source independent render + emitted sample frames, no archival video read",
+                "sourceSha256": "bac611d17767cbea5507a343604f38ed6de0512a04317043b5778bb6a8769dde",
+                "verificationSha256": "916cfa8184c842514d2d2537b13f865eaa2e0b81db9dc5cde068cbbf4f232248"
+              }
+            },
+            "supportedAspects": [
+              "16:9",
+              "9:16"
+            ],
+            "aspectNote": "HUD原生包围竖画面，逐字标题换行，上方标题和进度条、中部雷达、底部设备。",
+            "previewVariants": [
+              {
+                "label": "16:9 原生原版",
+                "aspect": "16:9",
+                "src": "MotionFace-黑金突入-动态标题模板-复刻组件/default.mp4"
+              },
+              {
+                "label": "9:16 原生适配",
+                "aspect": "9:16",
+                "src": "MotionFace-多幕原生双画幅适配-B组/mf-20-blackgold-title/9x16/portrait-landscape-demo.mp4",
+                "previewHtml": "MotionFace-多幕原生双画幅适配-B组/mf-20-blackgold-title/9x16/preview.html",
+                "renderCmd": "python3.12 \"MotionFace-多幕原生双画幅适配-B组/render-local.py\" mf-20-blackgold-title 9:16 \"/tmp/mf-20-blackgold-title-new.mp4\" default"
+              }
+            ],
+            "routeStatus": "source-present",
+            "sourceEntry": "MotionFace-黑金突入-动态标题模板-复刻组件/engine.js",
+            "routeOrigin": "native-catalog",
+            "referenceStills": [
+              "MotionFace-黑金突入-动态标题模板-复刻组件/variants-preview.jpg",
+              "MotionFace-黑金突入-动态标题模板-复刻组件/compare-reference.jpg"
+            ],
+            "previewOnDisk": true,
+            "styleVariants": [
+              {
+                "id": "mf-20-blackgold-title",
+                "variantId": "v3:2d:mf-20-blackgold-title:16:9",
+                "aspect": "16:9",
+                "library": "motionface",
+                "group": "2d",
+                "designTier": "common-source-style-v3",
+                "qa": "keyframe-rendered",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D",
+                "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/source/MotionFace-黑金突入-动态标题模板-复刻组件/preview.html",
+                "entrySha256": "067c1899ee7f1aa545813ff8f7549cda39ea1e8c32fa210fa318e97fe0cc9f84",
+                "sourceOriginal": "MotionFace-黑金突入-动态标题模板-复刻组件/preview.html",
+                "duration": 6,
+                "proofQualification": "common style adaptation/preserved native UI; keyframe verification only",
+                "renderCmd": "python3 \"/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/render-route.py\" \"mf-20-blackgold-title\" \"16:9\" \"/absolute/output.mp4\"",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/keyframes/mf-20-blackgold-title_16x9_2.jpg",
+                "stillSha256": "92d1e3bb863218cb069312e874afd6199c14eba0a65ca18e4d0b4e4e96949c0c",
+                "sourceDependencies": [
+                  {
+                    "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/render-route.py",
+                    "sha256": "f5fe69f04ad3ffd2966b816b9a328f3d4f9e479e401b0ad17761d2aac7e3ee32"
+                  },
+                  {
+                    "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/source/MotionFace-黑金突入-动态标题模板-复刻组件/engine.js",
+                    "sha256": "f06a192097e151392a5edfd146c15330bb4bd70ecec817e32f8a106284be4965"
+                  },
+                  {
+                    "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/source/MotionFace-黑金突入-动态标题模板-复刻组件/presets.js",
+                    "sha256": "2db9dd9ceb57b15a001025082177ecfe2af07c17389694c9fdddfaffa8ede550"
+                  }
+                ]
+              },
+              {
+                "id": "mf-20-blackgold-title",
+                "variantId": "v3:2d:mf-20-blackgold-title:9:16",
+                "aspect": "9:16",
+                "library": "motionface",
+                "group": "2d",
+                "designTier": "common-source-style-v3",
+                "qa": "keyframe-rendered",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D",
+                "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/source/MotionFace-多幕原生双画幅适配-B组/mf-20-blackgold-title/9x16/preview.html",
+                "entrySha256": "09cab75b9a06050d3a2d777c1cdd7b35ec132bb8ff54d850e0b0bed504c8cd25",
+                "sourceOriginal": "MotionFace-多幕原生双画幅适配-B组/mf-20-blackgold-title/9x16/preview.html",
+                "duration": 6.0,
+                "proofQualification": "common style adaptation/preserved native UI; keyframe verification only",
+                "renderCmd": "python3 \"/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/render-route.py\" \"mf-20-blackgold-title\" \"9:16\" \"/absolute/output.mp4\"",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/keyframes/mf-20-blackgold-title_9x16_2.jpg",
+                "stillSha256": "2b6a6dac0ed535f79e993ead33853d759d3324e686d21bd7013b07228289eba1",
+                "sourceDependencies": [
+                  {
+                    "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/render-route.py",
+                    "sha256": "f5fe69f04ad3ffd2966b816b9a328f3d4f9e479e401b0ad17761d2aac7e3ee32"
+                  },
+                  {
+                    "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/source/MotionFace-多幕原生双画幅适配-B组/mf-20-blackgold-title/9x16/engine.js",
+                    "sha256": "24bef9d655b50e8d30461633a8c8f538e36d36f23ed69c755a98da3078704acd"
+                  },
+                  {
+                    "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/source/MotionFace-多幕原生双画幅适配-B组/mf-20-blackgold-title/9x16/presets.js",
+                    "sha256": "b3e4bb9b46dfbf93df70a96c14a0e3b6ec5ba12b3ef1c012cdd0d017df139b2c"
+                  }
+                ]
+              }
+            ],
+            "retainedStyleVariants": [
+              {
+                "id": "mf-20-blackgold-title",
+                "variantId": "local:mf-20-blackgold-title:16:9",
+                "aspect": "16:9",
+                "library": "motionface",
+                "qa": "motion-rendered",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/source/MotionFace-黑金突入-动态标题模板-复刻组件/preview.html",
+                "entrySha256": "59e71cae422ff0bb1aca4da631bc386002c3aaf8bf90ce8049f1254e79b0856e",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库",
+                "origin": "MotionFace-黑金突入-动态标题模板-复刻组件/preview.html",
+                "note": "Preserve original native geometry/animation; apply actual user inputs; prior route status is not a final-shot approval.",
+                "sourceFile": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/source/MotionFace-黑金突入-动态标题模板-复刻组件/engine.js",
+                "sourceFileSha256": "08f9743dfb15ea2a17e688cfd22925f0ec69c0405567bc6a015ed0c6e1463a55",
+                "renderCmd": "cd \"/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库\" && python3.12 render-route.py mf-20-blackgold-title 16:9 \"/absolute/output.mp4\" --project \"/absolute/project.json\"",
+                "mp4": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/full-motion/mf-20-blackgold-title_16x9_full.mp4",
+                "mp4Sha256": "9f042c35298b422aa6b3cd7802fc3d283c0c959d2755e48551919252bb9ed34b",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/keyframes/mf-20-blackgold-title_16x9_2.jpg",
+                "stillSha256": "e042b04743619acf6a7d1fb2f08f9b6e0c2325a7d3660f36ed8e7cba820db9b8"
+              },
+              {
+                "id": "mf-20-blackgold-title",
+                "variantId": "local:mf-20-blackgold-title:9:16",
+                "aspect": "9:16",
+                "library": "motionface",
+                "qa": "motion-rendered",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/source/MotionFace-多幕原生双画幅适配-B组/mf-20-blackgold-title/9x16/preview.html",
+                "entrySha256": "9cf2e5a9ce6a40b43302df78628d133251668de51a02f3f5d7e5cb225c36de18",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库",
+                "origin": "MotionFace-多幕原生双画幅适配-B组/mf-20-blackgold-title/9x16/preview.html",
+                "note": "Preserve original native geometry/animation; apply actual user inputs; prior route status is not a final-shot approval.",
+                "sourceFile": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/source/MotionFace-多幕原生双画幅适配-B组/mf-20-blackgold-title/9x16/engine.js",
+                "sourceFileSha256": "b3037247cc8bf363fd1930668348f053dadfe35e1f0492d66637882d11772ebd",
+                "renderCmd": "cd \"/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库\" && python3.12 render-route.py mf-20-blackgold-title 9:16 \"/absolute/output.mp4\" --project \"/absolute/project.json\"",
+                "mp4": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/full-motion/mf-20-blackgold-title_9x16_full.mp4",
+                "mp4Sha256": "70ef07d3db5d118e5e945795049931fcaccb1b8bb17792408b2c0b6ba79b65cc",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/keyframes/mf-20-blackgold-title_9x16_2.jpg",
+                "stillSha256": "ed27de63b03d5a70164cb3fee52f93cc74589bc205b5016f4a09e346ca408b40"
+              }
+            ],
+            "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+            "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+          },
+          "score": 3,
+          "matched": [
+            "进度条"
+          ]
+        }
+      ]
+    }
+  },
+  "styleIndexSha256": "e810f35199b7c074c65d2bd84cbcdd8038aba02a2e86dae81b721053b118aa6e",
+  "mechanisms": [
+    "compare",
+    "result-reveal",
+    "source-reveal",
+    "state-change"
+  ],
+  "evidenceModes": [
+    "real"
+  ],
+  "nativeMayWin": true,
+  "candidates": [
+    {
+      "id": "episode-scenes-1018-t14l",
+      "label": "T14l",
+      "title": "作品能玩 → 一条进度停在左边，离“真正好用”还很远",
+      "via": "images",
+      "useIds": [
+        "data",
+        "images"
+      ],
+      "inputObjects": [
+        "作品小窗",
+        "大播放窗",
+        "进度线",
+        "当前标记",
+        "终点标记"
+      ],
+      "sourceAction": "四个作品小窗同时在播并打勾 → 大窗播音乐制作器 → 一条进度：标记“能玩”停在左边，后面一长段虚线才到“真正好用的软件”",
+      "nativeSeconds": 8.367,
+      "adaptation": "内容和时间点绑定本期口播：复制场景和它 import 的小件到本期工程，按本期口播改文字、素材和 cue，再出帧检查。",
+      "limitations": [
+        "个人媒体由使用者自备。",
+        "绑定本期口播：文字、素材、时间点（cue）都是本期的，换内容属于“场景级定制”（复制场景与它 import 的小件，按新口播改文字/素材/cue），不能只换 props。",
+        "时长 8.37 秒（成片原长，不是 5 秒标准件）；预览为成片片段 1080p30，带本期字幕条。",
+        "需换的素材：场景用到 9 个 staticFile（截图/录屏/Logo/字体/音效），清单见 source/STATIC-ASSETS.txt，素材未随包复制。",
+        "参数化方向（未做）：current、goal、progress、cues",
+        "沉淀方式（回收判断）：可直接沉淀（取进度部分）；最接近库组件：T16a 时间线、T14 数字落定；缺“当前位置 vs 终点距离”",
+        "预览无音轨：该期成片混了私人 BGM，且没有找到不含 BGM 的混音，去掉了音轨。",
+        "颜色已按规则改过：结尾“游戏 能玩，不好看”黄色半圈图标→中灰；深色窗报错红行/“✓ ready”绿行（源码）→灰/白。 源码与预览一致：在该期工程克隆（即 _episodes/120，改色后的那份）里改同样的颜色字面量后只重渲本段帧区间（构图、动作、时间未动），并排对比见 color-compare.jpg。右上 FredTalk AI 角标为频道品牌标，保留。 改动文件：components/ckit.tsx、components/g4.tsx、scenes/B-parts.tsx、scenes/GroupB.tsx。",
+        "Import ZIP, then run prepare_assets.py to restore deduplicated package assets before rendering."
+      ],
+      "timingCheck": null,
+      "styleVariants": [],
+      "retainedStyleVariants": [],
+      "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+      "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+    },
+    {
+      "id": "fred-native-t01d",
+      "label": "T01d",
+      "title": "测评结论：实测作品退后，评分卡与结论落定",
+      "via": "images",
+      "useIds": [
+        "explain",
+        "images"
+      ],
+      "inputObjects": [
+        "实测作品",
+        "评分维度",
+        "一句结论"
+      ],
+      "sourceAction": "测评结论：实测作品退后，评分卡与结论落定",
+      "nativeSeconds": 5.0,
+      "adaptation": "只通过 props 换文字、素材、数量；新内容先出静帧检查容量与可读性。",
+      "limitations": [
+        "源码包保留真实实现、kit、字体与动作音效；人物素材、实际录屏与每期原片由使用者自备。",
+        "新文字、数量、媒体与口播时码需检查容量、可读性和动态。"
+      ],
+      "timingCheck": null,
+      "styleVariants": [
+        {
+          "id": "component:fred-native-t01d",
+          "variantId": "v3:fred:component:fred-native-t01d:16:9",
+          "aspect": "16:9",
+          "library": "fred",
+          "group": "fred",
+          "designTier": "shared-base-theme-adaptation-retains-original-composition",
+          "qa": "still-rendered",
+          "projectRoot": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project",
+          "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+          "entry": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/index.tsx",
+          "entrySha256": "9d15e6595fea9fb86bb4d2b0a5ff8a4739af892fcf3c9ba9f492c8dc243ae122",
+          "composition": "P2-T01d-VerdictCard",
+          "mediaPolicy": "requires-user-media-or-override",
+          "sourceOriginal": [
+            ".artifacts/member-components/fred-native-16-20261012/fred-native-16-20261012/src/components/T01d-VerdictCard.tsx",
+            ".artifacts/member-components/fred-native-16-20261012/fred-native-16-20261012/src/kit/theme.ts",
+            ".artifacts/member-components/fred-native-16-20261012/fred-native-16-20261012/src/kit/ui.tsx",
+            ".artifacts/member-components/fred-native-16-20261012/fred-native-16-20261012/src/registry.ts"
+          ],
+          "title": "测评结论：实测作品退后，评分卡与结论落定",
+          "designChange": null,
+          "syntheticFixture": true,
+          "sourceFile": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-native-16-20261012/components/T01d-VerdictCard.tsx",
+          "sourceFileSha256": "2f96828a1c5c58854342bc3f26a7ed785da45fc63f05c11d86f359107d6c9b08",
+          "still": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/base-v3-stills/P2-T01d-VerdictCard.png",
+          "stillSha256": "585b5a26d424ce158de3f6a3d10970640e92a8243d2ac25b97d55ccfdb18aa48",
+          "sourceDependencies": [
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/editorial-v3.tsx",
+              "sha256": "f2552a8128f4bebcc1c445e2cfbe93b55ec20a4e959f524b47ccad937a9f2f92"
+            },
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-native-16-20261012/kit/theme.ts",
+              "sha256": "9e12de005af1b61cbcd7c56a2d568f8ef1f65230b3aeaf7f2eedf1cce5d4a1e6"
+            },
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-native-16-20261012/kit/ui.tsx",
+              "sha256": "4604f7c938d0ef10a30c39e0d2093deb47e20f543ac0e2d6823ff25973a5d44a"
+            }
+          ]
+        }
+      ],
+      "retainedStyleVariants": [
+        {
+          "id": "component:fred-native-t01d",
+          "variantId": "fred:P2-T01d-VerdictCard",
+          "aspect": "16:9",
+          "library": "fred",
+          "qa": "media-fixture-rendered",
+          "composition": "P2-T01d-VerdictCard",
+          "projectRoot": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project",
+          "mediaPolicy": "requires-user-media-or-override",
+          "sourceOriginal": [
+            ".artifacts/member-components/fred-native-16-20261012/fred-native-16-20261012/src/components/T01d-VerdictCard.tsx",
+            ".artifacts/member-components/fred-native-16-20261012/fred-native-16-20261012/src/kit/theme.ts",
+            ".artifacts/member-components/fred-native-16-20261012/fred-native-16-20261012/src/kit/ui.tsx",
+            ".artifacts/member-components/fred-native-16-20261012/fred-native-16-20261012/src/registry.ts"
+          ],
+          "entry": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project/src/index.tsx",
+          "entrySha256": "9d15e6595fea9fb86bb4d2b0a5ff8a4739af892fcf3c9ba9f492c8dc243ae122",
+          "sourceFile": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project/src/packs/fred-native-16-20261012/components/T01d-VerdictCard.tsx",
+          "sourceFileSha256": "2f96828a1c5c58854342bc3f26a7ed785da45fc63f05c11d86f359107d6c9b08",
+          "note": "Use original semantic source/receipt as reference; variant packaging, real project media, native timing and full actual scene review required.",
+          "mp4": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/synthetic-media-motion-batch/P2-T01d-VerdictCard.mp4",
+          "mp4Sha256": "e6a1c3479a36c72dee4859415a121d71ec2c0daceade43071995c006cc6e14a2"
+        }
+      ],
+      "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+      "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+    },
+    {
+      "id": "episode-scenes-1018-t18j",
+      "label": "T18j",
+      "title": "产品图尺寸标注线 → 尺寸胶囊，再逐个亮起认出的人",
+      "via": "images",
+      "useIds": [
+        "images",
+        "explain"
+      ],
+      "inputObjects": [
+        "透明底产品图",
+        "尺寸标注线",
+        "尺寸胶囊",
+        "实拍片段",
+        "Spotlight"
+      ],
+      "sourceAction": "透明底产品图落定 → 尺寸标注线先画出、“7 英寸”胶囊后落；再用 Spotlight 逐个亮起画面里认出的人",
+      "nativeSeconds": 10.0,
+      "adaptation": "内容和时间点绑定本期口播：复制场景和它 import 的小件到本期工程，按本期口播改文字、素材和 cue，再出帧检查。",
+      "limitations": [
+        "个人媒体由使用者自备。",
+        "绑定本期口播：文字、素材、时间点（cue）都是本期的，换内容属于“场景级定制”（复制场景与它 import 的小件，按新口播改文字/素材/cue），不能只换 props。",
+        "时长 10.00 秒（成片原长，不是 5 秒标准件）；预览为成片片段 1080p30，带本期字幕条。",
+        "需换的素材：场景用到 6 个 staticFile（截图/录屏/Logo/字体/音效），清单见 source/STATIC-ASSETS.txt，素材未随包复制。",
+        "参数化方向（未做）：productImage、crop、dimension{from,to,label}、faces[]、cues",
+        "沉淀方式（回收判断）：需参数化后沉淀；最接近库组件：T18c 产品官网长页标注；缺“产品尺寸标注线”",
+        "预览无音轨：该期成片混了私人 BGM，且没有找到不含 BGM 的混音，去掉了音轨。",
+        "Import ZIP, then run prepare_assets.py to restore deduplicated package assets before rendering."
+      ],
+      "timingCheck": null,
+      "styleVariants": [],
+      "retainedStyleVariants": [],
+      "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+      "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+    },
+    {
+      "id": "episode-scenes-1018-t14k",
+      "label": "T14k",
+      "title": "终端流程逐行完成，旁边 Token 计量卡始终为 0",
+      "via": "data",
+      "useIds": [
+        "data",
+        "explain"
+      ],
+      "inputObjects": [
+        "终端窗口",
+        "进度行",
+        "Token 计量卡"
+      ],
+      "sourceAction": "终端里真实流程逐行完成（进度条→✓）；“一分 Token 都不花”时终端让到左边，右侧 Token 计量卡数字始终是 0，每完成一步轻跳一下",
+      "nativeSeconds": 11.433,
+      "adaptation": "内容和时间点绑定本期口播：复制场景和它 import 的小件到本期工程，按本期口播改文字、素材和 cue，再出帧检查。",
+      "limitations": [
+        "个人媒体由使用者自备。",
+        "绑定本期口播：文字、素材、时间点（cue）都是本期的，换内容属于“场景级定制”（复制场景与它 import 的小件，按新口播改文字/素材/cue），不能只换 props。",
+        "时长 11.43 秒（成片原长，不是 5 秒标准件）；预览为成片片段 1080p30，带本期字幕条。",
+        "回收时记录：终端输出为 116 期真实日志",
+        "需换的素材：场景用到 5 个 staticFile（截图/录屏/Logo/字体/音效），清单见 source/STATIC-ASSETS.txt，素材未随包复制。",
+        "参数化方向（未做）：steps[]、meterLabel、value、unit、cues",
+        "沉淀方式（回收判断）：可直接沉淀；最接近库组件：T17b TerminalRun、T14f Gauge；缺“过程旁挂计量卡、数字不变”",
+        "预览音轨取自该期不含 BGM 的混音（口播 + 本期音效），未带私人 BGM。",
+        "颜色已按规则改过：模拟终端里完成行的绿色 ✓ 与绿字→白；报错红字（源码）→灰。 源码与预览一致：在该期工程克隆（即 _episodes/117，改色后的那份）里改同样的颜色字面量后只重渲本段帧区间（构图、动作、时间未动），并排对比见 color-compare.jpg。右上 FredTalk AI 角标为频道品牌标，保留。 改动文件：components/shared.tsx、scenes/S03.tsx。",
+        "Import ZIP, then run prepare_assets.py to restore deduplicated package assets before rendering."
+      ],
+      "timingCheck": null,
+      "styleVariants": [],
+      "retainedStyleVariants": [],
+      "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+      "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+    },
+    {
+      "id": "fred-wave3-40-t14f",
+      "label": "T14f",
+      "title": "仪表读数",
+      "via": "data",
+      "useIds": [
+        "data",
+        "explain"
+      ],
+      "inputObjects": [
+        "仪表",
+        "指针",
+        "读数"
+      ],
+      "sourceAction": "一个仪表盘 → 指针走到读数，所在区间被点亮",
+      "nativeSeconds": 5.0,
+      "adaptation": "只通过 props 换文字、素材、数量；新内容先出静帧检查容量与可读性。",
+      "limitations": [
+        "源码包保留真实实现、kit、字体与动作音效；人物素材、实际录屏与每期原片由使用者自备。",
+        "新文字、数量、媒体与口播时码需检查容量、可读性和动态。"
+      ],
+      "timingCheck": null,
+      "styleVariants": [
+        {
+          "id": "component:fred-wave3-40-t14f",
+          "variantId": "v3:fred:component:fred-wave3-40-t14f:16:9",
+          "aspect": "16:9",
+          "library": "fred",
+          "group": "fred",
+          "designTier": "shared-base-theme-adaptation-retains-original-composition",
+          "qa": "still-rendered",
+          "projectRoot": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project",
+          "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+          "entry": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/index.tsx",
+          "entrySha256": "9d15e6595fea9fb86bb4d2b0a5ff8a4739af892fcf3c9ba9f492c8dc243ae122",
+          "composition": "P6-T14f-Gauge",
+          "mediaPolicy": "no-static-media-reference-found",
+          "sourceOriginal": [
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/components/T14f-Gauge.tsx",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/kit/theme.ts",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/kit/ui.tsx",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/registry.ts"
+          ],
+          "title": "仪表读数",
+          "designChange": null,
+          "syntheticFixture": false,
+          "sourceFile": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave3-40-20261012/components/T14f-Gauge.tsx",
+          "sourceFileSha256": "9069474df0933a671e9cb2375ea03922b8cd3b6e54a328f1598870d910fb6ef1",
+          "still": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/base-v3-stills/P6-T14f-Gauge.png",
+          "stillSha256": "ef318fe15923f6b73d2905b07d31d63d70604ced3e118110f0408bf3590afe65",
+          "sourceDependencies": [
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/editorial-v3.tsx",
+              "sha256": "f2552a8128f4bebcc1c445e2cfbe93b55ec20a4e959f524b47ccad937a9f2f92"
+            },
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave3-40-20261012/kit/theme.ts",
+              "sha256": "814011bf75bd1041f1d678e3829697b02b2a69c62a5bfe6c2056388fd45fcb2c"
+            },
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave3-40-20261012/kit/ui.tsx",
+              "sha256": "8b248d390f33a664db81600b66b2ee1fed81b93b4946e78ba46838d0d0cf3195"
+            }
+          ]
+        }
+      ],
+      "retainedStyleVariants": [
+        {
+          "id": "component:fred-wave3-40-t14f",
+          "variantId": "fred:P6-T14f-Gauge",
+          "aspect": "16:9",
+          "library": "fred",
+          "qa": "motion-rendered",
+          "composition": "P6-T14f-Gauge",
+          "projectRoot": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project",
+          "mediaPolicy": "no-static-media-reference-found",
+          "sourceOriginal": [
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/components/T14f-Gauge.tsx",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/kit/theme.ts",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/kit/ui.tsx",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/registry.ts"
+          ],
+          "entry": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project/src/index.tsx",
+          "entrySha256": "9d15e6595fea9fb86bb4d2b0a5ff8a4739af892fcf3c9ba9f492c8dc243ae122",
+          "sourceFile": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project/src/packs/fred-wave3-40-20261012/components/T14f-Gauge.tsx",
+          "sourceFileSha256": "9069474df0933a671e9cb2375ea03922b8cd3b6e54a328f1598870d910fb6ef1",
+          "note": "Use original semantic source/receipt as reference; variant packaging, real project media, native timing and full actual scene review required.",
+          "still": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/previews/stills/P6-T14f-Gauge.png",
+          "stillSha256": "0e5c9214b4c075765a2f0c3afbe6f0a9821ed018669b97de51287b43f02d82b2",
+          "mp4": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/pure-motion-batch/P6-T14f-Gauge.mp4",
+          "mp4Sha256": "58028340fe695a2707a3989fff1f5e5348108a29f9af32afea2a349dc61998b8"
+        }
+      ],
+      "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+      "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+    },
+    {
+      "id": "fred-wave3-40-t15e",
+      "label": "T15e",
+      "title": "折线走势",
+      "via": "data",
+      "useIds": [
+        "data",
+        "explain"
+      ],
+      "inputObjects": [
+        "数据点",
+        "折线",
+        "坐标轴"
+      ],
+      "sourceAction": "一条折线逐段画出 → 关键点落下数值标签",
+      "nativeSeconds": 6.0,
+      "adaptation": "只通过 props 换文字、素材、数量；新内容先出静帧检查容量与可读性。",
+      "limitations": [
+        "源码包保留真实实现、kit、字体与动作音效；人物素材、实际录屏与每期原片由使用者自备。",
+        "新文字、数量、媒体与口播时码需检查容量、可读性和动态。"
+      ],
+      "timingCheck": null,
+      "styleVariants": [
+        {
+          "id": "component:fred-wave3-40-t15e",
+          "variantId": "v3:fred:component:fred-wave3-40-t15e:16:9",
+          "aspect": "16:9",
+          "library": "fred",
+          "group": "fred",
+          "designTier": "manual-layout-and-motion-redesign",
+          "qa": "motion-rendered",
+          "projectRoot": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project",
+          "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+          "entry": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/index.tsx",
+          "entrySha256": "9d15e6595fea9fb86bb4d2b0a5ff8a4739af892fcf3c9ba9f492c8dc243ae122",
+          "composition": "P6-T15e-TrendLine",
+          "mediaPolicy": "no-static-media-reference-found",
+          "sourceOriginal": [
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/components/T15e-TrendLine.tsx",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/kit/theme.ts",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/kit/ui.tsx",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/registry.ts"
+          ],
+          "title": "折线走势",
+          "designChange": "Independent data: true graph values, animated data traces on ink, narrow large endpoint readout, meaningful axes.",
+          "syntheticFixture": false,
+          "sourceFile": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave3-40-20261012/components/T15e-TrendLine.tsx",
+          "sourceFileSha256": "dd015edc1f2f0a4bd4a01d861fdc8580ab0f29d11f6ce315d476aacb37869684",
+          "mp4": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/previews/P6-T15e-TrendLine.mp4",
+          "mp4Sha256": "989dd93985b95eee309b13667bc541ac286971424d78f1e0d25fc8279e059ed5",
+          "still": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/previews/P6-T15e-TrendLine.png",
+          "stillSha256": "a3bdbd497105e52d0113bd61de131a36939607549e11f3f4c8a117b61fc9921e",
+          "sourceDependencies": [
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/editorial-v3.tsx",
+              "sha256": "f2552a8128f4bebcc1c445e2cfbe93b55ec20a4e959f524b47ccad937a9f2f92"
+            },
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave3-40-20261012/kit/theme.ts",
+              "sha256": "814011bf75bd1041f1d678e3829697b02b2a69c62a5bfe6c2056388fd45fcb2c"
+            },
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave3-40-20261012/kit/ui.tsx",
+              "sha256": "8b248d390f33a664db81600b66b2ee1fed81b93b4946e78ba46838d0d0cf3195"
+            }
+          ]
+        }
+      ],
+      "retainedStyleVariants": [
+        {
+          "id": "component:fred-wave3-40-t15e",
+          "variantId": "fred:P6-T15e-TrendLine",
+          "aspect": "16:9",
+          "library": "fred",
+          "qa": "motion-rendered",
+          "composition": "P6-T15e-TrendLine",
+          "projectRoot": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project",
+          "mediaPolicy": "no-static-media-reference-found",
+          "sourceOriginal": [
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/components/T15e-TrendLine.tsx",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/kit/theme.ts",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/kit/ui.tsx",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/registry.ts"
+          ],
+          "entry": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project/src/index.tsx",
+          "entrySha256": "9d15e6595fea9fb86bb4d2b0a5ff8a4739af892fcf3c9ba9f492c8dc243ae122",
+          "sourceFile": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project/src/packs/fred-wave3-40-20261012/components/T15e-TrendLine.tsx",
+          "sourceFileSha256": "e877226baf3ecafea8fb1a88ec8d949295a633daf7e8bb01db600e8db7497b0e",
+          "note": "Use original semantic source/receipt as reference; variant packaging, real project media, native timing and full actual scene review required.",
+          "still": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/previews/stills/P6-T15e-TrendLine-sample.png",
+          "stillSha256": "a7fced25339cb0503071c3037759490c7dae48642320ee47780769491259effd",
+          "mp4": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/previews/P6-T15e-TrendLine.mp4",
+          "mp4Sha256": "23611c767cc89dcefb070cb3184b3a12d61f46ef681876ab0a619230a8160b07"
+        }
+      ],
+      "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+      "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+    },
+    {
+      "id": "episode-scenes-1018-t14m",
+      "label": "T14m",
+      "title": "长时间条压成短条，再拆成片段块、光标替换其中一块",
+      "via": "explain",
+      "useIds": [
+        "data",
+        "explain"
+      ],
+      "inputObjects": [
+        "剪辑软件窗口",
+        "时间条",
+        "时长标签",
+        "片段块",
+        "光标"
+      ],
+      "sourceAction": "达芬奇窗口底部一条时间条“1 小时 30 分”压缩成“10 分钟”，再放大成 5 个片段块，光标拖动、替换其中一块",
+      "nativeSeconds": 10.5,
+      "adaptation": "内容和时间点绑定本期口播：复制场景和它 import 的小件到本期工程，按本期口播改文字、素材和 cue，再出帧检查。",
+      "limitations": [
+        "个人媒体由使用者自备。",
+        "绑定本期口播：文字、素材、时间点（cue）都是本期的，换内容属于“场景级定制”（复制场景与它 import 的小件，按新口播改文字/素材/cue），不能只换 props。",
+        "时长 10.50 秒（成片原长，不是 5 秒标准件）；预览为成片片段 1080p30，带本期字幕条。",
+        "回收时记录：窗口内容为第三方测评视频",
+        "需换的素材：场景用到 5 个 staticFile（截图/录屏/Logo/字体/音效），清单见 source/STATIC-ASSETS.txt，素材未随包复制。",
+        "参数化方向（未做）：from、to、segments、windowMedia、cues",
+        "沉淀方式（回收判断）：需参数化后沉淀；最接近库组件：T14a2 A/B 耗时赛跑、T09n 等待快进；缺“时长条压缩 + 拆成片段”",
+        "预览无音轨：该期成片混了私人 BGM，且没有找到不含 BGM 的混音，去掉了音轨。",
+        "颜色已按规则改过：时间条 5 个彩色片段块（蓝/青/橙/紫/蓝）→五级灰，被替换的那一块由黄改为唯一紫 #8554E8；“写文案”绿勾→黑勾。 源码与预览一致：在该期工程克隆（即 _episodes/120，改色后的那份）里改同样的颜色字面量后只重渲本段帧区间（构图、动作、时间未动），并排对比见 color-compare.jpg。右上 FredTalk AI 角标为频道品牌标，保留。 改动文件：components/g4.tsx、scenes/C-S09.tsx、scenes/C-common.tsx。",
+        "Import ZIP, then run prepare_assets.py to restore deduplicated package assets before rendering."
+      ],
+      "timingCheck": null,
+      "styleVariants": [],
+      "retainedStyleVariants": [],
+      "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+      "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+    },
+    {
+      "id": "fred-wave2-42-t20a2",
+      "label": "T20a2",
+      "title": "成果先行开场（返修）：默认主图换单张作品",
+      "via": "illustrative-start",
+      "useIds": [
+        "images",
+        "explain"
+      ],
+      "inputObjects": [
+        "作品图/视频",
+        "钩子问题"
+      ],
+      "sourceAction": "作品墙 → 推向一张主作品，钩子落定",
+      "nativeSeconds": 5.0,
+      "adaptation": "只通过 props 换文字、素材、数量；新内容先出静帧检查容量与可读性。",
+      "limitations": [
+        "源码包保留真实实现、kit、字体与动作音效；人物素材、实际录屏与每期原片由使用者自备。",
+        "新文字、数量、媒体与口播时码需检查容量、可读性和动态。"
+      ],
+      "timingCheck": null,
+      "styleVariants": [
+        {
+          "id": "component:fred-wave2-42-t20a2",
+          "variantId": "v3:fred:component:fred-wave2-42-t20a2:16:9",
+          "aspect": "16:9",
+          "library": "fred",
+          "group": "fred",
+          "designTier": "shared-base-theme-adaptation-retains-original-composition",
+          "qa": "still-rendered",
+          "projectRoot": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project",
+          "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+          "entry": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/index.tsx",
+          "entrySha256": "9d15e6595fea9fb86bb4d2b0a5ff8a4739af892fcf3c9ba9f492c8dc243ae122",
+          "composition": "P4-T20a2-ResultFirstHook",
+          "mediaPolicy": "requires-user-media-or-override",
+          "sourceOriginal": [
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/components/T20a2-ResultFirstHook.tsx",
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/kit/theme.ts",
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/kit/ui.tsx",
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/registry.ts"
+          ],
+          "title": "成果先行开场（返修）：默认主图换单张作品",
+          "designChange": null,
+          "syntheticFixture": true,
+          "sourceFile": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave2-42-20261012/components/T20a2-ResultFirstHook.tsx",
+          "sourceFileSha256": "fa73184135ae541171e32081a88e25896b9ba8bfe1cc1a705b28e1aa2c236822",
+          "still": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/base-v3-stills/P4-T20a2-ResultFirstHook.png",
+          "stillSha256": "9195d44fd73453a618713c6f7481f1eb08f2dfc0bec7abd9a0cb910e8f1c5e0e",
+          "sourceDependencies": [
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/editorial-v3.tsx",
+              "sha256": "f2552a8128f4bebcc1c445e2cfbe93b55ec20a4e959f524b47ccad937a9f2f92"
+            },
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave2-42-20261012/kit/theme.ts",
+              "sha256": "814011bf75bd1041f1d678e3829697b02b2a69c62a5bfe6c2056388fd45fcb2c"
+            },
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave2-42-20261012/kit/ui.tsx",
+              "sha256": "8b248d390f33a664db81600b66b2ee1fed81b93b4946e78ba46838d0d0cf3195"
+            }
+          ]
+        }
+      ],
+      "retainedStyleVariants": [
+        {
+          "id": "component:fred-wave2-42-t20a2",
+          "variantId": "fred:P4-T20a2-ResultFirstHook",
+          "aspect": "16:9",
+          "library": "fred",
+          "qa": "media-fixture-rendered",
+          "composition": "P4-T20a2-ResultFirstHook",
+          "projectRoot": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project",
+          "mediaPolicy": "requires-user-media-or-override",
+          "sourceOriginal": [
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/components/T20a2-ResultFirstHook.tsx",
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/kit/theme.ts",
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/kit/ui.tsx",
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/registry.ts"
+          ],
+          "entry": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project/src/index.tsx",
+          "entrySha256": "9d15e6595fea9fb86bb4d2b0a5ff8a4739af892fcf3c9ba9f492c8dc243ae122",
+          "sourceFile": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project/src/packs/fred-wave2-42-20261012/components/T20a2-ResultFirstHook.tsx",
+          "sourceFileSha256": "fa73184135ae541171e32081a88e25896b9ba8bfe1cc1a705b28e1aa2c236822",
+          "note": "Use original semantic source/receipt as reference; variant packaging, real project media, native timing and full actual scene review required.",
+          "mp4": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/synthetic-media-motion-batch/P4-T20a2-ResultFirstHook.mp4",
+          "mp4Sha256": "b656390ae792841ef51fcb21ed96cddf913b0c76a9c0d6688ae2b83baaa7e925"
+        }
+      ],
+      "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+      "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+    }
+  ],
+  "notice": "这是当前本机候选，不是已选效果。查看具体原画面，并验证素材和完整时序。"
+}

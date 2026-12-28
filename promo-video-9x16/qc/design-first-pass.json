@@ -1,0 +1,82 @@
+{
+  "policy": "early-design-review-v1",
+  "source": "/Volumes/macwork/macwork/.meituan-catpaw/4995062118/skills/cailun-skill/promo-video-9x16/01_素材/cailun_script.txt",
+  "sourceSha256": "da46bc4e1f77f368f1665d6e81515fd6a5076ce8c98ad95a32a7837e4f7877a3",
+  "rules": {
+    "doral-motion-language.md": "7be7c5ffbad9df3b1fad495228a7e37c13c40c8830cb80c356c98d173945d80d",
+    "explanation-design-loop.md": "993df1a78d0ec46e74c93d7ea7decf6812a8eef05393caf6b6d962668fcdf11e",
+    "design-motion-system.md": "64b2806db04515c020ca78ff4b7ffb3b8379a688c951d47c46bdd289d03f5f58",
+    "motion-intent-routing.md": "0096a0865429e2e471a9eee2b96eefeb1c042bc75d0cd23bfa365fde3b7d0635"
+  },
+  "draft": "# 蔡伦.skill（cailun-skill）9:16 介绍视频导演设计稿（初稿）\n\n- **画幅与规格**：9:16 竖屏（1080×1920，30fps，原生竖版构图，不裁切横版）\n- **视觉身份**：Doral 普鲁士蓝 `#0F4872`（中上 50%/22% 柔光散开，暗角 `#021628`，底部地光 `#20567E`）× 暖卡其 `#DCCBBA`，暖白 `#F8F3ED` 仅作局部阅读面；真实终端、HTML 电子书与原图保留原色；全程无 FredTalk / FredTalk AI 角标，无固定自我介绍；作者署名 Doral。\n- **录音状态**：本轮为无正式录音阶段，按口播逐字稿估时（约 78 秒，6 个语义场）；待正式录音/SRT 到位后再对齐最终时码并推进短样与全片。\n- **一句话主线**：解决「几十小时视频课直接喂 AI 极耗 Token」的痛点，用可见的本地处理流水线与真实离线带图电子书结果，讲清蔡伦.skill 如何本地零 Token 扛下重活、把几十小时视频课压成十分钟可读的书。\n\n## S01 开场：硬盘吃灰与 Token 吸干\n\n原话：你硬盘里是不是也存了几十个小时的网课和线下录屏，买完从来没打开过？想直接把视频丢给 AI 总结，结果传了没几个，Token 额度直接被吸干。\nB-roll：演出「视频直接灌入云端 AI → Token 槽瞬间见底」的可见因果：上半屏一叠带时长的课程视频文件涌向云端 AI 入口，右侧 Token 进度条从 100% 剧烈下跌至红区告警（示意标注），前 2 秒即出现视频堆积与额度骤降的强反差，静音也能一眼看懂「传视频烧光 Token」。\n运动：9:16 竖屏上方留 40% 普鲁士蓝柔光安静空间，核心焦点为中部堆叠的课程视频卡片与右侧 Token 计量条；各视频卡片按 60ms 错峰滑入堆积（ease-out），随后向云端节点汇聚，计量条外框先绘出、内部液面按变速曲线急坠、告警红标滞后 3 帧弹出，保持原构图稳定不整屏晃动。\n路由：待检索本地 3D/动效库与 Fred 库中适合 9:16 开场反差与计量条急降的组件，优先复用原生竖版，不足则自制分层 SVG 解释动画。\n检索：establish-hook | 9:16 开场 视频堆积 额度下降 反差\n检索：show-result | 进度条 计量 数值急降 告警\n\n## S02 原理拆解：本地挂跑 vs 云端硬扛\n\n原话：因为让大模型直接读视频，逐帧看画面、听长音频，是所有任务里最烧 Token 的。但真正费力的活，像语音转写、抽画面、砍掉重复帧、对齐时间轴，完全不用花大模型一分钱，直接挂在自己电脑本地就能跑完。\nB-roll：演出「上下/左右职责切分」的不可见机制：上部呈现大模型逐帧吞吐视频帧+长波形音频导致 Token 计费跳表，随后一条卡其色分割线把四个重活（语音转写、抽画面、砍重复帧、对齐时间轴）拉落到本地电脑机箱/本地进程框中稳定运转，本地标签显示「本地挂跑 · 0 Token」（示意），直观解释为什么 Token 能大幅下降。\n运动：先由 S01 的云端节点承接展开为上半区「云端读视频」结构，分割线自左向右 stroke 绘制完成（约 0.35s），四个任务模块逐个从上方脱离、按错峰曲线落入下半区本地计算盒内，盒内齿轮/进度微动保持低干扰，落定后留 0.8s 停读让观众看清分工。\n路由：待检索两库中表达对比分工、任务分流与节点落位的竖版组件。\n检索：compare | 云端 大模型 本地执行 分工 对比\n检索：relationships | 任务分流 本地处理 节点归类 因果\n\n## S03 蔡伦流水线：砍掉 90% 废帧，只把变化帧给 AI\n\n原话：所以我做了这个叫「蔡伦」的 Skill。把装满课程视频的文件夹甩进去，它在本地先用高精度语音模型转逐字稿，有现成字幕还能零点一秒秒导；接着自动砍掉百分之九十的静态废画面和老师走动遮挡，只挑黑板或 PPT 真正变了的那几帧，最后才交给 AI 识字和提炼要点。\nB-roll：演出「文件夹 → 本地四步过滤漏斗 → 极少量变化帧交给 AI」的完整过程：一条连续时间轴上铺开 10 个视频缩略帧，dhash 扫描光带掠过，9 个静态重复帧与 1 个遮挡帧变暗坍缩移除，仅留下 2 个黑板/PPT 真正变化的清晰帧送入末端 AI 识字与提炼节点，静音即可看清 90% 废帧如何被过滤。\n运动：顶部「蔡伦.skill」卡其色主标轻柔入场后固定；中部时间轴轨道先绘出，10 帧卡片错峰展开，扫描框匀速略带缓动掠过，废帧分批缩小淡出，保留的 2 帧自动居中放大聚拢并连线至底部 AI 节点；每步间隔清晰不抢戏。\n路由：待检索两库中步骤流程、过滤筛选、卡片队列与时间轴抽帧类组件。\n检索：steps | 多步骤 流程 过滤 筛选 节点\n检索：relationships | 时间轴 去重 抽帧 汇聚到AI\n\n## S04 结果证据：语音+黑板缝合成离线 HTML 电子书\n\n原话：以前只转语音，老师写在黑板和 PPT 上的公式框架全丢；现在蔡伦按时间中点把画面原文、高清原图和老师逐字原话严丝合缝拼在一起，直接生成双击浏览器就能打开的离线 HTML 电子书，点图能放大看小字，多集还能自动汇总全课总览。\nB-roll：前半段用同尺度上下对照演「只转语音（纯文字缺公式黑板）vs 蔡伦缝合（黑板原图+画面原文+逐字原话按时间中点对齐）」；后半段切换到真实离线 HTML 电子书页面展示（左侧目录、点黑板原图弹出灯箱放大看小字、多集汇总 `00_全课速通总览.html`），保持真实浏览器原色不染色。\n运动：对照卡片左右/上下分件入场，时间中点对齐线将语音条与黑板帧精准扣合后，画面自然推展为真实 HTML 电子书视窗，光标移至黑板缩略图点击触发灯箱放大（预备→点击涟漪→放大留读 1.2s），确保小字清晰可读。\n路由：待检索两库中对比卡片、真实界面聚焦、光标点击放大与产品结果展示组件。\n检索：compare | 纯文字 缺失 vs 图文对齐 结果对照\n检索：operate-ui | 浏览器 界面 光标点击 图片放大 展示\n\n## S05 实用细节：单集试点 + 课程/讲题双模式\n\n原话：超过两集默认先拿最短的一集跑样稿给你确认，不怕白等返工；不管是线下分享、内部培训，还是考研考证的讲题录屏，切一下模式都能直接出逐题解析。\nB-roll：演出「10 集队列中自动高亮最短的 1 集先跑出样稿 ✓ 确认后再批量放行」的防返工机制，随后底部模式切换胶囊从「通用课程模式（`lecture`）」顺滑切换至「讲题刷题模式（`qa`）」，卡片预览由章节讲义切换为「题干 + 选项 + 老师原话 + 答案」结构。\n运动：多集队列先以等距胶囊列出，最短一集独立抬升并点亮卡其描边、跑完确认勾选后其余集数才依次点亮；模式开关滑块带缓动位移，对应内容卡内部标题、图标、标签错峰切换，避免整卡硬闪。\n路由：待检索两库中列表选中、状态切换与双模式对比卡片组件。\n检索：steps | 队列 试点 确认 批量执行\n检索：compare | 双模式 切换 课程讲义 逐题解析\n\n## S06 收口：竹简成书，开源获取\n\n原话：古人把一车竹简压成几页纸，蔡伦把几十小时视频课压成十分钟能读完的书。项目已经开源，搜 cailun-skill 就能找到，评论区扣「蔡伦」也发你。\nB-roll：视觉呼应品牌核心隐喻：一叠厚重的视频时长条/竹简意象在屏幕中央向内收束压缩，化为一本轻薄精致的卡其色电子书封页（印有 `蔡伦.skill · cailun-skill`），底部浮出干净的搜索提示胶囊「搜索 cailun-skill / 评论区扣 蔡伦」（不放任何网址链接），搭配 Doral 普鲁士蓝滚动文字墙（`CAILUN / DORAL`）轻度垫底收尾。\n运动：背景普鲁士蓝柔和聚光配极淡滚动字墙缓慢运行；前景厚重视频条向中心加速压缩并顺滑形变为书页轮廓，主标题与搜索胶囊分两拍错峰落定并留 1.5s 完整停读，Doral 无声 IP 情绪反应可在确认获取拍点作为右下角轻点缀（不张口不对嘴型）。\n路由：待检索两库中收尾聚焦、品牌落版与本地 `mf-doral-perspective-text-wall` 9:16 原生竖版背景。\n检索：handoff | 压缩 收束 落版 标题 结尾\n检索：emphasize | 关键词 滚动文字墙 品牌收尾 9:16\n",
+  "draftSha256": "ac2f3f935bbca35f0ff46a419e6832f276dffe04e2432c647b70fe2cbb04bae4",
+  "initialSearches": {
+    "version": {
+      "fred": "2d8141c738dcfcd6e2ad59f0d8bab3f6301ea50d869d8db516636251ea5c2a2a",
+      "local": "1986b27d6a74d018af40c05a73d830ccdc9d7521d107c5a511ff8d527cd33a86",
+      "grade": "418e5e262f20698c7ccf9e6c0209f1a7c58a9de8653afe3aed6f1e8d8fb15afb"
+    },
+    "scenes": {
+      "S01": [
+        {
+          "path": "qc/design-searches/51da7e846de4ffbcf9551b10385c0b86cf3a3312a56fa73647dd8cb104f36846.json",
+          "sha256": "76ba0be2878c4c80a409a52e72841f3eb23f9b34e67c402e6b7e401cece6b83b"
+        },
+        {
+          "path": "qc/design-searches/782d9b8d890ad1029c7c129afe9d627ef2d7f58004563305422c010f1d865b0e.json",
+          "sha256": "8001067c0f1429638bb98f1e855699946643549a657ec7917f51450913f18e83"
+        }
+      ],
+      "S02": [
+        {
+          "path": "qc/design-searches/fd058814b816f8c4427364df0c56c431b9c388c1437f986b6a1dc0696014d496.json",
+          "sha256": "9a1f7d40e44cddefaa7c263099aae48f8ec6e1ae3b3e851264cfac3d1534a256"
+        },
+        {
+          "path": "qc/design-searches/7db2ea21a6b0f67815bd1bf8143904600474d8c1fc8303af69a6e49d8cda0dfd.json",
+          "sha256": "51272c83e4b267cba6250ee3d000d92d316485648bce1c1715923bc25d81a9ea"
+        }
+      ],
+      "S03": [
+        {
+          "path": "qc/design-searches/d74dd8477f8346b61e0b1c049d28ce392144afe5f5dcf7028a890d687031af59.json",
+          "sha256": "cc37809502e2be353669bbb1ef9a85607e3cc08deff7375eee654aedfed52aae"
+        },
+        {
+          "path": "qc/design-searches/d00d29988fb2c2469c3c692e2be9b81ef0f44973b385bffd7a36137dccfb67a0.json",
+          "sha256": "bdbcefd0cb68ba2750d05012dfa2ade1648bf0d03edb149805cdd0ebfb857182"
+        }
+      ],
+      "S04": [
+        {
+          "path": "qc/design-searches/e8cb8bde6968fea8f8445ae2d6e031dcb51e4896eefe9e96b6c675d5e9f020fa.json",
+          "sha256": "c9e740fc2c0f8baff53bdbb68048f9a2f946c64f14fa3cfc9aff09ef54de0974"
+        },
+        {
+          "path": "qc/design-searches/9ba46550f70ef91fe02520aa953678359486e1528dd908cc236d41f053cfde33.json",
+          "sha256": "a188b6d888c8b9506c59bc8d7cba8e579ae40ab6cbfd5dccb9c75dfdd08b5eab"
+        }
+      ],
+      "S05": [
+        {
+          "path": "qc/design-searches/743d2f72b42bfac291579f0f832bd2bce36a6acaaeca44decc3b508ad706d393.json",
+          "sha256": "f66b04e6a83f92b94a5f89f214faacc067b97f0b242d4a2a56edad31c14b25cf"
+        },
+        {
+          "path": "qc/design-searches/c2f8bea4d397cec40a9de1f79b3fac6c95dc33b0e48ace5020c44c6dbf6a3801.json",
+          "sha256": "4182fb740ebbe5e024a1eeecbbbb612bf3ac28c5ab70a3caa70ec2f2e69c840b"
+        }
+      ],
+      "S06": [
+        {
+          "path": "qc/design-searches/f2171188f3878e524a39e4ba18e12d4f5dce0af0b9a124c7674d0759aaf1b7eb.json",
+          "sha256": "36355f65cab5807e277ab807bef14c2fa3d29c19d531e6d90e8186602fb300c8"
+        },
+        {
+          "path": "qc/design-searches/c4e6b3359ab51a23c9bfff3e2a20adfbc071ea2faf129ae61adf8e67b87cd0c3.json",
+          "sha256": "ba85d5377eeed7723a15005a4984fcc825ab75dfd1740ddb550ba4f7fe98f515"
+        }
+      ]
+    }
+  }
+}

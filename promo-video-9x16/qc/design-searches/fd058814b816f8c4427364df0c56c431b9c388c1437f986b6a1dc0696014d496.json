@@ -1,0 +1,2248 @@
+{
+  "intent": "compare",
+  "query": "云端 大模型 本地执行 分工 对比",
+  "searchOk": true,
+  "catalogSha256": "2d8141c738dcfcd6e2ad59f0d8bab3f6301ea50d869d8db516636251ea5c2a2a",
+  "localLibrary": {
+    "status": "available",
+    "catalogSha256": "1986b27d6a74d018af40c05a73d830ccdc9d7521d107c5a511ff8d527cd33a86",
+    "gradeSha256": "418e5e262f20698c7ccf9e6c0209f1a7c58a9de8653afe3aed6f1e8d8fb15afb",
+    "query": "云端 大模型 本地执行 分工 对比",
+    "ids": [
+      "mf-12-ai-input",
+      "vm-cli-typer",
+      "mf-08-claude-edit",
+      "mf-27-giga",
+      "mf-diagonal-portrait-reveal",
+      "mf-diagonal-mixed-reveal",
+      "rc-split-screen",
+      "vm-ruler-progress"
+    ],
+    "routerResult": {
+      "query": "云端 大模型 本地执行 分工 对比",
+      "options": {
+        "top": 30
+      },
+      "results": [
+        {
+          "asset": {
+            "id": "mf-12-ai-input",
+            "name": "AI 输入页面（可换 AI 品牌与模型）",
+            "source": "MotionFace复刻",
+            "folder": "MotionFace-AI输入页面-可换AI-复刻组件",
+            "aspect": "16:9",
+            "resolution": "1280x720",
+            "durationSec": 6,
+            "fps": 30,
+            "seamlessLoop": false,
+            "categories": [
+              "AI产品演示",
+              "代码与CLI"
+            ],
+            "triggers": [
+              "AI输入框",
+              "提问框",
+              "打字",
+              "发送",
+              "光标点击",
+              "Claude",
+              "Gemini",
+              "ChatGPT",
+              "GPT",
+              "思考动画"
+            ],
+            "useCases": "AI 对话产品演示、教程开头展示提问过程、多模型对比评测开场",
+            "replaceable": {
+              "text": "顶部欢迎语、输入框提问文本、模型名称",
+              "media": "内置多品牌图标（Claude / Gemini / GPT 等）可自由切换",
+              "theme": "明暗背景、输入框配色与光标波纹色",
+              "limits": "单行输入建议英文 ≤62 字符、中文 ≤32 字",
+              "aspectNotes": "竖屏提示框置中、输入文字自动折行，工具栏和提交动画保留。"
+            },
+            "previewHtml": "MotionFace-AI输入页面-可换AI-复刻组件/preview.html",
+            "defaultMp4": "MotionFace-AI输入页面-可换AI-复刻组件/default.mp4",
+            "variantAMp4": "MotionFace-AI输入页面-可换AI-复刻组件/variant-a.mp4",
+            "variantBMp4": "MotionFace-AI输入页面-可换AI-复刻组件/variant-b.mp4",
+            "compareImg": "MotionFace-AI输入页面-可换AI-复刻组件/compare-reference.jpg",
+            "variantsImg": "MotionFace-AI输入页面-可换AI-复刻组件/variants-preview.jpg",
+            "readme": "MotionFace-AI输入页面-可换AI-复刻组件/README.md",
+            "renderCmd": "node \"MotionFace-AI输入页面-可换AI-复刻组件/render-local.mjs\"",
+            "supportsMediaUpload": false,
+            "tier": "S",
+            "availability": "local-rendered",
+            "aspectPolicy": "multi-aspect-verified",
+            "aspectVariants": {
+              "9:16": {
+                "aspect": "9:16",
+                "folder": "MotionFace-内容动效横竖版第一批-适配组件/mf-12-ai-input-9x16",
+                "sourceEntry": "MotionFace-内容动效横竖版第一批-适配组件/mf-12-ai-input-9x16/engine.js",
+                "previewHtml": "MotionFace-内容动效横竖版第一批-适配组件/mf-12-ai-input-9x16/preview.html",
+                "renderCmd": "python3.12 \"MotionFace-内容动效横竖版第一批-适配组件/render-native.py\" \"MotionFace-内容动效横竖版第一批-适配组件/mf-12-ai-input-9x16\" default \"MotionFace-内容动效横竖版第一批-适配组件/mf-12-ai-input-9x16/native-new.mp4\"",
+                "defaultMp4": "MotionFace-内容动效横竖版第一批-适配组件/mf-12-ai-input-9x16/native-preview.mp4",
+                "poster": "MotionFace-内容动效横竖版第一批-适配组件/mf-12-ai-input-9x16/native-still-2.jpg",
+                "verification": "MotionFace-内容动效横竖版第一批-适配组件/mf-12-ai-input-9x16/native-verify.json",
+                "resolution": "540x960",
+                "fps": 24,
+                "durationSec": 6.0,
+                "presetFile": "MotionFace-内容动效横竖版第一批-适配组件/mf-12-ai-input-9x16/presets.js",
+                "hdRenderCmd": "NATIVE_WIDTH=1080 python3.12 \"MotionFace-内容动效横竖版第一批-适配组件/render-native.py\" \"MotionFace-内容动效横竖版第一批-适配组件/mf-12-ai-input-9x16\" default \"MotionFace-内容动效横竖版第一批-适配组件/mf-12-ai-input-9x16/native-hd-new.mp4\"",
+                "sourceSha256": "a8afe1158d9681974864d25e344e1e9f018807bd303120298b060eacb58a9cc4",
+                "verificationSha256": "bc26add8a91dd59bb8006f47798e0058cb02ce42dbad98b6f28566cb54660dce"
+              }
+            },
+            "supportedAspects": [
+              "16:9",
+              "9:16"
+            ],
+            "aspectNote": "竖屏提示框置中、输入文字自动折行，工具栏和提交动画保留。",
+            "previewVariants": [
+              {
+                "label": "16:9 原生原版",
+                "aspect": "16:9",
+                "src": "MotionFace-AI输入页面-可换AI-复刻组件/default.mp4"
+              },
+              {
+                "label": "9:16 原生适配",
+                "aspect": "9:16",
+                "src": "MotionFace-内容动效横竖版第一批-适配组件/mf-12-ai-input-9x16/native-preview.mp4",
+                "previewHtml": "MotionFace-内容动效横竖版第一批-适配组件/mf-12-ai-input-9x16/preview.html",
+                "renderCmd": "python3.12 \"MotionFace-内容动效横竖版第一批-适配组件/render-native.py\" \"MotionFace-内容动效横竖版第一批-适配组件/mf-12-ai-input-9x16\" default \"MotionFace-内容动效横竖版第一批-适配组件/mf-12-ai-input-9x16/native-new.mp4\""
+              }
+            ],
+            "routeStatus": "source-present",
+            "sourceEntry": "MotionFace-AI输入页面-可换AI-复刻组件/engine.js",
+            "routeOrigin": "native-catalog",
+            "referenceStills": [
+              "MotionFace-AI输入页面-可换AI-复刻组件/variants-preview.jpg",
+              "MotionFace-AI输入页面-可换AI-复刻组件/compare-reference.jpg"
+            ],
+            "previewOnDisk": true,
+            "styleVariants": [
+              {
+                "id": "mf-12-ai-input",
+                "variantId": "v3:2d:mf-12-ai-input:16:9",
+                "aspect": "16:9",
+                "library": "motionface",
+                "group": "2d",
+                "designTier": "common-source-style-v3",
+                "qa": "keyframe-rendered",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D",
+                "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/source/MotionFace-AI输入页面-可换AI-复刻组件/preview.html",
+                "entrySha256": "8feb274bfced170a37d173251bf68000404143d8448a914068a36cd0e3c37b68",
+                "sourceOriginal": "MotionFace-AI输入页面-可换AI-复刻组件/preview.html",
+                "duration": 6,
+                "proofQualification": "native UI preserved; keyframe verification only",
+                "renderCmd": "python3 \"/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/render-route.py\" \"mf-12-ai-input\" \"16:9\" \"/absolute/output.mp4\"",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/keyframes/mf-12-ai-input_16x9_2.jpg",
+                "stillSha256": "329c7f4a92705c9a2417f45f5ca350bcc26684022cd4793e1964fde9b5b528c3",
+                "sourceDependencies": [
+                  {
+                    "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/render-route.py",
+                    "sha256": "f5fe69f04ad3ffd2966b816b9a328f3d4f9e479e401b0ad17761d2aac7e3ee32"
+                  },
+                  {
+                    "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/source/MotionFace-AI输入页面-可换AI-复刻组件/engine.js",
+                    "sha256": "5f58ac3bdb2c3e932e9cd98c5569970edb3f75a0d167d733b1976cbeeba5c124"
+                  },
+                  {
+                    "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/source/MotionFace-AI输入页面-可换AI-复刻组件/presets.js",
+                    "sha256": "21c1900232ace319bdf84de512d53dbcfa1b77f8d6d4b434d93d7b4fed77e930"
+                  }
+                ]
+              },
+              {
+                "id": "mf-12-ai-input",
+                "variantId": "v3:2d:mf-12-ai-input:9:16",
+                "aspect": "9:16",
+                "library": "motionface",
+                "group": "2d",
+                "designTier": "common-source-style-v3",
+                "qa": "keyframe-rendered",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D",
+                "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/source/MotionFace-内容动效横竖版第一批-适配组件/mf-12-ai-input-9x16/preview.html",
+                "entrySha256": "3c51c1e0904c6bda55baa191862f0235a76ac7a0625f3d6bcf5be2ebdecc296f",
+                "sourceOriginal": "MotionFace-内容动效横竖版第一批-适配组件/mf-12-ai-input-9x16/preview.html",
+                "duration": 6.0,
+                "proofQualification": "native UI preserved; keyframe verification only",
+                "renderCmd": "python3 \"/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/render-route.py\" \"mf-12-ai-input\" \"9:16\" \"/absolute/output.mp4\"",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/keyframes/mf-12-ai-input_9x16_2.jpg",
+                "stillSha256": "21a829f4e1d7297b235954e1f0ed7e34daa39305c310cf81e82bce7dea6ef67c",
+                "sourceDependencies": [
+                  {
+                    "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/render-route.py",
+                    "sha256": "f5fe69f04ad3ffd2966b816b9a328f3d4f9e479e401b0ad17761d2aac7e3ee32"
+                  },
+                  {
+                    "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/source/MotionFace-内容动效横竖版第一批-适配组件/mf-12-ai-input-9x16/engine.js",
+                    "sha256": "a8afe1158d9681974864d25e344e1e9f018807bd303120298b060eacb58a9cc4"
+                  },
+                  {
+                    "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/source/MotionFace-内容动效横竖版第一批-适配组件/mf-12-ai-input-9x16/native-format.js",
+                    "sha256": "ed7c4b175bfa3bbfc4052739f1fb9f9e597e27bdb11ff85d958ac92d66407f4d"
+                  },
+                  {
+                    "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/source/MotionFace-内容动效横竖版第一批-适配组件/mf-12-ai-input-9x16/presets.js",
+                    "sha256": "8c6af4b7bc3a3936428bea6cc7fb81c5f82108c9a8e09787b3f23b896a177714"
+                  }
+                ]
+              }
+            ],
+            "retainedStyleVariants": [
+              {
+                "id": "mf-12-ai-input",
+                "variantId": "local:mf-12-ai-input:16:9",
+                "aspect": "16:9",
+                "library": "motionface",
+                "qa": "motion-rendered",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/source/MotionFace-AI输入页面-可换AI-复刻组件/preview.html",
+                "entrySha256": "99af82a079f319fd165561c025ae32c8cc2b076bc7fda574e4f8c01bfe739a3b",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库",
+                "origin": "MotionFace-AI输入页面-可换AI-复刻组件/preview.html",
+                "note": "Preserve original native geometry/animation; apply actual user inputs; prior route status is not a final-shot approval.",
+                "sourceFile": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/source/MotionFace-AI输入页面-可换AI-复刻组件/engine.js",
+                "sourceFileSha256": "90ed9d7693aa558ba70c9e69452ad0c76aa44fcf3ec42b96768ce50495f7b0cd",
+                "renderCmd": "cd \"/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库\" && python3.12 render-route.py mf-12-ai-input 16:9 \"/absolute/output.mp4\" --project \"/absolute/project.json\"",
+                "mp4": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/full-motion/mf-12-ai-input_16x9_full.mp4",
+                "mp4Sha256": "42aba41aa607e284cb846dcb6b34c334e8eb0e463fd70d0afcd031e680abe006",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/keyframes/mf-12-ai-input_16x9_2.jpg",
+                "stillSha256": "ec86d26c2e3751a7024ed02041c728a9f5c5225d8f8c49723558935d7f15c531"
+              },
+              {
+                "id": "mf-12-ai-input",
+                "variantId": "local:mf-12-ai-input:9:16",
+                "aspect": "9:16",
+                "library": "motionface",
+                "qa": "motion-rendered",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/source/MotionFace-内容动效横竖版第一批-适配组件/mf-12-ai-input-9x16/preview.html",
+                "entrySha256": "a2ae48ac80f7a5da5e75e1b3f6dbf136a298ba8434e989e3d04067a784897a0e",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库",
+                "origin": "MotionFace-内容动效横竖版第一批-适配组件/mf-12-ai-input-9x16/preview.html",
+                "note": "Preserve original native geometry/animation; apply actual user inputs; prior route status is not a final-shot approval.",
+                "sourceFile": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/source/MotionFace-内容动效横竖版第一批-适配组件/mf-12-ai-input-9x16/engine.js",
+                "sourceFileSha256": "80403dcc10ea55fe0075d7eaf1b319f4a83bfb9e0c04635828ade1206cf6ad6b",
+                "renderCmd": "cd \"/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库\" && python3.12 render-route.py mf-12-ai-input 9:16 \"/absolute/output.mp4\" --project \"/absolute/project.json\"",
+                "mp4": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/full-motion/mf-12-ai-input_9x16_full.mp4",
+                "mp4Sha256": "a136f0fa69a8bad3ef7afebfa3117b78cc09d427b659ddcc11909377ab551baa",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/keyframes/mf-12-ai-input_9x16_2.jpg",
+                "stillSha256": "2ddceda3a5dd8b1621d3b8f0d94f2d74de2ab4fd8e62bbaf0dc457a77b4b0780"
+              }
+            ],
+            "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+            "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+          },
+          "score": 101,
+          "matched": [
+            "对比",
+            "模型",
+            "claude",
+            "gemini",
+            "gpt",
+            "ai输入框",
+            "cli"
+          ]
+        },
+        {
+          "asset": {
+            "id": "vm-cli-typer",
+            "name": "多模型 CLI 打字动画（可换图标与模型名）",
+            "source": "VibeMotion复刻",
+            "folder": "VibeMotion-CLI多模型打字动画-复刻组件",
+            "aspect": "16:9",
+            "resolution": "1280x720",
+            "durationSec": 8,
+            "fps": 30,
+            "seamlessLoop": false,
+            "categories": [
+              "代码与CLI",
+              "AI产品演示"
+            ],
+            "triggers": [
+              "CLI",
+              "终端",
+              "打字动画",
+              "提示词",
+              "Claude Code",
+              "Gemini",
+              "Codex",
+              "DeepSeek",
+              "命令行",
+              "代码演示",
+              "typer",
+              "prompt"
+            ],
+            "useCases": "AI 编程工具/Agent 演示、提示词教学视频、技术产品发布会命令行特写",
+            "replaceable": {
+              "text": "模型名称 modelName、版本号 modelVersion、副标题与路径 workspacePath、提示词 prompt、思考态文案 thinkingStatus、流式输出 responseLines[]",
+              "media": "内置 claude / gemini / codex / deepseek 四个矢量徽标，并支持上传任意 PNG/SVG 自定义品牌图标（modelIconUrl）",
+              "theme": "终端背景与强调色 accentColor / bgStart / bgEnd、3D 倾斜起止角度 tiltStartDeg / tiltEndDeg",
+              "limits": "prompt 建议 15–80 字以适配 8 秒打字节奏；超长文本建议适当增加 durationSec",
+              "aspectNotes": "原终端画面重新按竖幅宽度布置窗口和响应正文，换项目 JSON 和图标。"
+            },
+            "previewHtml": "VibeMotion-CLI多模型打字动画-复刻组件/preview.html",
+            "defaultMp4": "VibeMotion-CLI多模型打字动画-复刻组件/default.mp4",
+            "variantAMp4": "VibeMotion-CLI多模型打字动画-复刻组件/variant-a.mp4",
+            "variantBMp4": "VibeMotion-CLI多模型打字动画-复刻组件/variant-b.mp4",
+            "compareImg": "",
+            "variantsImg": "VibeMotion-CLI多模型打字动画-复刻组件/variants-preview.jpg",
+            "readme": "VibeMotion-CLI多模型打字动画-复刻组件/README.md",
+            "renderCmd": "node \"VibeMotion-CLI多模型打字动画-复刻组件/render-local.mjs\"",
+            "supportsMediaUpload": true,
+            "tier": "S",
+            "availability": "local-rendered",
+            "aspectPolicy": "multi-aspect-verified",
+            "aspectVariants": {
+              "9:16": {
+                "aspect": "9:16",
+                "folder": "MotionFace-Vibe与照片墙原生画幅-适配组件",
+                "sourceEntry": "MotionFace-Vibe与照片墙原生画幅-适配组件/cli/engine.js",
+                "presetFile": "MotionFace-Vibe与照片墙原生画幅-适配组件/输出/vm-cli-typer-9x16-v2.json",
+                "previewHtml": "MotionFace-Vibe与照片墙原生画幅-适配组件/preview-local.html?template=vm-cli-typer&aspect=9%3A16",
+                "renderCmd": "python3.12 \"MotionFace-Vibe与照片墙原生画幅-适配组件/render.py\" vm-cli-typer 9:16 \"/绝对路径/新输出.mp4\" --project \"MotionFace-Vibe与照片墙原生画幅-适配组件/输出/vm-cli-typer-9x16-v2.json\"",
+                "defaultMp4": "MotionFace-Vibe与照片墙原生画幅-适配组件/输出/vm-cli-typer-9x16-v2.mp4",
+                "poster": "MotionFace-Vibe与照片墙原生画幅-适配组件/输出/vm-cli-typer-9x16-v2-2.jpg",
+                "verification": "MotionFace-Vibe与照片墙原生画幅-适配组件/输出/vm-cli-typer-9x16-v2.verify.json",
+                "resolution": "540x960",
+                "fps": 24,
+                "durationSec": 8.0,
+                "sourceSha256": "aa3b26d84e2f6a8a51927b17e272f6340164496726258be0334a42e4179f0474",
+                "verificationSha256": "e164217ebd05d1bab133e2c3ec4d7fbf57302dab2646f52d58c4dc19eb599e3b"
+              }
+            },
+            "supportedAspects": [
+              "16:9",
+              "9:16"
+            ],
+            "aspectNote": "原终端画面重新按竖幅宽度布置窗口和响应正文，换项目 JSON 和图标。",
+            "previewVariants": [
+              {
+                "label": "16:9 原生原版",
+                "aspect": "16:9",
+                "src": "VibeMotion-CLI多模型打字动画-复刻组件/default.mp4"
+              },
+              {
+                "label": "9:16 原生适配",
+                "aspect": "9:16",
+                "src": "MotionFace-Vibe与照片墙原生画幅-适配组件/输出/vm-cli-typer-9x16-v2.mp4",
+                "previewHtml": "MotionFace-Vibe与照片墙原生画幅-适配组件/preview-local.html?template=vm-cli-typer&aspect=9%3A16",
+                "renderCmd": "python3.12 \"MotionFace-Vibe与照片墙原生画幅-适配组件/render.py\" vm-cli-typer 9:16 \"/绝对路径/新输出.mp4\" --project \"MotionFace-Vibe与照片墙原生画幅-适配组件/输出/vm-cli-typer-9x16-v2.json\""
+              }
+            ],
+            "routeStatus": "source-present",
+            "sourceEntry": "VibeMotion-CLI多模型打字动画-复刻组件/engine.js",
+            "routeOrigin": "native-catalog",
+            "referenceStills": [
+              "VibeMotion-CLI多模型打字动画-复刻组件/variants-preview.jpg"
+            ],
+            "previewOnDisk": true,
+            "styleVariants": [
+              {
+                "id": "vm-cli-typer",
+                "variantId": "v3:2d:vm-cli-typer:16:9",
+                "aspect": "16:9",
+                "library": "motionface",
+                "group": "2d",
+                "designTier": "common-source-style-v3",
+                "qa": "keyframe-rendered",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D",
+                "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/source/VibeMotion-CLI多模型打字动画-复刻组件/preview.html",
+                "entrySha256": "c53b66684b64dff8d5e6f57a9fbb282c71c60bb4a0b211360c4d228549540088",
+                "sourceOriginal": "VibeMotion-CLI多模型打字动画-复刻组件/preview.html",
+                "duration": 8,
+                "proofQualification": "common style adaptation/preserved native UI; keyframe verification only",
+                "renderCmd": "python3 \"/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/render-route.py\" \"vm-cli-typer\" \"16:9\" \"/absolute/output.mp4\"",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/keyframes/vm-cli-typer_16x9_2.jpg",
+                "stillSha256": "33cb915ec4532665fcec187e83b162d5721610dca2f8fc3a966b783e93736d4a",
+                "sourceDependencies": [
+                  {
+                    "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/render-route.py",
+                    "sha256": "f5fe69f04ad3ffd2966b816b9a328f3d4f9e479e401b0ad17761d2aac7e3ee32"
+                  }
+                ]
+              },
+              {
+                "id": "vm-cli-typer",
+                "variantId": "v3:2d:vm-cli-typer:9:16",
+                "aspect": "9:16",
+                "library": "motionface",
+                "group": "2d",
+                "designTier": "common-source-style-v3",
+                "qa": "keyframe-rendered",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D",
+                "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/source/MotionFace-Vibe与照片墙原生画幅-适配组件/preview-local.html?template=vm-cli-typer&aspect=9%3A16",
+                "entrySha256": "7418def462fb86406ed1c1d8465fa9c0a34c6e26820bc85cce744176959aea4e",
+                "sourceOriginal": "MotionFace-Vibe与照片墙原生画幅-适配组件/preview-local.html?template=vm-cli-typer&aspect=9%3A16",
+                "duration": 8.0,
+                "proofQualification": "common style adaptation/preserved native UI; keyframe verification only",
+                "renderCmd": "python3 \"/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/render-route.py\" \"vm-cli-typer\" \"9:16\" \"/absolute/output.mp4\"",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/keyframes/vm-cli-typer_9x16_2.jpg",
+                "stillSha256": "66270e5cf0344c835d464d077315a11428cfc78ed2d709c2fcbde0c90e250671",
+                "sourceDependencies": [
+                  {
+                    "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/render-route.py",
+                    "sha256": "f5fe69f04ad3ffd2966b816b9a328f3d4f9e479e401b0ad17761d2aac7e3ee32"
+                  }
+                ]
+              }
+            ],
+            "retainedStyleVariants": [
+              {
+                "id": "vm-cli-typer",
+                "variantId": "local:vm-cli-typer:16:9",
+                "aspect": "16:9",
+                "library": "motionface",
+                "qa": "motion-rendered",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/source/VibeMotion-CLI多模型打字动画-复刻组件/preview.html",
+                "entrySha256": "c8e2abd1125faf7aeb192e5bf59e5bbabaf26ea7aa4fcf78439a63685ad66348",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库",
+                "origin": "VibeMotion-CLI多模型打字动画-复刻组件/preview.html",
+                "note": "Preserve original native geometry/animation; apply actual user inputs; prior route status is not a final-shot approval.",
+                "sourceFile": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/source/VibeMotion-CLI多模型打字动画-复刻组件/engine.js",
+                "sourceFileSha256": "903304fce143f2957224bf5f1b184ea03c799f46a08448078f11e0a8e17c43dd",
+                "renderCmd": "cd \"/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库\" && python3.12 render-route.py vm-cli-typer 16:9 \"/absolute/output.mp4\" --project \"/absolute/project.json\"",
+                "mp4": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/full-motion/vm-cli-typer_16x9_full.mp4",
+                "mp4Sha256": "34a389cb4b675b21e7e892c925195a2cef5e70aa2cbf9e9c3fb5563f3f0c08b0",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/keyframes/vm-cli-typer_16x9_2.jpg",
+                "stillSha256": "882431ce9755cfb19a10f890af3c2269560e8299cfe0dc92b786410e7aba153e",
+                "motionSample": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/vm-cli-typer_motion-sample.mp4",
+                "motionSampleSha256": "b2d2e10d291ddfe95886218bc64f21896a3df8b3da000afc885fa6ba09ec7940"
+              },
+              {
+                "id": "vm-cli-typer",
+                "variantId": "local:vm-cli-typer:9:16",
+                "aspect": "9:16",
+                "library": "motionface",
+                "qa": "motion-rendered",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/source/MotionFace-Vibe与照片墙原生画幅-适配组件/preview-local.html?template=vm-cli-typer&aspect=9%3A16",
+                "entrySha256": "e7a62aae4d298cbcf6e927958ffc410777c8e7d3f4b34c8a369a3828b4a1f1d7",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库",
+                "origin": "MotionFace-Vibe与照片墙原生画幅-适配组件/preview-local.html?template=vm-cli-typer&aspect=9%3A16",
+                "note": "Preserve original native geometry/animation; apply actual user inputs; prior route status is not a final-shot approval.",
+                "renderCmd": "cd \"/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库\" && python3.12 render-route.py vm-cli-typer 9:16 \"/absolute/output.mp4\" --project \"/absolute/project.json\"",
+                "mp4": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/full-motion/vm-cli-typer_9x16_full.mp4",
+                "mp4Sha256": "dbc24bbc16afb5278ae46b95b62e165107f477d73da0d8d36285432fa22647d4",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/keyframes/vm-cli-typer_9x16_2.jpg",
+                "stillSha256": "66270e5cf0344c835d464d077315a11428cfc78ed2d709c2fcbde0c90e250671"
+              }
+            ],
+            "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+            "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+          },
+          "score": 96,
+          "matched": [
+            "模型",
+            "claude",
+            "gemini",
+            "codex",
+            "cli"
+          ]
+        },
+        {
+          "asset": {
+            "id": "mf-08-claude-edit",
+            "name": "Claude 剪视频过程（手绘工作流）",
+            "source": "MotionFace复刻",
+            "folder": "MotionFace-claude剪视频过程-复刻组件",
+            "aspect": "16:9",
+            "resolution": "1280x720",
+            "durationSec": 20,
+            "fps": 30,
+            "seamlessLoop": false,
+            "categories": [
+              "手绘与叙事",
+              "AI产品演示",
+              "代码与CLI"
+            ],
+            "triggers": [
+              "Claude",
+              "AI剪视频",
+              "工作流",
+              "代码窗",
+              "卡点",
+              "导出",
+              "便签",
+              "手绘"
+            ],
+            "useCases": "AI 自动化工作流科普、AI 辅助剪辑/编程故事化演示",
+            "replaceable": {
+              "text": "代码窗命令、印章文字（「已修正」）、卡点标签、结尾便签",
+              "media": "纯代码手绘风格界面与角色手臂",
+              "theme": "纸面底色、高亮印章色",
+              "limits": "原片 36.4s 浓缩为 20s，支持按 durationSec 放慢"
+            },
+            "previewHtml": "MotionFace-claude剪视频过程-复刻组件/preview.html",
+            "defaultMp4": "MotionFace-claude剪视频过程-复刻组件/default.mp4",
+            "variantAMp4": "MotionFace-claude剪视频过程-复刻组件/variant-a.mp4",
+            "variantBMp4": "MotionFace-claude剪视频过程-复刻组件/variant-b.mp4",
+            "compareImg": "MotionFace-claude剪视频过程-复刻组件/compare-reference.jpg",
+            "variantsImg": "MotionFace-claude剪视频过程-复刻组件/variants-preview.jpg",
+            "readme": "MotionFace-claude剪视频过程-复刻组件/README.md",
+            "renderCmd": "node \"MotionFace-claude剪视频过程-复刻组件/render-local.mjs\"",
+            "supportsMediaUpload": false,
+            "tier": "C",
+            "availability": "local-rendered",
+            "aspectPolicy": "native-only",
+            "aspectNote": "该模板是完整桌面 NLE 工作区，轨道/媒体栏/人物操作需要宽屏；不强行改为竖屏。",
+            "aspectReviewStatus": "native-only",
+            "routeStatus": "source-present",
+            "sourceEntry": "MotionFace-claude剪视频过程-复刻组件/engine.js",
+            "routeOrigin": "native-catalog",
+            "referenceStills": [
+              "MotionFace-claude剪视频过程-复刻组件/variants-preview.jpg",
+              "MotionFace-claude剪视频过程-复刻组件/compare-reference.jpg"
+            ],
+            "previewOnDisk": true,
+            "styleVariants": [
+              {
+                "id": "mf-08-claude-edit",
+                "variantId": "v3:2d:mf-08-claude-edit:16:9",
+                "aspect": "16:9",
+                "library": "motionface",
+                "group": "2d",
+                "designTier": "common-source-style-v3",
+                "qa": "keyframe-rendered",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D",
+                "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/source/MotionFace-claude剪视频过程-复刻组件/preview.html",
+                "entrySha256": "6cb886d5b1a4a680110e30535c3e1a36cc4b0263000657428291309a3326a1de",
+                "sourceOriginal": "MotionFace-claude剪视频过程-复刻组件/preview.html",
+                "duration": 20,
+                "proofQualification": "native UI preserved; keyframe verification only",
+                "renderCmd": "python3 \"/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/render-route.py\" \"mf-08-claude-edit\" \"16:9\" \"/absolute/output.mp4\"",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/keyframes/mf-08-claude-edit_16x9_2.jpg",
+                "stillSha256": "8ee7bec6d71f711438013d5b24b05bfa07a02ce3152a7e5fb02d6a96fb34416d",
+                "sourceDependencies": [
+                  {
+                    "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/render-route.py",
+                    "sha256": "f5fe69f04ad3ffd2966b816b9a328f3d4f9e479e401b0ad17761d2aac7e3ee32"
+                  },
+                  {
+                    "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/source/MotionFace-claude剪视频过程-复刻组件/engine.js",
+                    "sha256": "400a52e262eee78dcd9ff5585ccfc8144626da6d0bcaa0d6b0dfb9fe348fbf79"
+                  },
+                  {
+                    "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/source/MotionFace-claude剪视频过程-复刻组件/presets.js",
+                    "sha256": "5371735a4eb387c9ec4f931744be889dda6604d1e386d36abd3f351699632362"
+                  }
+                ]
+              }
+            ],
+            "retainedStyleVariants": [
+              {
+                "id": "mf-08-claude-edit",
+                "variantId": "local:mf-08-claude-edit:16:9",
+                "aspect": "16:9",
+                "library": "motionface",
+                "qa": "motion-rendered",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/source/MotionFace-claude剪视频过程-复刻组件/preview.html",
+                "entrySha256": "6d466dada760c582d36b5d5f86f141ae17dbbccb4c76f523142b6b8c543e9df4",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库",
+                "origin": "MotionFace-claude剪视频过程-复刻组件/preview.html",
+                "note": "Preserve original native geometry/animation; apply actual user inputs; prior route status is not a final-shot approval.",
+                "sourceFile": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/source/MotionFace-claude剪视频过程-复刻组件/engine.js",
+                "sourceFileSha256": "318700a0cfaf8f4c859745e9e54adbb968522605d9882d91c8dba4e29d46a328",
+                "renderCmd": "cd \"/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库\" && python3.12 render-route.py mf-08-claude-edit 16:9 \"/absolute/output.mp4\" --project \"/absolute/project.json\"",
+                "mp4": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/full-motion/mf-08-claude-edit_16x9_full.mp4",
+                "mp4Sha256": "38b12d2a636060fc6988f77027eea21b9681cfdd67f8b3bca4849c3abb1c50ee",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/keyframes/mf-08-claude-edit_16x9_2.jpg",
+                "stillSha256": "a721aa1f25e2968272c9760aeba350a76ba499c39e80c5787c1e15108e1b67c4"
+              }
+            ],
+            "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+            "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+          },
+          "score": 34,
+          "matched": [
+            "claude",
+            "cli"
+          ]
+        },
+        {
+          "asset": {
+            "id": "mf-27-giga",
+            "name": "Giga 幻觉检测与纠正（AI 护栏 7 幕）",
+            "source": "MotionFace复刻",
+            "folder": "MotionFace-Giga-幻觉检测与纠正-复刻组件",
+            "aspect": "16:9",
+            "resolution": "1280x720",
+            "durationSec": 20,
+            "fps": 30,
+            "seamlessLoop": false,
+            "categories": [
+              "AI产品演示",
+              "数据图表",
+              "产品发布"
+            ],
+            "triggers": [
+              "幻觉检测",
+              "AI护栏",
+              "新闻高亮",
+              "JSON",
+              "声波",
+              "检测窗口",
+              "评测柱状图",
+              "Giga",
+              "guardrail"
+            ],
+            "useCases": "企业级 AI Agent/风控/合规/医疗安全产品发布会演示、技术架构讲解",
+            "replaceable": {
+              "text": "新闻快闪 headlines[]、用户提问、工具名与 JSON 行、红字幻觉句与绿字纠偏句、HUD 标签、3 模型评测柱图数据、结尾网址",
+              "media": "纯代码品牌光球、波形 HUD 与柱状图",
+              "theme": "荧光高亮色、红/绿状态色、HUD 青金色板",
+              "limits": "原片 92s 中的实拍空镜与旁白未含，浓缩为 20s 纯图形 7 幕",
+              "aspectNotes": "七幕AI护栏重排长标题、消息卡、波形窗与纵向留白图表。"
+            },
+            "previewHtml": "MotionFace-Giga-幻觉检测与纠正-复刻组件/preview.html",
+            "defaultMp4": "MotionFace-Giga-幻觉检测与纠正-复刻组件/default.mp4",
+            "variantAMp4": "MotionFace-Giga-幻觉检测与纠正-复刻组件/variant-a.mp4",
+            "variantBMp4": "MotionFace-Giga-幻觉检测与纠正-复刻组件/variant-b.mp4",
+            "compareImg": "MotionFace-Giga-幻觉检测与纠正-复刻组件/compare-reference.jpg",
+            "variantsImg": "MotionFace-Giga-幻觉检测与纠正-复刻组件/variants-preview.jpg",
+            "readme": "MotionFace-Giga-幻觉检测与纠正-复刻组件/README.md",
+            "renderCmd": "node \"MotionFace-Giga-幻觉检测与纠正-复刻组件/render-local.mjs\"",
+            "supportsMediaUpload": false,
+            "tier": "A",
+            "availability": "local-rendered",
+            "aspectPolicy": "multi-aspect-verified",
+            "aspectVariants": {
+              "9:16": {
+                "aspect": "9:16",
+                "folder": "MotionFace-多幕原生双画幅适配-B组/mf-27-giga/9x16",
+                "sourceEntry": "MotionFace-多幕原生双画幅适配-B组/mf-27-giga/9x16/engine.js",
+                "componentEntry": "MotionFace-多幕原生双画幅适配-B组/mf-27-giga/9x16/MotionFaceGigaHallucination.jsx",
+                "presetFile": "MotionFace-多幕原生双画幅适配-B组/mf-27-giga/9x16/presets.js",
+                "previewHtml": "MotionFace-多幕原生双画幅适配-B组/mf-27-giga/9x16/preview.html",
+                "renderCmd": "python3.12 \"MotionFace-多幕原生双画幅适配-B组/render-local.py\" mf-27-giga 9:16 \"/tmp/mf-27-giga-new.mp4\" default",
+                "defaultMp4": "MotionFace-多幕原生双画幅适配-B组/mf-27-giga/9x16/portrait-landscape-demo.mp4",
+                "poster": "MotionFace-多幕原生双画幅适配-B组/mf-27-giga/9x16/native-03.jpg",
+                "verification": "MotionFace-多幕原生双画幅适配-B组/mf-27-giga/9x16/verify-native.json",
+                "resolution": "540x960",
+                "fps": 24,
+                "durationSec": 20.0,
+                "qualification": "source independent render + emitted sample frames, no archival video read",
+                "sourceSha256": "c585f5d3769b8986350dbb464b649edad39e875c371cbd861e760ec6f309eceb",
+                "verificationSha256": "012cae5cfd9cb1b221fc0a0e769513c4114308b1d87accaddb97cb6cfe33a34f"
+              }
+            },
+            "supportedAspects": [
+              "16:9",
+              "9:16"
+            ],
+            "aspectNote": "七幕AI护栏重排长标题、消息卡、波形窗与纵向留白图表。",
+            "previewVariants": [
+              {
+                "label": "16:9 原生原版",
+                "aspect": "16:9",
+                "src": "MotionFace-Giga-幻觉检测与纠正-复刻组件/default.mp4"
+              },
+              {
+                "label": "9:16 原生适配",
+                "aspect": "9:16",
+                "src": "MotionFace-多幕原生双画幅适配-B组/mf-27-giga/9x16/portrait-landscape-demo.mp4",
+                "previewHtml": "MotionFace-多幕原生双画幅适配-B组/mf-27-giga/9x16/preview.html",
+                "renderCmd": "python3.12 \"MotionFace-多幕原生双画幅适配-B组/render-local.py\" mf-27-giga 9:16 \"/tmp/mf-27-giga-new.mp4\" default"
+              }
+            ],
+            "routeStatus": "source-present",
+            "sourceEntry": "MotionFace-Giga-幻觉检测与纠正-复刻组件/engine.js",
+            "routeOrigin": "native-catalog",
+            "referenceStills": [
+              "MotionFace-Giga-幻觉检测与纠正-复刻组件/variants-preview.jpg",
+              "MotionFace-Giga-幻觉检测与纠正-复刻组件/compare-reference.jpg"
+            ],
+            "previewOnDisk": true,
+            "styleVariants": [
+              {
+                "id": "mf-27-giga",
+                "variantId": "v3:2d:mf-27-giga:16:9",
+                "aspect": "16:9",
+                "library": "motionface",
+                "group": "2d",
+                "designTier": "common-source-style-v3",
+                "qa": "keyframe-rendered",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D",
+                "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/source/MotionFace-Giga-幻觉检测与纠正-复刻组件/preview.html",
+                "entrySha256": "0ca060a1bd2889d54658eaba7d1ef6bf62ae02ab1778f5d133d84f0e66e22ba7",
+                "sourceOriginal": "MotionFace-Giga-幻觉检测与纠正-复刻组件/preview.html",
+                "duration": 20,
+                "proofQualification": "common style adaptation/preserved native UI; keyframe verification only",
+                "renderCmd": "python3 \"/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/render-route.py\" \"mf-27-giga\" \"16:9\" \"/absolute/output.mp4\"",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/keyframes/mf-27-giga_16x9_2.jpg",
+                "stillSha256": "20d221e833ea860f9cd89a97ef556abe31d4a4bdb6d4186931484eb279b24dbc",
+                "sourceDependencies": [
+                  {
+                    "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/render-route.py",
+                    "sha256": "f5fe69f04ad3ffd2966b816b9a328f3d4f9e479e401b0ad17761d2aac7e3ee32"
+                  }
+                ]
+              },
+              {
+                "id": "mf-27-giga",
+                "variantId": "v3:2d:mf-27-giga:9:16",
+                "aspect": "9:16",
+                "library": "motionface",
+                "group": "2d",
+                "designTier": "common-source-style-v3",
+                "qa": "keyframe-rendered",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D",
+                "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/source/MotionFace-多幕原生双画幅适配-B组/mf-27-giga/9x16/preview.html",
+                "entrySha256": "99a1336c49b670fe027ad00531f46aae1d0dee32149652a8fc607b7c942395e3",
+                "sourceOriginal": "MotionFace-多幕原生双画幅适配-B组/mf-27-giga/9x16/preview.html",
+                "duration": 20.0,
+                "proofQualification": "common style adaptation/preserved native UI; keyframe verification only",
+                "renderCmd": "python3 \"/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/render-route.py\" \"mf-27-giga\" \"9:16\" \"/absolute/output.mp4\"",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/keyframes/mf-27-giga_9x16_2.jpg",
+                "stillSha256": "477891fc837be3231f81c1d1eea06018fd5952bdab2c05e2a1aff3bd45f82bf3",
+                "sourceDependencies": [
+                  {
+                    "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-2D/render-route.py",
+                    "sha256": "f5fe69f04ad3ffd2966b816b9a328f3d4f9e479e401b0ad17761d2aac7e3ee32"
+                  }
+                ]
+              }
+            ],
+            "retainedStyleVariants": [
+              {
+                "id": "mf-27-giga",
+                "variantId": "local:mf-27-giga:16:9",
+                "aspect": "16:9",
+                "library": "motionface",
+                "qa": "motion-rendered",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/source/MotionFace-Giga-幻觉检测与纠正-复刻组件/preview.html",
+                "entrySha256": "f332f25ee7381c8f2ab4e5577d24cbb7fb7199b31910b3f2b7944739ce3bdf0b",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库",
+                "origin": "MotionFace-Giga-幻觉检测与纠正-复刻组件/preview.html",
+                "note": "Preserve original native geometry/animation; apply actual user inputs; prior route status is not a final-shot approval.",
+                "sourceFile": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/source/MotionFace-Giga-幻觉检测与纠正-复刻组件/engine.js",
+                "sourceFileSha256": "c3b707005ac0fe39be42370068d673fabd6aa54f0bf65b8e626caf4ec73330ec",
+                "renderCmd": "cd \"/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库\" && python3.12 render-route.py mf-27-giga 16:9 \"/absolute/output.mp4\" --project \"/absolute/project.json\"",
+                "mp4": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/full-motion/mf-27-giga_16x9_full.mp4",
+                "mp4Sha256": "030afb3b8ef84dbf4dc4c486990dce66422d8cac53873c86e6c33a68d391c110",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/keyframes/mf-27-giga_16x9_2.jpg",
+                "stillSha256": "c022614a104b7e1c9e9b4630a9da6ca0483ab29efd5d381153c3881309870710"
+              },
+              {
+                "id": "mf-27-giga",
+                "variantId": "local:mf-27-giga:9:16",
+                "aspect": "9:16",
+                "library": "motionface",
+                "qa": "motion-rendered",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/source/MotionFace-多幕原生双画幅适配-B组/mf-27-giga/9x16/preview.html",
+                "entrySha256": "c87782963f3846188b8ac4e24e8e7b44854cc090d852e098f1bad448ce660da7",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库",
+                "origin": "MotionFace-多幕原生双画幅适配-B组/mf-27-giga/9x16/preview.html",
+                "note": "Preserve original native geometry/animation; apply actual user inputs; prior route status is not a final-shot approval.",
+                "sourceFile": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/source/MotionFace-多幕原生双画幅适配-B组/mf-27-giga/9x16/engine.js",
+                "sourceFileSha256": "a938d32e0748237764ad5a9b3ff8c9731298e5590964b4170dcb8728fe340ef8",
+                "renderCmd": "cd \"/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库\" && python3.12 render-route.py mf-27-giga 9:16 \"/absolute/output.mp4\" --project \"/absolute/project.json\"",
+                "mp4": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/full-motion/mf-27-giga_9x16_full.mp4",
+                "mp4Sha256": "27b0d59228d32c53f94ccd33e750fe59534e1a0679630e3a476627f69846d96c",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-2D原生适配库/keyframes/mf-27-giga_9x16_2.jpg",
+                "stillSha256": "4f51a15d6a262ae8684ec3e598fee5b36e56990ea1987da73484228c6efffb41"
+              }
+            ],
+            "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+            "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+          },
+          "score": 30,
+          "matched": [
+            "模型",
+            "幻觉检测"
+          ]
+        },
+        {
+          "asset": {
+            "id": "mf-diagonal-portrait-reveal",
+            "name": "斜向竖图墙对比揭幕",
+            "source": "用户新录屏代码复刻",
+            "folder": "MotionFace-斜向素材墙对比揭幕-复刻组件",
+            "aspect": "16:9",
+            "resolution": "1280x720",
+            "durationSec": 8.566667,
+            "fps": 30,
+            "seamlessLoop": false,
+            "categories": [
+              "画廊与卡片",
+              "解释性 B-roll",
+              "12月24日新增与升级"
+            ],
+            "triggers": [
+              "斜向竖图墙对比揭幕",
+              "竖屏图片墙对比",
+              "海报对比揭幕",
+              "竖图斜向平铺",
+              "旧海报对比",
+              "手机页面墙",
+              "斜向图片墙选图"
+            ],
+            "useCases": "前后成果对比、旧方案旁边展示大量竖屏截图，最后右侧目标图回正放大",
+            "replaceable": {
+              "text": "finalTitle、tag",
+              "media": "wall[] / left / right / initialRight；src 支持本地图片路径或 data URL，fit=cover/contain",
+              "theme": "bg/glow/angle/cellW/cellH/gap/durationSec 及节拍；实际内容颜色保留",
+              "limits": "A/B 静态图片对比揭幕；D/E 无缝循环；非视频输入，4K需另验；JSON 可保存并离线实渲",
+              "aspectNotes": "按竖幅上下重构对比画面，保留飞掠和揭幕。"
+            },
+            "previewHtml": "MotionFace-斜向素材墙对比揭幕-复刻组件/preview.html",
+            "defaultMp4": "MotionFace-斜向素材墙对比揭幕-复刻组件/A_竖图对比_样片.mp4",
+            "variantsImg": "MotionFace-斜向素材墙对比揭幕-复刻组件/A-poster.jpg",
+            "compareImg": "",
+            "readme": "MotionFace-斜向素材墙对比揭幕-复刻组件/README.md",
+            "renderCmd": "node \"MotionFace-斜向素材墙对比揭幕-复刻组件/render-local.mjs\" \"项目.json\" \"新输出.mp4\"（内置预设 promotion）",
+            "supportsMediaUpload": true,
+            "tier": "S",
+            "availability": "local-rendered",
+            "presetKey": "promotion",
+            "previewAnchor": "promotion",
+            "previewVariants": [
+              {
+                "label": "当前预设实渲",
+                "src": "MotionFace-斜向素材墙对比揭幕-复刻组件/A_竖图对比_样片.mp4"
+              },
+              {
+                "label": "9:16 原生适配",
+                "aspect": "9:16",
+                "src": "MotionFace-Vibe与照片墙原生画幅-适配组件/输出/mf-diagonal-portrait-reveal-9x16.mp4",
+                "previewHtml": "MotionFace-Vibe与照片墙原生画幅-适配组件/preview-local.html?template=mf-diagonal-portrait-reveal&aspect=9%3A16",
+                "renderCmd": "python3.12 \"MotionFace-Vibe与照片墙原生画幅-适配组件/render.py\" mf-diagonal-portrait-reveal 9:16 \"/绝对路径/新输出.mp4\" --project \"MotionFace-Vibe与照片墙原生画幅-适配组件/输出/mf-diagonal-portrait-reveal-9x16.json\""
+              }
+            ],
+            "latestBatch": "2026-12-24",
+            "aspectPolicy": "multi-aspect-verified",
+            "aspectVariants": {
+              "9:16": {
+                "aspect": "9:16",
+                "folder": "MotionFace-Vibe与照片墙原生画幅-适配组件",
+                "sourceEntry": "MotionFace-Vibe与照片墙原生画幅-适配组件/diagonal/engine.js",
+                "presetFile": "MotionFace-Vibe与照片墙原生画幅-适配组件/输出/mf-diagonal-portrait-reveal-9x16.json",
+                "previewHtml": "MotionFace-Vibe与照片墙原生画幅-适配组件/preview-local.html?template=mf-diagonal-portrait-reveal&aspect=9%3A16",
+                "renderCmd": "python3.12 \"MotionFace-Vibe与照片墙原生画幅-适配组件/render.py\" mf-diagonal-portrait-reveal 9:16 \"/绝对路径/新输出.mp4\" --project \"MotionFace-Vibe与照片墙原生画幅-适配组件/输出/mf-diagonal-portrait-reveal-9x16.json\"",
+                "defaultMp4": "MotionFace-Vibe与照片墙原生画幅-适配组件/输出/mf-diagonal-portrait-reveal-9x16.mp4",
+                "poster": "MotionFace-Vibe与照片墙原生画幅-适配组件/输出/mf-diagonal-portrait-reveal-9x16-2.jpg",
+                "verification": "MotionFace-Vibe与照片墙原生画幅-适配组件/输出/mf-diagonal-portrait-reveal-9x16.verify.json",
+                "resolution": "540x960",
+                "fps": 24,
+                "durationSec": 8.583333333333334,
+                "sourceSha256": "c3e6ae7161aeab5345b623ee7d00d2000d67654c7cc289b64c088520ed7e0e60",
+                "verificationSha256": "1e2ff0c877da02d841299955b75c1d4914d6c566ae0f7f299f3f1beb729433f0"
+              }
+            },
+            "supportedAspects": [
+              "16:9",
+              "9:16"
+            ],
+            "aspectNote": "按竖幅上下重构对比画面，保留飞掠和揭幕。",
+            "routeStatus": "source-present",
+            "sourceEntry": "MotionFace-斜向素材墙对比揭幕-复刻组件/engine.js",
+            "routeOrigin": "native-catalog",
+            "referenceStills": [
+              "MotionFace-斜向素材墙对比揭幕-复刻组件/A-poster.jpg"
+            ],
+            "previewOnDisk": true,
+            "styleVariants": [
+              {
+                "id": "mf-diagonal-portrait-reveal",
+                "variantId": "v3:3d:mf-diagonal-portrait-reveal:16:9",
+                "aspect": "16:9",
+                "library": "motionface",
+                "group": "3d",
+                "designTier": "role-specific-geometry-and-material; original-native-camera",
+                "qa": "motion-rendered",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D",
+                "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D/gallery-v3/preview.html?template=mf-diagonal-portrait-reveal&aspect=16:9",
+                "entrySha256": "0c3fd9499aeb3144d62157930dcc6e15feb2ae552b7fb1e13c0ad53d59506467",
+                "project": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D/gallery-v3/proof/mf-diagonal-portrait-reveal-16x9/project.json",
+                "duration": 8.583333,
+                "designChange": "Original native geometry and material replaceability; eight newly authored distinct artwork compositions, dark or light chosen for gallery family, tactile texture only in surfaces.",
+                "sourceFile": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D/gallery-v3/diagonal/engine.js",
+                "sourceFileSha256": "c3e6ae7161aeab5345b623ee7d00d2000d67654c7cc289b64c088520ed7e0e60",
+                "mp4": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D/gallery-v3/proof/mf-diagonal-portrait-reveal-16x9/Doral-v3.mp4",
+                "mp4Sha256": "83c405469b15b4e38dcd46218bffc6494ea8bd9dd22ff71b97412682ffb32acd",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D/gallery-v3/proof/mf-diagonal-portrait-reveal-16x9/frame-2.jpg",
+                "stillSha256": "671803991fdd33a6da9d820df180a03639b47e8a3183479e25732daba1053b3f",
+                "sourceDependencies": [
+                  {
+                    "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D/editorial-screens.js",
+                    "sha256": "d60a4de9801617293ca9ab927719c7312356cef825cec00e8b2ad951a122cdbb"
+                  }
+                ]
+              },
+              {
+                "id": "mf-diagonal-portrait-reveal",
+                "variantId": "v3:3d:mf-diagonal-portrait-reveal:9:16",
+                "aspect": "9:16",
+                "library": "motionface",
+                "group": "3d",
+                "designTier": "role-specific-geometry-and-material; original-native-camera",
+                "qa": "motion-rendered",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D",
+                "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D/gallery-v3/preview.html?template=mf-diagonal-portrait-reveal&aspect=9:16",
+                "entrySha256": "0c3fd9499aeb3144d62157930dcc6e15feb2ae552b7fb1e13c0ad53d59506467",
+                "project": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D/gallery-v3/proof/mf-diagonal-portrait-reveal-9x16/project.json",
+                "duration": 8.583333,
+                "designChange": "Original native geometry and material replaceability; eight newly authored distinct artwork compositions, dark or light chosen for gallery family, tactile texture only in surfaces.",
+                "sourceFile": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D/gallery-v3/diagonal/engine.js",
+                "sourceFileSha256": "c3e6ae7161aeab5345b623ee7d00d2000d67654c7cc289b64c088520ed7e0e60",
+                "mp4": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D/gallery-v3/proof/mf-diagonal-portrait-reveal-9x16/Doral-v3.mp4",
+                "mp4Sha256": "818ca5dcf88f0c778e166f2d456c8624906897b59eae6398c7cd5450e3303569",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D/gallery-v3/proof/mf-diagonal-portrait-reveal-9x16/frame-2.jpg",
+                "stillSha256": "bd967801f4ab3b8435c982c27847ad090808158434f972651c7566bcfd86115f",
+                "sourceDependencies": [
+                  {
+                    "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D/editorial-screens.js",
+                    "sha256": "d60a4de9801617293ca9ab927719c7312356cef825cec00e8b2ad951a122cdbb"
+                  }
+                ]
+              }
+            ],
+            "retainedStyleVariants": [
+              {
+                "id": "mf-diagonal-portrait-reveal",
+                "variantId": "local:mf-diagonal-portrait-reveal:16:9",
+                "aspect": "16:9",
+                "library": "motionface",
+                "qa": "motion-rendered",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-3D原生适配库/gallery-v2/preview.html?template=mf-diagonal-portrait-reveal&aspect=16:9",
+                "entrySha256": "0c3fd9499aeb3144d62157930dcc6e15feb2ae552b7fb1e13c0ad53d59506467",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-3D原生适配库",
+                "origin": null,
+                "note": "Preserve original native geometry/animation; apply actual user inputs; prior route status is not a final-shot approval.",
+                "project": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-3D原生适配库/gallery-v2/proof/mf-diagonal-portrait-reveal-16x9/project.json",
+                "mp4": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-3D原生适配库/full-proof/gallery/mf-diagonal-portrait-reveal/16x9/Doral-v2-full.mp4",
+                "mp4Sha256": "3cd1c63603114c71e46bb89329326dde3190ddf1fb5f9310b8a3a81317b62d5f",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-3D原生适配库/gallery-v2/proof/mf-diagonal-portrait-reveal-16x9/frame-2.jpg",
+                "stillSha256": "8dd7f0802f9b41a55efb7995b8a7ac761f54c28b43127370f3b811bef97da7c1",
+                "proof": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-3D原生适配库/gallery-v2/proof/mf-diagonal-portrait-reveal-16x9"
+              },
+              {
+                "id": "mf-diagonal-portrait-reveal",
+                "variantId": "local:mf-diagonal-portrait-reveal:9:16",
+                "aspect": "9:16",
+                "library": "motionface",
+                "qa": "motion-rendered",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-3D原生适配库/gallery-v2/preview.html?template=mf-diagonal-portrait-reveal&aspect=9:16",
+                "entrySha256": "0c3fd9499aeb3144d62157930dcc6e15feb2ae552b7fb1e13c0ad53d59506467",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-3D原生适配库",
+                "origin": null,
+                "note": "Preserve original native geometry/animation; apply actual user inputs; prior route status is not a final-shot approval.",
+                "project": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-3D原生适配库/gallery-v2/proof/mf-diagonal-portrait-reveal-9x16/project.json",
+                "mp4": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-3D原生适配库/gallery-v2/proof/mf-diagonal-portrait-reveal-9x16/Doral-v2.mp4",
+                "mp4Sha256": "090ea590c2a2a08c84cec69c4f014a20dcc5bf519eb169083117b7b1a35b0321",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-3D原生适配库/gallery-v2/proof/mf-diagonal-portrait-reveal-9x16/frame-2.jpg",
+                "stillSha256": "3f22c5014e6954ab073be0eed35c13aebb182f1f42043c84c61fd66067c92e99",
+                "proof": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-3D原生适配库/gallery-v2/proof/mf-diagonal-portrait-reveal-9x16"
+              }
+            ],
+            "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+            "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+          },
+          "score": 28,
+          "matched": [
+            "对比"
+          ]
+        },
+        {
+          "asset": {
+            "id": "mf-diagonal-mixed-reveal",
+            "name": "斜向宽窄混排墙对比揭幕",
+            "source": "用户新录屏代码复刻",
+            "folder": "MotionFace-斜向素材墙对比揭幕-复刻组件",
+            "aspect": "16:9",
+            "resolution": "1280x720",
+            "durationSec": 8.966667,
+            "fps": 30,
+            "seamlessLoop": false,
+            "categories": [
+              "画廊与卡片",
+              "解释性 B-roll",
+              "12月24日新增与升级"
+            ],
+            "triggers": [
+              "斜向宽窄混排墙对比揭幕",
+              "宽窄混排",
+              "年度报表对比",
+              "宽窄素材墙",
+              "仪表盘手机混排",
+              "年度报告揭幕",
+              "文档对比斜墙"
+            ],
+            "useCases": "年度报告、横向仪表盘与竖向手机截图混排，文档对比后回正展示目标",
+            "replaceable": {
+              "text": "finalTitle、tag",
+              "media": "wall[] / left / right / initialRight；src 支持本地图片路径或 data URL，fit=cover/contain",
+              "theme": "bg/glow/angle/cellW/cellH/gap/durationSec 及节拍；实际内容颜色保留",
+              "limits": "A/B 静态图片对比揭幕；D/E 无缝循环；非视频输入，4K需另验；JSON 可保存并离线实渲",
+              "aspectNotes": "按竖幅上下重构宽窄混排素材和揭幕。"
+            },
+            "previewHtml": "MotionFace-斜向素材墙对比揭幕-复刻组件/preview.html",
+            "defaultMp4": "MotionFace-斜向素材墙对比揭幕-复刻组件/B_宽窄混排_样片.mp4",
+            "variantsImg": "MotionFace-斜向素材墙对比揭幕-复刻组件/B-poster.jpg",
+            "compareImg": "",
+            "readme": "MotionFace-斜向素材墙对比揭幕-复刻组件/README.md",
+            "renderCmd": "node \"MotionFace-斜向素材墙对比揭幕-复刻组件/render-local.mjs\" \"项目.json\" \"新输出.mp4\"（内置预设 annual）",
+            "supportsMediaUpload": true,
+            "tier": "S",
+            "availability": "local-rendered",
+            "presetKey": "annual",
+            "previewAnchor": "annual",
+            "previewVariants": [
+              {
+                "label": "当前预设实渲",
+                "src": "MotionFace-斜向素材墙对比揭幕-复刻组件/B_宽窄混排_样片.mp4"
+              },
+              {
+                "label": "独立换图验证",
+                "src": "MotionFace-斜向素材墙对比揭幕-复刻组件/C_实际换图验证.mp4"
+              },
+              {
+                "label": "9:16 原生适配",
+                "aspect": "9:16",
+                "src": "MotionFace-Vibe与照片墙原生画幅-适配组件/输出/mf-diagonal-mixed-reveal-9x16.mp4",
+                "previewHtml": "MotionFace-Vibe与照片墙原生画幅-适配组件/preview-local.html?template=mf-diagonal-mixed-reveal&aspect=9%3A16",
+                "renderCmd": "python3.12 \"MotionFace-Vibe与照片墙原生画幅-适配组件/render.py\" mf-diagonal-mixed-reveal 9:16 \"/绝对路径/新输出.mp4\" --project \"MotionFace-Vibe与照片墙原生画幅-适配组件/输出/mf-diagonal-mixed-reveal-9x16.json\""
+              }
+            ],
+            "latestBatch": "2026-12-24",
+            "aspectPolicy": "multi-aspect-verified",
+            "aspectVariants": {
+              "9:16": {
+                "aspect": "9:16",
+                "folder": "MotionFace-Vibe与照片墙原生画幅-适配组件",
+                "sourceEntry": "MotionFace-Vibe与照片墙原生画幅-适配组件/diagonal/engine.js",
+                "presetFile": "MotionFace-Vibe与照片墙原生画幅-适配组件/输出/mf-diagonal-mixed-reveal-9x16.json",
+                "previewHtml": "MotionFace-Vibe与照片墙原生画幅-适配组件/preview-local.html?template=mf-diagonal-mixed-reveal&aspect=9%3A16",
+                "renderCmd": "python3.12 \"MotionFace-Vibe与照片墙原生画幅-适配组件/render.py\" mf-diagonal-mixed-reveal 9:16 \"/绝对路径/新输出.mp4\" --project \"MotionFace-Vibe与照片墙原生画幅-适配组件/输出/mf-diagonal-mixed-reveal-9x16.json\"",
+                "defaultMp4": "MotionFace-Vibe与照片墙原生画幅-适配组件/输出/mf-diagonal-mixed-reveal-9x16.mp4",
+                "poster": "MotionFace-Vibe与照片墙原生画幅-适配组件/输出/mf-diagonal-mixed-reveal-9x16-2.jpg",
+                "verification": "MotionFace-Vibe与照片墙原生画幅-适配组件/输出/mf-diagonal-mixed-reveal-9x16.verify.json",
+                "resolution": "540x960",
+                "fps": 24,
+                "durationSec": 8.958333333333334,
+                "sourceSha256": "c3e6ae7161aeab5345b623ee7d00d2000d67654c7cc289b64c088520ed7e0e60",
+                "verificationSha256": "81bf654229acbb4fb524986bc693be4602127eb0bbb569f268098bfd3d35cfee"
+              }
+            },
+            "supportedAspects": [
+              "16:9",
+              "9:16"
+            ],
+            "aspectNote": "按竖幅上下重构宽窄混排素材和揭幕。",
+            "routeStatus": "source-present",
+            "sourceEntry": "MotionFace-斜向素材墙对比揭幕-复刻组件/engine.js",
+            "routeOrigin": "native-catalog",
+            "referenceStills": [
+              "MotionFace-斜向素材墙对比揭幕-复刻组件/B-poster.jpg"
+            ],
+            "previewOnDisk": true,
+            "styleVariants": [
+              {
+                "id": "mf-diagonal-mixed-reveal",
+                "variantId": "v3:3d:mf-diagonal-mixed-reveal:16:9",
+                "aspect": "16:9",
+                "library": "motionface",
+                "group": "3d",
+                "designTier": "role-specific-geometry-and-material; original-native-camera",
+                "qa": "motion-rendered",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D",
+                "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D/gallery-v3/preview.html?template=mf-diagonal-mixed-reveal&aspect=16:9",
+                "entrySha256": "0c3fd9499aeb3144d62157930dcc6e15feb2ae552b7fb1e13c0ad53d59506467",
+                "project": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D/gallery-v3/proof/mf-diagonal-mixed-reveal-16x9/project.json",
+                "duration": 8.958333,
+                "designChange": "Original native geometry and material replaceability; eight newly authored distinct artwork compositions, dark or light chosen for gallery family, tactile texture only in surfaces.",
+                "sourceFile": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D/gallery-v3/diagonal/engine.js",
+                "sourceFileSha256": "c3e6ae7161aeab5345b623ee7d00d2000d67654c7cc289b64c088520ed7e0e60",
+                "mp4": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D/gallery-v3/proof/mf-diagonal-mixed-reveal-16x9/Doral-v3.mp4",
+                "mp4Sha256": "45c4067c0832f44907656dc8457e2a586735953eeddd248ac3308dd47c9864a5",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D/gallery-v3/proof/mf-diagonal-mixed-reveal-16x9/frame-2.jpg",
+                "stillSha256": "091dbea1f938fc0853b5a29711d81e77b5f2782c3b490448b32096270d74f91f",
+                "sourceDependencies": [
+                  {
+                    "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D/editorial-screens.js",
+                    "sha256": "d60a4de9801617293ca9ab927719c7312356cef825cec00e8b2ad951a122cdbb"
+                  }
+                ]
+              },
+              {
+                "id": "mf-diagonal-mixed-reveal",
+                "variantId": "v3:3d:mf-diagonal-mixed-reveal:9:16",
+                "aspect": "9:16",
+                "library": "motionface",
+                "group": "3d",
+                "designTier": "role-specific-geometry-and-material; original-native-camera",
+                "qa": "motion-rendered",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D",
+                "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D/gallery-v3/preview.html?template=mf-diagonal-mixed-reveal&aspect=9:16",
+                "entrySha256": "0c3fd9499aeb3144d62157930dcc6e15feb2ae552b7fb1e13c0ad53d59506467",
+                "project": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D/gallery-v3/proof/mf-diagonal-mixed-reveal-9x16/project.json",
+                "duration": 8.958333,
+                "designChange": "Original native geometry and material replaceability; eight newly authored distinct artwork compositions, dark or light chosen for gallery family, tactile texture only in surfaces.",
+                "sourceFile": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D/gallery-v3/diagonal/engine.js",
+                "sourceFileSha256": "c3e6ae7161aeab5345b623ee7d00d2000d67654c7cc289b64c088520ed7e0e60",
+                "mp4": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D/gallery-v3/proof/mf-diagonal-mixed-reveal-9x16/Doral-v3.mp4",
+                "mp4Sha256": "f59427bf7c8f7c4015adc106ba0899dbeaff68958642959e41e2b8774ba4c7ee",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D/gallery-v3/proof/mf-diagonal-mixed-reveal-9x16/frame-2.jpg",
+                "stillSha256": "74169981907a9f2d25b0b4781efe1b61f308df46c988af572b35db30e5a94d70",
+                "sourceDependencies": [
+                  {
+                    "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-3D/editorial-screens.js",
+                    "sha256": "d60a4de9801617293ca9ab927719c7312356cef825cec00e8b2ad951a122cdbb"
+                  }
+                ]
+              }
+            ],
+            "retainedStyleVariants": [
+              {
+                "id": "mf-diagonal-mixed-reveal",
+                "variantId": "local:mf-diagonal-mixed-reveal:16:9",
+                "aspect": "16:9",
+                "library": "motionface",
+                "qa": "motion-rendered",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-3D原生适配库/gallery-v2/preview.html?template=mf-diagonal-mixed-reveal&aspect=16:9",
+                "entrySha256": "0c3fd9499aeb3144d62157930dcc6e15feb2ae552b7fb1e13c0ad53d59506467",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-3D原生适配库",
+                "origin": null,
+                "note": "Preserve original native geometry/animation; apply actual user inputs; prior route status is not a final-shot approval.",
+                "project": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-3D原生适配库/gallery-v2/proof/mf-diagonal-mixed-reveal-16x9/project.json",
+                "mp4": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-3D原生适配库/full-proof/gallery/mf-diagonal-mixed-reveal/16x9/Doral-v2-full.mp4",
+                "mp4Sha256": "4777a13d893c1dcd9317b5ac1df542d1edf84997e8d5d0da3e6b3e18ab4ea0bf",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-3D原生适配库/gallery-v2/proof/mf-diagonal-mixed-reveal-16x9/frame-2.jpg",
+                "stillSha256": "c5a8f6df30f20a789241a143aa2d1fdb815f8a647f2af5a75c0d04e41187b799",
+                "proof": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-3D原生适配库/gallery-v2/proof/mf-diagonal-mixed-reveal-16x9"
+              },
+              {
+                "id": "mf-diagonal-mixed-reveal",
+                "variantId": "local:mf-diagonal-mixed-reveal:9:16",
+                "aspect": "9:16",
+                "library": "motionface",
+                "qa": "motion-rendered",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-3D原生适配库/gallery-v2/preview.html?template=mf-diagonal-mixed-reveal&aspect=9:16",
+                "entrySha256": "0c3fd9499aeb3144d62157930dcc6e15feb2ae552b7fb1e13c0ad53d59506467",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-3D原生适配库",
+                "origin": null,
+                "note": "Preserve original native geometry/animation; apply actual user inputs; prior route status is not a final-shot approval.",
+                "project": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-3D原生适配库/gallery-v2/proof/mf-diagonal-mixed-reveal-9x16/project.json",
+                "mp4": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-3D原生适配库/full-proof/gallery/mf-diagonal-mixed-reveal/9x16/Doral-v2-full.mp4",
+                "mp4Sha256": "7f4c4cf9da8dfcf3dc3e014208f15bed5fb135383b34fa1ab5ed8a5fd3fc273d",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-3D原生适配库/gallery-v2/proof/mf-diagonal-mixed-reveal-9x16/frame-2.jpg",
+                "stillSha256": "1402181639e5f5bb914ebdabb72947f7b80212475e62d8c7c2fd380084d5c0da",
+                "proof": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-3D原生适配库/gallery-v2/proof/mf-diagonal-mixed-reveal-9x16"
+              }
+            ],
+            "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+            "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+          },
+          "score": 28,
+          "matched": [
+            "对比"
+          ]
+        },
+        {
+          "asset": {
+            "id": "rc-split-screen",
+            "name": "split screen (RenderComp)",
+            "source": "RenderComp/free-remotion-templates (MIT)",
+            "folder": "官方动效模板库/free-remotion-templates",
+            "previewHtml": "",
+            "defaultMp4": "官方动效模板库/free-remotion-templates/out/split-screen.mp4",
+            "variantsImg": "",
+            "aspect": "16:9",
+            "resolution": "1920x1080",
+            "durationSec": 5.0,
+            "fps": 30,
+            "seamlessLoop": false,
+            "tier": "S",
+            "mandatorySpine": false,
+            "availability": "local-rendered",
+            "supportsMediaUpload": false,
+            "categories": [
+              "RenderComp官方模板",
+              "高频实用"
+            ],
+            "triggers": [
+              "分屏",
+              "对比",
+              "split",
+              "screen"
+            ],
+            "useCases": "高频商用 Remotion 模板：split-screen",
+            "renderCmd": "cd \"官方动效模板库/free-remotion-templates\" && ./node_modules/.bin/remotion render src/index.ts split-screen out/split-screen.mp4",
+            "replaceable": {
+              "text": "修改 src/ 中对应 TSX 组件 props 或文案",
+              "media": "按 TSX 组件 props 传入媒体",
+              "theme": "配色、字体、时长可在源码中直接调整",
+              "limits": "已由本机 Remotion CLI 从本地源码实渲验证（local-rendered）",
+              "aspectNotes": "保留官方MIT源默认参数、运动与时间；原生画幅重新构图，分辨率1080x1920/1920x1080下布局；半尺寸实渲染样片，30fps。可另传JSON覆盖组件默认参数。"
+            },
+            "aspectPolicy": "multi-aspect-verified",
+            "aspectVariants": {
+              "9:16": {
+                "aspect": "9:16",
+                "folder": "官方模板横竖画幅适配-RenderComp",
+                "sourceEntry": "官方模板横竖画幅适配-RenderComp/SplitScreen.tsx",
+                "previewHtml": "官方模板横竖画幅适配-RenderComp/split-screen-portrait-preview.html",
+                "renderCmd": "node \"官方模板横竖画幅适配-RenderComp/render-local.mjs\" split-screen portrait \"/绝对路径/新输出.mp4\" --full",
+                "defaultMp4": "官方模板横竖画幅适配-RenderComp/split-screen-portrait.mp4",
+                "poster": "官方模板横竖画幅适配-RenderComp/split-screen-portrait-poster.png",
+                "verification": "官方模板横竖画幅适配-RenderComp/split-screen-portrait-verify.json",
+                "resolution": "540x960",
+                "fps": 30,
+                "durationSec": 5,
+                "componentEntry": "官方模板横竖画幅适配-RenderComp/SplitScreen.tsx",
+                "sourceSha256": "5d4c6ccbaca85ba9be419b3a89d23b217290ec09e4e18b50897ef14c38a06041",
+                "verificationSha256": "f38ec41ae615aed690187639b976d59890f060672effe454a05b279fbbbc7c33"
+              }
+            },
+            "supportedAspects": [
+              "16:9",
+              "9:16"
+            ],
+            "aspectNote": "保留官方MIT源默认参数、运动与时间；原生画幅重新构图，分辨率1080x1920/1920x1080下布局；半尺寸实渲染样片，30fps。可另传JSON覆盖组件默认参数。",
+            "previewVariants": [
+              {
+                "label": "16:9 原生原版",
+                "aspect": "16:9",
+                "src": "官方动效模板库/free-remotion-templates/out/split-screen.mp4"
+              },
+              {
+                "label": "9:16 原生适配",
+                "aspect": "9:16",
+                "src": "官方模板横竖画幅适配-RenderComp/split-screen-portrait.mp4",
+                "previewHtml": "官方模板横竖画幅适配-RenderComp/split-screen-portrait-preview.html",
+                "renderCmd": "node \"官方模板横竖画幅适配-RenderComp/render-local.mjs\" split-screen portrait \"/绝对路径/新输出.mp4\" --full"
+              }
+            ],
+            "sourceEntry": "官方动效模板库/free-remotion-templates/src/components/split-screen/SplitScreen.tsx",
+            "composition": "split-screen",
+            "sourceLicense": "官方动效模板库/free-remotion-templates/LICENSE",
+            "runtimeEntry": "官方动效模板库/free-remotion-templates/node_modules/.bin/remotion",
+            "routeStatus": "source-present",
+            "routeOrigin": "native-catalog",
+            "referenceStills": [],
+            "previewOnDisk": true,
+            "styleVariants": [
+              {
+                "id": "rc-split-screen",
+                "variantId": "v3:official:rc-split-screen:16:9",
+                "aspect": "16:9",
+                "library": "motionface",
+                "group": "official",
+                "designTier": "composition-redesign",
+                "qa": "motion-rendered",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-官方",
+                "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-官方/rc/SplitScreen_landscape.tsx",
+                "entrySha256": "7bc3de196e92b233d4818afb647487ba0842f5e1ac294eb1a589ece09724f759",
+                "sourceFile": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-官方/rc/SplitScreen_landscape.tsx",
+                "sourceFileSha256": "7bc3de196e92b233d4818afb647487ba0842f5e1ac294eb1a589ece09724f759",
+                "composition": "split-screen-landscape",
+                "project": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-官方/rc/index.tsx",
+                "renderCmd": "cd \"/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-官方\" && rc/node_modules/.bin/remotion render rc/index.tsx split-screen-landscape \"/absolute/output.mp4\" --muted --concurrency=1 --props=\"/absolute/custom-props.json\"",
+                "license": "MIT",
+                "sourceOriginal": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/官方动效模板库/free-remotion-templates/src/components/split-screen/SplitScreen.tsx",
+                "duration": 5.0,
+                "mp4": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-官方/proof/split-screen-landscape.mp4",
+                "mp4Sha256": "6ca2225a0aa748de1dc55c1985c0fe32d97adcb17f8f74794a4d8c893cd1d98b",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-官方/decoded/split-screen-landscape.jpg",
+                "stillSha256": "acb50cd011a5229d90865d4005bc1ba9fa8962c0047df6ee7d56891ff3bf4e78",
+                "sourceDependencies": [
+                  {
+                    "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-官方/rc/index.tsx",
+                    "sha256": "454ff5cc904dc734541d2b6240cd4495cc8daa639b7d9d5a489d8e873646c75b"
+                  }
+                ]
+              },
+              {
+                "id": "rc-split-screen",
+                "variantId": "v3:official:rc-split-screen:9:16",
+                "aspect": "9:16",
+                "library": "motionface",
+                "group": "official",
+                "designTier": "composition-redesign",
+                "qa": "motion-rendered",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-官方",
+                "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-官方/rc/SplitScreen_portrait.tsx",
+                "entrySha256": "eff1ccc9b6860ff2288066a54df5f518dccf6fe2e137ce1e91e3911ea5c7a2cc",
+                "sourceFile": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-官方/rc/SplitScreen_portrait.tsx",
+                "sourceFileSha256": "eff1ccc9b6860ff2288066a54df5f518dccf6fe2e137ce1e91e3911ea5c7a2cc",
+                "composition": "split-screen-portrait",
+                "project": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-官方/rc/index.tsx",
+                "renderCmd": "cd \"/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-官方\" && rc/node_modules/.bin/remotion render rc/index.tsx split-screen-portrait \"/absolute/output.mp4\" --muted --concurrency=1 --props=\"/absolute/custom-props.json\"",
+                "license": "MIT",
+                "sourceOriginal": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/官方模板横竖画幅适配-RenderComp/SplitScreen.tsx",
+                "duration": 5.0,
+                "mp4": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-官方/proof/split-screen-portrait.mp4",
+                "mp4Sha256": "22f5761521298561a1f8ce68d08ab17fd7bb02cfd56d8188610853cbfedce84e",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-官方/decoded/split-screen-portrait.jpg",
+                "stillSha256": "4248a4a6134734f6f6aaa3f2417a669c876f158fd7454474b0af48a693143fa5",
+                "sourceDependencies": [
+                  {
+                    "path": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-EditorialV3-官方/rc/index.tsx",
+                    "sha256": "454ff5cc904dc734541d2b6240cd4495cc8daa639b7d9d5a489d8e873646c75b"
+                  }
+                ]
+              }
+            ],
+            "retainedStyleVariants": [
+              {
+                "id": "rc-split-screen",
+                "variantId": "local:rc-split-screen:16:9",
+                "aspect": "16:9",
+                "library": "motionface",
+                "qa": "motion-rendered",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-官方组件适配库/rc/SplitScreen_landscape.tsx",
+                "entrySha256": "bf0ac5389ad9bda9b14a1aa0e74dec04e7a1c401cd5b3c8d83280830bab44251",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-官方组件适配库",
+                "origin": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/官方动效模板库/free-remotion-templates/src/components/split-screen/SplitScreen.tsx",
+                "note": "Preserve original native geometry/animation; apply actual user inputs; prior route status is not a final-shot approval.",
+                "project": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-官方组件适配库/rc/index.tsx",
+                "composition": "split-screen-landscape",
+                "renderCmd": "cd \"/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-官方组件适配库\" && rc/node_modules/.bin/remotion render rc/index.tsx split-screen-landscape \"/absolute/output.mp4\" --muted --concurrency=1 --props=\"/absolute/custom-props.json\"",
+                "mp4": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-官方组件适配库/proof/split-screen-landscape.mp4",
+                "mp4Sha256": "d72a1ad28e2ee9471564ee81f5563c4189ac2782106d76c0d856aa5a3859199a",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-官方组件适配库/proof/split-screen-landscape.png",
+                "stillSha256": "f142cfc0e161f0fe5c3e6fc26d92e46ed97b98cd752cea3c59db8d552c9598b1"
+              },
+              {
+                "id": "rc-split-screen",
+                "variantId": "local:rc-split-screen:9:16",
+                "aspect": "9:16",
+                "library": "motionface",
+                "qa": "motion-rendered",
+                "entry": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-官方组件适配库/rc/SplitScreen_portrait.tsx",
+                "entrySha256": "ca7564a76e60e7f83754e0948eda0681dac88c82cb96eb36b17bfa1ba78b97cf",
+                "projectRoot": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-官方组件适配库",
+                "origin": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/官方模板横竖画幅适配-RenderComp/SplitScreen.tsx",
+                "note": "Preserve original native geometry/animation; apply actual user inputs; prior route status is not a final-shot approval.",
+                "project": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-官方组件适配库/rc/index.tsx",
+                "composition": "split-screen-portrait",
+                "renderCmd": "cd \"/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-官方组件适配库\" && rc/node_modules/.bin/remotion render rc/index.tsx split-screen-portrait \"/absolute/output.mp4\" --muted --concurrency=1 --props=\"/absolute/custom-props.json\"",
+                "mp4": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-官方组件适配库/proof/split-screen-portrait.mp4",
+                "mp4Sha256": "4f9030ba5ce90633b9be339f2ed5739018297608582023974f5ba2918f7fb809",
+                "still": "/Volumes/macwork/AI视频:图片创作/MotionFace 动效参考/Doral-精密编辑V2-官方组件适配库/proof/split-screen-portrait.png",
+                "stillSha256": "547ace3ea35c2708c10dc71f4c20f7689cbf5e7ba7f4c91c7257a8ae0eb563e2"
+              }
+            ],
+            "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+            "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+          },
+          "score": 22,
+          "matched": [
+            "云端 大模型 本地执行 分工 对比"
+          ],
+          "via": "graded"
+        },
+        {
+          "asset": {
+            "id": "vm-ruler-progress",
+            "name": "尺子进度 / 清除动画（官方原版源码，含倾斜刻度尺）",
+            "source": "VibeMotion官方源码",
+            "folder": "VibeMotion官方源码/ruler-progress-animator",
+            "aspect": "16:9",
+            "resolution": "1280x720",
+            "durationSec": 6,
+            "fps": 30,
+            "seamlessLoop": false,
+            "categories": [
+              "数据图表",
+              "动态排印"
+            ],
+            "triggers": [
+              "尺子",
+              "进度条",
+              "清除",
+              "刻度",
+              "百分比",
+              "对比",
+              "ruler",
+              "progress"
+            ],
+            "useCases": "任务/导出进度展示、前后文字擦除对比、极简工业风章节过渡",
+            "replaceable": {
+              "text": "左上标签 label、扫描前后文案 beforeText / afterText、底部说明 footerText",
+              "media": "纯代码毫米刻度尺与游标卡尺指针",
+              "theme": "画布背景 bgColor、尺面色 rulerBg、墨色 inkColor、高亮色 accentColor",
+              "limits": "单行文案建议 ≤28 字符以防超出标尺宽度",
+              "aspectNotes": "实际官方Remotion源码以原生540x960 props实渲181帧和关键帧，不裁切原视频。"
+            },
+            "previewHtml": "",
+            "defaultMp4": "VibeMotion官方源码/ruler-progress-animator/default.mp4",
+            "variantAMp4": "",
+            "variantBMp4": "",
+            "compareImg": "",
+            "variantsImg": "VibeMotion官方源码/ruler-progress-animator/variants-preview.jpg",
+            "readme": "VibeMotion官方源码/ruler-progress-animator/",
+            "renderCmd": "cd \"VibeMotion官方源码/ruler-progress-animator\" && ./node_modules/.bin/remotion render remotion/index.jsx ScaffoldDemo30fps default.mp4 --browser-executable=\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\"",
+            "supportsMediaUpload": false,
+            "tier": "A",
+            "availability": "local-rendered",
+            "aspectPolicy": "multi-aspect-verified",
+            "aspectVariants": {
+              "9:16": {
+                "aspect": "9:16",
+                "folder": "VibeMotion官方源码/ruler-progress-animator",
+                "sourceEntry": "VibeMotion官方源码/ruler-progress-animator/shared/features/demoMotion/scenes/DemoMotionScene.jsx",
+                "presetFile": "MotionFace-Vibe与照片墙原生画幅-适配组件/ruler/portrait.json",
+                "previewHtml": "MotionFace-Vibe与照片墙原生画幅-适配组件/ruler/preview.html",
+                "renderCmd": "cd \"VibeMotion官方源码/ruler-progress-animator\" && ./node_modules/.bin/remotion render remotion/index.jsx ScaffoldDemo30fps \"/绝对路径/新输出.mp4\" --props=\"绝对路径/portrait.json\" --muted --overwrite=false",
+                "defaultMp4": "MotionFace-Vibe与照片墙原生画幅-适配组件/输出/vm-ruler-progress-9x16.mp4",
+                "poster": "MotionFace-Vibe与照片墙原生画幅-适配组件/输出/vm-ruler-progress-9x16-2.jpg",
+                "verification": "MotionFace-Vibe与照片墙原生画幅-适配组件/输出/vm-ruler-progress-9x16.verify.json",
+                "resolution": "540x960",
+                "fps": 30,
+                "durationSec": 6.033333333333333,
+                "sourceSha256": "51e9859f2976323edb57c8dd91117026b9f74d7271870f7a5c28e5f7545ed9cc",
+                "verificationSha256": "aa14026760bcbf95a7e72683de0fa95c46e08a981d37e1f9f58d0191cd114c33"
+              }
+            },
+            "supportedAspects": [
+              "16:9",
+              "9:16"
+            ],
+            "aspectNote": "实际官方Remotion源码以原生540x960 props实渲181帧和关键帧，不裁切原视频。",
+            "previewVariants": [
+              {
+                "label": "16:9 原生原版",
+                "aspect": "16:9",
+                "src": "VibeMotion官方源码/ruler-progress-animator/default.mp4"
+              },
+              {
+                "label": "9:16 原生适配",
+                "aspect": "9:16",
+                "src": "MotionFace-Vibe与照片墙原生画幅-适配组件/输出/vm-ruler-progress-9x16.mp4",
+                "previewHtml": "MotionFace-Vibe与照片墙原生画幅-适配组件/ruler/preview.html",
+                "renderCmd": "cd \"VibeMotion官方源码/ruler-progress-animator\" && ./node_modules/.bin/remotion render remotion/index.jsx ScaffoldDemo30fps \"/绝对路径/新输出.mp4\" --props=\"绝对路径/portrait.json\" --muted --overwrite=false"
+              }
+            ],
+            "routeStatus": "registered-source-unverified",
+            "routeOrigin": "native-catalog",
+            "referenceStills": [
+              "VibeMotion官方源码/ruler-progress-animator/variants-preview.jpg"
+            ],
+            "previewOnDisk": true,
+            "styleVariants": [],
+            "retainedStyleVariants": [],
+            "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+            "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+          },
+          "score": 20,
+          "matched": [
+            "对比"
+          ]
+        }
+      ]
+    }
+  },
+  "styleIndexSha256": "e810f35199b7c074c65d2bd84cbcdd8038aba02a2e86dae81b721053b118aa6e",
+  "mechanisms": [
+    "compare"
+  ],
+  "evidenceModes": [
+    "labeled-diagram",
+    "real"
+  ],
+  "nativeMayWin": true,
+  "candidates": [
+    {
+      "id": "fred-wave3-40-t05h",
+      "label": "T05h",
+      "title": "一次性拷贝 vs 持续同步",
+      "via": "explain",
+      "useIds": [
+        "explain"
+      ],
+      "inputObjects": [
+        "ZIP包",
+        "克隆仓库",
+        "更新状态"
+      ],
+      "sourceAction": "同一个源头更新 → 拷贝的那份停在旧版本，同步的那份跟着更新",
+      "nativeSeconds": 6.0,
+      "adaptation": "只通过 props 换文字、素材、数量；新内容先出静帧检查容量与可读性。",
+      "limitations": [
+        "源码包保留真实实现、kit、字体与动作音效；人物素材、实际录屏与每期原片由使用者自备。",
+        "新文字、数量、媒体与口播时码需检查容量、可读性和动态。"
+      ],
+      "timingCheck": null,
+      "styleVariants": [
+        {
+          "id": "component:fred-wave3-40-t05h",
+          "variantId": "v3:fred:component:fred-wave3-40-t05h:16:9",
+          "aspect": "16:9",
+          "library": "fred",
+          "group": "fred",
+          "designTier": "shared-base-theme-adaptation-retains-original-composition",
+          "qa": "still-rendered",
+          "projectRoot": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project",
+          "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+          "entry": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/index.tsx",
+          "entrySha256": "9d15e6595fea9fb86bb4d2b0a5ff8a4739af892fcf3c9ba9f492c8dc243ae122",
+          "composition": "P6-T05h-SyncVsCopy",
+          "mediaPolicy": "no-static-media-reference-found",
+          "sourceOriginal": [
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/components/T05h-SyncVsCopy.tsx",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/kit/theme.ts",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/kit/ui.tsx",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/registry.ts"
+          ],
+          "title": "一次性拷贝 vs 持续同步",
+          "designChange": null,
+          "syntheticFixture": false,
+          "sourceFile": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave3-40-20261012/components/T05h-SyncVsCopy.tsx",
+          "sourceFileSha256": "679af5226cde176f6b51e921a66d62d831c76359411ab87c3e846f107f06276b",
+          "still": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/base-v3-stills/P6-T05h-SyncVsCopy.png",
+          "stillSha256": "8fe004f5b1b36948c0dfef4ad4e605eb5eadd384535dc233933ab1d7a86948e2",
+          "sourceDependencies": [
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/editorial-v3.tsx",
+              "sha256": "f2552a8128f4bebcc1c445e2cfbe93b55ec20a4e959f524b47ccad937a9f2f92"
+            },
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave3-40-20261012/kit/theme.ts",
+              "sha256": "814011bf75bd1041f1d678e3829697b02b2a69c62a5bfe6c2056388fd45fcb2c"
+            },
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave3-40-20261012/kit/ui.tsx",
+              "sha256": "8b248d390f33a664db81600b66b2ee1fed81b93b4946e78ba46838d0d0cf3195"
+            }
+          ]
+        }
+      ],
+      "retainedStyleVariants": [
+        {
+          "id": "component:fred-wave3-40-t05h",
+          "variantId": "fred:P6-T05h-SyncVsCopy",
+          "aspect": "16:9",
+          "library": "fred",
+          "qa": "motion-rendered",
+          "composition": "P6-T05h-SyncVsCopy",
+          "projectRoot": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project",
+          "mediaPolicy": "no-static-media-reference-found",
+          "sourceOriginal": [
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/components/T05h-SyncVsCopy.tsx",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/kit/theme.ts",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/kit/ui.tsx",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/registry.ts"
+          ],
+          "entry": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project/src/index.tsx",
+          "entrySha256": "9d15e6595fea9fb86bb4d2b0a5ff8a4739af892fcf3c9ba9f492c8dc243ae122",
+          "sourceFile": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project/src/packs/fred-wave3-40-20261012/components/T05h-SyncVsCopy.tsx",
+          "sourceFileSha256": "679af5226cde176f6b51e921a66d62d831c76359411ab87c3e846f107f06276b",
+          "note": "Use original semantic source/receipt as reference; variant packaging, real project media, native timing and full actual scene review required.",
+          "still": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/previews/stills/P6-T05h-SyncVsCopy.png",
+          "stillSha256": "094ed47bd60d6ecdaf5bfd5bc855f528c05a3e1d55369ce71fb4132cdc4d3776",
+          "mp4": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/pure-motion-batch/P6-T05h-SyncVsCopy.mp4",
+          "mp4Sha256": "982d9a2e64f9394942c67061039861f35462c865373df32e3ae5b6d1e1dd2b91"
+        }
+      ],
+      "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+      "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+    },
+    {
+      "id": "fred-wave2-fix5-t05b2",
+      "label": "T05b2",
+      "title": "以前 vs 现在（返修）：旧步骤收成一叠时仍可读",
+      "via": "explain",
+      "useIds": [
+        "explain"
+      ],
+      "inputObjects": [
+        "旧步骤 3–6",
+        "新做法一句话"
+      ],
+      "sourceAction": "以前的多步收起退后 → 现在一句话接管",
+      "nativeSeconds": 5.0,
+      "adaptation": "只通过 props 换文字、素材、数量；新内容先出静帧检查容量与可读性。",
+      "limitations": [
+        "源码包保留真实实现、kit、字体与动作音效；人物素材、实际录屏与每期原片由使用者自备。",
+        "新文字、数量、媒体与口播时码需检查容量、可读性和动态。"
+      ],
+      "timingCheck": null,
+      "styleVariants": [
+        {
+          "id": "component:fred-wave2-fix5-t05b2",
+          "variantId": "v3:fred:component:fred-wave2-fix5-t05b2:16:9",
+          "aspect": "16:9",
+          "library": "fred",
+          "group": "fred",
+          "designTier": "shared-base-theme-adaptation-retains-original-composition",
+          "qa": "still-rendered",
+          "projectRoot": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project",
+          "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+          "entry": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/index.tsx",
+          "entrySha256": "9d15e6595fea9fb86bb4d2b0a5ff8a4739af892fcf3c9ba9f492c8dc243ae122",
+          "composition": "P5-T05b2-BeforeNow",
+          "mediaPolicy": "no-static-media-reference-found",
+          "sourceOriginal": [
+            ".artifacts/member-components/fred-wave2-fix5-20261012/fred-wave2-fix5-20261012/src/components/T05b2-BeforeNow.tsx",
+            ".artifacts/member-components/fred-wave2-fix5-20261012/fred-wave2-fix5-20261012/src/kit/theme.ts",
+            ".artifacts/member-components/fred-wave2-fix5-20261012/fred-wave2-fix5-20261012/src/kit/ui.tsx",
+            ".artifacts/member-components/fred-wave2-fix5-20261012/fred-wave2-fix5-20261012/src/registry.ts"
+          ],
+          "title": "以前 vs 现在（返修）：旧步骤收成一叠时仍可读",
+          "designChange": null,
+          "syntheticFixture": false,
+          "sourceFile": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave2-fix5-20261012/components/T05b2-BeforeNow.tsx",
+          "sourceFileSha256": "620797470d7b7caf5c643b0d83124f2a1aeb0116885d873a2147536614cf6645",
+          "still": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/base-v3-stills/P5-T05b2-BeforeNow.png",
+          "stillSha256": "17b84711b82595fbc4d2851bbe6b33bae668a42267b11d93747777867578a6ba",
+          "sourceDependencies": [
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/editorial-v3.tsx",
+              "sha256": "f2552a8128f4bebcc1c445e2cfbe93b55ec20a4e959f524b47ccad937a9f2f92"
+            },
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave2-fix5-20261012/kit/theme.ts",
+              "sha256": "814011bf75bd1041f1d678e3829697b02b2a69c62a5bfe6c2056388fd45fcb2c"
+            },
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave2-fix5-20261012/kit/ui.tsx",
+              "sha256": "8b248d390f33a664db81600b66b2ee1fed81b93b4946e78ba46838d0d0cf3195"
+            }
+          ]
+        }
+      ],
+      "retainedStyleVariants": [
+        {
+          "id": "component:fred-wave2-fix5-t05b2",
+          "variantId": "fred:P5-T05b2-BeforeNow",
+          "aspect": "16:9",
+          "library": "fred",
+          "qa": "motion-rendered",
+          "composition": "P5-T05b2-BeforeNow",
+          "projectRoot": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project",
+          "mediaPolicy": "no-static-media-reference-found",
+          "sourceOriginal": [
+            ".artifacts/member-components/fred-wave2-fix5-20261012/fred-wave2-fix5-20261012/src/components/T05b2-BeforeNow.tsx",
+            ".artifacts/member-components/fred-wave2-fix5-20261012/fred-wave2-fix5-20261012/src/kit/theme.ts",
+            ".artifacts/member-components/fred-wave2-fix5-20261012/fred-wave2-fix5-20261012/src/kit/ui.tsx",
+            ".artifacts/member-components/fred-wave2-fix5-20261012/fred-wave2-fix5-20261012/src/registry.ts"
+          ],
+          "entry": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project/src/index.tsx",
+          "entrySha256": "9d15e6595fea9fb86bb4d2b0a5ff8a4739af892fcf3c9ba9f492c8dc243ae122",
+          "sourceFile": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project/src/packs/fred-wave2-fix5-20261012/components/T05b2-BeforeNow.tsx",
+          "sourceFileSha256": "620797470d7b7caf5c643b0d83124f2a1aeb0116885d873a2147536614cf6645",
+          "note": "Use original semantic source/receipt as reference; variant packaging, real project media, native timing and full actual scene review required.",
+          "still": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/previews/stills/P5-T05b2-BeforeNow.png",
+          "stillSha256": "6195386d695607eac93bf6701230c3870821bf43e17968477352672da3e3759c",
+          "mp4": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/pure-motion-batch/P5-T05b2-BeforeNow.mp4",
+          "mp4Sha256": "746510e335ab4f1c89527459bd7e157738b35cf9ed15a022236957b86b2cad58"
+        }
+      ],
+      "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+      "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+    },
+    {
+      "id": "fred-wave3-40-t16b",
+      "label": "T16b",
+      "title": "版本迭代",
+      "via": "explain",
+      "useIds": [
+        "explain"
+      ],
+      "inputObjects": [
+        "版本卡",
+        "变更内容",
+        "当前版本"
+      ],
+      "sourceAction": "旧版本卡 → 被新版本卡一张张盖上，变化点被点亮",
+      "nativeSeconds": 5.0,
+      "adaptation": "只通过 props 换文字、素材、数量；新内容先出静帧检查容量与可读性。",
+      "limitations": [
+        "源码包保留真实实现、kit、字体与动作音效；人物素材、实际录屏与每期原片由使用者自备。",
+        "新文字、数量、媒体与口播时码需检查容量、可读性和动态。"
+      ],
+      "timingCheck": null,
+      "styleVariants": [
+        {
+          "id": "component:fred-wave3-40-t16b",
+          "variantId": "v3:fred:component:fred-wave3-40-t16b:16:9",
+          "aspect": "16:9",
+          "library": "fred",
+          "group": "fred",
+          "designTier": "shared-base-theme-adaptation-retains-original-composition",
+          "qa": "still-rendered",
+          "projectRoot": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project",
+          "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+          "entry": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/index.tsx",
+          "entrySha256": "9d15e6595fea9fb86bb4d2b0a5ff8a4739af892fcf3c9ba9f492c8dc243ae122",
+          "composition": "P6-T16b-VersionStack",
+          "mediaPolicy": "no-static-media-reference-found",
+          "sourceOriginal": [
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/components/T16b-VersionStack.tsx",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/kit/theme.ts",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/kit/ui.tsx",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/registry.ts"
+          ],
+          "title": "版本迭代",
+          "designChange": null,
+          "syntheticFixture": false,
+          "sourceFile": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave3-40-20261012/components/T16b-VersionStack.tsx",
+          "sourceFileSha256": "9463dd63cc0053feeecd8e977808cef8e6093fc7625958d2ea55be9765bb91b7",
+          "still": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/base-v3-stills/P6-T16b-VersionStack.png",
+          "stillSha256": "4892811e95510f6659b2eac3451b98d2b5b65d7c1d0032a03ac134014fd48331",
+          "sourceDependencies": [
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/editorial-v3.tsx",
+              "sha256": "f2552a8128f4bebcc1c445e2cfbe93b55ec20a4e959f524b47ccad937a9f2f92"
+            },
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave3-40-20261012/kit/theme.ts",
+              "sha256": "814011bf75bd1041f1d678e3829697b02b2a69c62a5bfe6c2056388fd45fcb2c"
+            },
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave3-40-20261012/kit/ui.tsx",
+              "sha256": "8b248d390f33a664db81600b66b2ee1fed81b93b4946e78ba46838d0d0cf3195"
+            }
+          ]
+        }
+      ],
+      "retainedStyleVariants": [
+        {
+          "id": "component:fred-wave3-40-t16b",
+          "variantId": "fred:P6-T16b-VersionStack",
+          "aspect": "16:9",
+          "library": "fred",
+          "qa": "motion-rendered",
+          "composition": "P6-T16b-VersionStack",
+          "projectRoot": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project",
+          "mediaPolicy": "no-static-media-reference-found",
+          "sourceOriginal": [
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/components/T16b-VersionStack.tsx",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/kit/theme.ts",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/kit/ui.tsx",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/registry.ts"
+          ],
+          "entry": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project/src/index.tsx",
+          "entrySha256": "9d15e6595fea9fb86bb4d2b0a5ff8a4739af892fcf3c9ba9f492c8dc243ae122",
+          "sourceFile": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project/src/packs/fred-wave3-40-20261012/components/T16b-VersionStack.tsx",
+          "sourceFileSha256": "9463dd63cc0053feeecd8e977808cef8e6093fc7625958d2ea55be9765bb91b7",
+          "note": "Use original semantic source/receipt as reference; variant packaging, real project media, native timing and full actual scene review required.",
+          "still": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/previews/stills/P6-T16b-VersionStack.png",
+          "stillSha256": "670924fe47ad45b0fd6c0dbb5d1c464b75108fcad807e1004d9e5f03d070d559",
+          "mp4": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/pure-motion-batch/P6-T16b-VersionStack.mp4",
+          "mp4Sha256": "ca6a357b9cf4e52ad6d9d17fd60f3d0d8ded6b023186e21875e763d0883a1810"
+        }
+      ],
+      "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+      "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+    },
+    {
+      "id": "fred-wave3-40-t05i",
+      "label": "T05i",
+      "title": "打开下载包看到什么",
+      "via": "explain",
+      "useIds": [
+        "explain",
+        "images"
+      ],
+      "inputObjects": [
+        "下载包",
+        "文件",
+        "运行结果"
+      ],
+      "sourceAction": "两个下载包打开 → 一个直接是能用的软件，一个是一堆代码文件",
+      "nativeSeconds": 5.0,
+      "adaptation": "只通过 props 换文字、素材、数量；新内容先出静帧检查容量与可读性。",
+      "limitations": [
+        "源码包保留真实实现、kit、字体与动作音效；人物素材、实际录屏与每期原片由使用者自备。",
+        "新文字、数量、媒体与口播时码需检查容量、可读性和动态。"
+      ],
+      "timingCheck": null,
+      "styleVariants": [
+        {
+          "id": "component:fred-wave3-40-t05i",
+          "variantId": "v3:fred:component:fred-wave3-40-t05i:16:9",
+          "aspect": "16:9",
+          "library": "fred",
+          "group": "fred",
+          "designTier": "shared-base-theme-adaptation-retains-original-composition",
+          "qa": "still-rendered",
+          "projectRoot": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project",
+          "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+          "entry": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/index.tsx",
+          "entrySha256": "9d15e6595fea9fb86bb4d2b0a5ff8a4739af892fcf3c9ba9f492c8dc243ae122",
+          "composition": "P6-T05i-UnboxResult",
+          "mediaPolicy": "requires-user-media-or-override",
+          "sourceOriginal": [
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/components/T05i-UnboxResult.tsx",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/kit/theme.ts",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/kit/ui.tsx",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/registry.ts"
+          ],
+          "title": "打开下载包看到什么",
+          "designChange": null,
+          "syntheticFixture": true,
+          "sourceFile": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave3-40-20261012/components/T05i-UnboxResult.tsx",
+          "sourceFileSha256": "83b40eb2ecafeccf8f42d551ade63531f99fade4e513bc34e3d1fb2a71f382cc",
+          "still": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/base-v3-stills/P6-T05i-UnboxResult.png",
+          "stillSha256": "7e168cd37001c1ae6c96b8719bfb27d485a0d3f4505da8edf958f85dfc776a31",
+          "sourceDependencies": [
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/editorial-v3.tsx",
+              "sha256": "f2552a8128f4bebcc1c445e2cfbe93b55ec20a4e959f524b47ccad937a9f2f92"
+            },
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave3-40-20261012/kit/theme.ts",
+              "sha256": "814011bf75bd1041f1d678e3829697b02b2a69c62a5bfe6c2056388fd45fcb2c"
+            },
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave3-40-20261012/kit/ui.tsx",
+              "sha256": "8b248d390f33a664db81600b66b2ee1fed81b93b4946e78ba46838d0d0cf3195"
+            }
+          ]
+        }
+      ],
+      "retainedStyleVariants": [
+        {
+          "id": "component:fred-wave3-40-t05i",
+          "variantId": "fred:P6-T05i-UnboxResult",
+          "aspect": "16:9",
+          "library": "fred",
+          "qa": "media-fixture-rendered",
+          "composition": "P6-T05i-UnboxResult",
+          "projectRoot": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project",
+          "mediaPolicy": "requires-user-media-or-override",
+          "sourceOriginal": [
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/components/T05i-UnboxResult.tsx",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/kit/theme.ts",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/kit/ui.tsx",
+            ".artifacts/member-components/fred-wave3-40-20261012/fred-wave3-40-20261012/src/registry.ts"
+          ],
+          "entry": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project/src/index.tsx",
+          "entrySha256": "9d15e6595fea9fb86bb4d2b0a5ff8a4739af892fcf3c9ba9f492c8dc243ae122",
+          "sourceFile": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project/src/packs/fred-wave3-40-20261012/components/T05i-UnboxResult.tsx",
+          "sourceFileSha256": "83b40eb2ecafeccf8f42d551ade63531f99fade4e513bc34e3d1fb2a71f382cc",
+          "note": "Use original semantic source/receipt as reference; variant packaging, real project media, native timing and full actual scene review required.",
+          "mp4": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/synthetic-media-motion-batch/P6-T05i-UnboxResult.mp4",
+          "mp4Sha256": "70f6feaec0adf70d594c6842a509ca2b2f1f2e90baf8b17dee83e956f6137da6"
+        }
+      ],
+      "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+      "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+    },
+    {
+      "id": "fred-legacy-fix-e14-v2",
+      "label": "E14-v2",
+      "title": "多组图片对比、局部特写与完整提示词",
+      "via": "images",
+      "useIds": [
+        "images",
+        "recording-focus",
+        "handoff"
+      ],
+      "inputObjects": [
+        "图片",
+        "作品",
+        "真实界面",
+        "前景重点",
+        "前后内容",
+        "载体",
+        "文档内容"
+      ],
+      "sourceAction": "多组图片对比、局部特写与完整提示词",
+      "nativeSeconds": 20.0,
+      "adaptation": "替换本期真实图片，核对比例、裁切、重点和各张阅读时间。",
+      "limitations": [
+        "个人媒体由使用者自备。",
+        "返修版（2026-10-18）：标签放大到 36px 以上，整组放大并垂直居中",
+        "预览是 1080p30（Fred 认可不重渲）；组合本身按原工程帧率运行。",
+        "Import ZIP, then run prepare_assets.py to restore deduplicated package assets before rendering."
+      ],
+      "timingCheck": null,
+      "styleVariants": [],
+      "retainedStyleVariants": [],
+      "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+      "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+    },
+    {
+      "id": "fred-legacy-fix-l81-b074-v2",
+      "label": "L81-B074-v2",
+      "title": "失败现象用三种图片状态对比",
+      "via": "images",
+      "useIds": [
+        "images"
+      ],
+      "inputObjects": [
+        "图片",
+        "作品"
+      ],
+      "sourceAction": "失败现象用三种图片状态对比",
+      "nativeSeconds": 8.0,
+      "adaptation": "替换本期真实图片，核对比例、裁切、重点和各张阅读时间。",
+      "limitations": [
+        "个人媒体由使用者自备。",
+        "Fred 对本批当前成片作整体认可；新内容适配尚未验收。",
+        "返修版（2026-10-18）：噪点卡和渐变卡改黑卡，英文文案改中文，删眉题。",
+        "预览是 1080p30（Fred 认可不重渲）；组合本身按原工程帧率运行。",
+        "Import ZIP, then run prepare_assets.py to restore deduplicated package assets before rendering."
+      ],
+      "timingCheck": null,
+      "styleVariants": [],
+      "retainedStyleVariants": [],
+      "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+      "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+    },
+    {
+      "id": "fred-wave2-42-t05a",
+      "label": "T05a",
+      "title": "滑杆前后对比",
+      "via": "images",
+      "useIds": [
+        "images",
+        "explain"
+      ],
+      "inputObjects": [
+        "前后两张图"
+      ],
+      "sourceAction": "同一画面 → 滑杆擦过，看到前后差别",
+      "nativeSeconds": 5.0,
+      "adaptation": "只通过 props 换文字、素材、数量；新内容先出静帧检查容量与可读性。",
+      "limitations": [
+        "源码包保留真实实现、kit、字体与动作音效；人物素材、实际录屏与每期原片由使用者自备。",
+        "新文字、数量、媒体与口播时码需检查容量、可读性和动态。"
+      ],
+      "timingCheck": null,
+      "styleVariants": [
+        {
+          "id": "component:fred-wave2-42-t05a",
+          "variantId": "v3:fred:component:fred-wave2-42-t05a:16:9",
+          "aspect": "16:9",
+          "library": "fred",
+          "group": "fred",
+          "designTier": "shared-base-theme-adaptation-retains-original-composition",
+          "qa": "still-rendered",
+          "projectRoot": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project",
+          "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+          "entry": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/index.tsx",
+          "entrySha256": "9d15e6595fea9fb86bb4d2b0a5ff8a4739af892fcf3c9ba9f492c8dc243ae122",
+          "composition": "P4-T05a-SliderCompare",
+          "mediaPolicy": "requires-user-media-or-override",
+          "sourceOriginal": [
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/components/T05a-SliderCompare.tsx",
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/kit/theme.ts",
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/kit/ui.tsx",
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/registry.ts"
+          ],
+          "title": "滑杆前后对比",
+          "designChange": null,
+          "syntheticFixture": true,
+          "sourceFile": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave2-42-20261012/components/T05a-SliderCompare.tsx",
+          "sourceFileSha256": "fb41cd22e38ceceb18c380a27e390450b2001cefd52084434244ef837133af2f",
+          "still": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/base-v3-stills/P4-T05a-SliderCompare.png",
+          "stillSha256": "22df66f7469ae11aa3ef6e330a9442e677a5228ddb18a5bfe989fd423af55dfc",
+          "sourceDependencies": [
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/editorial-v3.tsx",
+              "sha256": "f2552a8128f4bebcc1c445e2cfbe93b55ec20a4e959f524b47ccad937a9f2f92"
+            },
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave2-42-20261012/kit/theme.ts",
+              "sha256": "814011bf75bd1041f1d678e3829697b02b2a69c62a5bfe6c2056388fd45fcb2c"
+            },
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave2-42-20261012/kit/ui.tsx",
+              "sha256": "8b248d390f33a664db81600b66b2ee1fed81b93b4946e78ba46838d0d0cf3195"
+            }
+          ]
+        }
+      ],
+      "retainedStyleVariants": [
+        {
+          "id": "component:fred-wave2-42-t05a",
+          "variantId": "fred:P4-T05a-SliderCompare",
+          "aspect": "16:9",
+          "library": "fred",
+          "qa": "media-fixture-rendered",
+          "composition": "P4-T05a-SliderCompare",
+          "projectRoot": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project",
+          "mediaPolicy": "requires-user-media-or-override",
+          "sourceOriginal": [
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/components/T05a-SliderCompare.tsx",
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/kit/theme.ts",
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/kit/ui.tsx",
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/registry.ts"
+          ],
+          "entry": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project/src/index.tsx",
+          "entrySha256": "9d15e6595fea9fb86bb4d2b0a5ff8a4739af892fcf3c9ba9f492c8dc243ae122",
+          "sourceFile": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project/src/packs/fred-wave2-42-20261012/components/T05a-SliderCompare.tsx",
+          "sourceFileSha256": "fb41cd22e38ceceb18c380a27e390450b2001cefd52084434244ef837133af2f",
+          "note": "Use original semantic source/receipt as reference; variant packaging, real project media, native timing and full actual scene review required.",
+          "mp4": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/synthetic-media-motion-batch/P4-T05a-SliderCompare.mp4",
+          "mp4Sha256": "26c1094c6e19bcfd81732b1f3eccbc1ca7922eaf846fd9e37fce63888afe7c9d"
+        }
+      ],
+      "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+      "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+    },
+    {
+      "id": "episode-scenes-1018-t15p",
+      "label": "T15p",
+      "title": "两行榜单：对比条长出、分数滚动，差距一眼看清",
+      "via": "data",
+      "useIds": [
+        "data"
+      ],
+      "inputObjects": [
+        "名次圆",
+        "模型 Logo",
+        "模型名",
+        "分数条"
+      ],
+      "sourceAction": "榜单两行（名次圆+Logo+模型名+分数）→ 横向对比条从 0 长出、数字滚动落定（成片为 1729 / 1515），两条长度差直观呈现“前面一截”",
+      "nativeSeconds": 7.0,
+      "adaptation": "内容和时间点绑定本期口播：复制场景和它 import 的小件到本期工程，按本期口播改文字、素材和 cue，再出帧检查。",
+      "limitations": [
+        "个人媒体由使用者自备。",
+        "绑定本期口播：文字、素材、时间点（cue）都是本期的，换内容属于“场景级定制”（复制场景与它 import 的小件，按新口播改文字/素材/cue），不能只换 props。",
+        "时长 7.00 秒（成片原长，不是 5 秒标准件）；预览为成片片段 1080p30，带本期字幕条。",
+        "回收时记录：颜色：Gemini 条用了 Logo 紫；成片未单独标出差值文字，沉淀时可加 gapLabel",
+        "需换的素材：场景用到 9 个 staticFile（截图/录屏/Logo/字体/音效），清单见 source/STATIC-ASSETS.txt，素材未随包复制。",
+        "参数化方向（未做）：rows[{logo, name, rank, value}]、gapLabel、cues",
+        "沉淀方式（回收判断）：可直接沉淀；最接近库组件：T15a 跑分条形图、T14d 前后数值；缺“两条对比+标出差值”",
+        "预览无音轨：该期成片混了私人 BGM，且没有找到不含 BGM 的混音，去掉了音轨。",
+        "颜色已按规则改过：开头残留的“前端 没有更强”红叉→浅灰叉。 源码与预览一致：在该期工程克隆（即 _episodes/120，改色后的那份）里改同样的颜色字面量后只重渲本段帧区间（构图、动作、时间未动），并排对比见 color-compare.jpg。右上 FredTalk AI 角标为频道品牌标，保留。 改动文件：components/g4.tsx、scenes/GroupA.tsx。",
+        "Import ZIP, then run prepare_assets.py to restore deduplicated package assets before rendering."
+      ],
+      "timingCheck": null,
+      "styleVariants": [],
+      "retainedStyleVariants": [],
+      "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+      "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+    },
+    {
+      "id": "fred-wave2-42-t14a2",
+      "label": "T14a2",
+      "title": "A/B 耗时赛跑（返修）：轨道加长",
+      "via": "data",
+      "useIds": [
+        "data",
+        "explain"
+      ],
+      "inputObjects": [
+        "A/B 两方耗时"
+      ],
+      "sourceAction": "两方同时开跑 → 快的一方先到，倍数落定",
+      "nativeSeconds": 5.0,
+      "adaptation": "只通过 props 换文字、素材、数量；新内容先出静帧检查容量与可读性。",
+      "limitations": [
+        "源码包保留真实实现、kit、字体与动作音效；人物素材、实际录屏与每期原片由使用者自备。",
+        "新文字、数量、媒体与口播时码需检查容量、可读性和动态。"
+      ],
+      "timingCheck": null,
+      "styleVariants": [
+        {
+          "id": "component:fred-wave2-42-t14a2",
+          "variantId": "v3:fred:component:fred-wave2-42-t14a2:16:9",
+          "aspect": "16:9",
+          "library": "fred",
+          "group": "fred",
+          "designTier": "shared-base-theme-adaptation-retains-original-composition",
+          "qa": "still-rendered",
+          "projectRoot": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project",
+          "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+          "entry": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/index.tsx",
+          "entrySha256": "9d15e6595fea9fb86bb4d2b0a5ff8a4739af892fcf3c9ba9f492c8dc243ae122",
+          "composition": "P4-T14a2-ABTimeRace",
+          "mediaPolicy": "no-static-media-reference-found",
+          "sourceOriginal": [
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/components/T14a2-ABTimeRace.tsx",
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/kit/theme.ts",
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/kit/ui.tsx",
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/registry.ts"
+          ],
+          "title": "A/B 耗时赛跑（返修）：轨道加长",
+          "designChange": null,
+          "syntheticFixture": false,
+          "sourceFile": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave2-42-20261012/components/T14a2-ABTimeRace.tsx",
+          "sourceFileSha256": "908e976283db4d8965e2777b9621257dae0c8a5a84219b3a9456b3f3c3c00b96",
+          "still": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/base-v3-stills/P4-T14a2-ABTimeRace.png",
+          "stillSha256": "92dc52feb8597c5ac2fa152dd0ae851feebe7eb2a35e07d15165a11f628d2a6b",
+          "sourceDependencies": [
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/editorial-v3.tsx",
+              "sha256": "f2552a8128f4bebcc1c445e2cfbe93b55ec20a4e959f524b47ccad937a9f2f92"
+            },
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave2-42-20261012/kit/theme.ts",
+              "sha256": "814011bf75bd1041f1d678e3829697b02b2a69c62a5bfe6c2056388fd45fcb2c"
+            },
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-wave2-42-20261012/kit/ui.tsx",
+              "sha256": "8b248d390f33a664db81600b66b2ee1fed81b93b4946e78ba46838d0d0cf3195"
+            }
+          ]
+        }
+      ],
+      "retainedStyleVariants": [
+        {
+          "id": "component:fred-wave2-42-t14a2",
+          "variantId": "fred:P4-T14a2-ABTimeRace",
+          "aspect": "16:9",
+          "library": "fred",
+          "qa": "motion-rendered",
+          "composition": "P4-T14a2-ABTimeRace",
+          "projectRoot": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project",
+          "mediaPolicy": "no-static-media-reference-found",
+          "sourceOriginal": [
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/components/T14a2-ABTimeRace.tsx",
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/kit/theme.ts",
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/kit/ui.tsx",
+            ".artifacts/member-components/fred-wave2-42-20261012/fred-wave2-42-20261012/src/registry.ts"
+          ],
+          "entry": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project/src/index.tsx",
+          "entrySha256": "9d15e6595fea9fb86bb4d2b0a5ff8a4739af892fcf3c9ba9f492c8dc243ae122",
+          "sourceFile": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project/src/packs/fred-wave2-42-20261012/components/T14a2-ABTimeRace.tsx",
+          "sourceFileSha256": "908e976283db4d8965e2777b9621257dae0c8a5a84219b3a9456b3f3c3c00b96",
+          "note": "Use original semantic source/receipt as reference; variant packaging, real project media, native timing and full actual scene review required.",
+          "still": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/previews/stills/P4-T14a2-ABTimeRace.png",
+          "stillSha256": "06affd846259809b8482863910a7e64a0ee8e09152f8e71871472c6deb0f69ab",
+          "mp4": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/pure-motion-batch/P4-T14a2-ABTimeRace.mp4",
+          "mp4Sha256": "455ee4b48d815027e63a59530729f121a78762b4ded1b79cc73e9f929fd0d060"
+        }
+      ],
+      "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+      "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+    },
+    {
+      "id": "episode-scenes-1018-t05q",
+      "label": "T05q",
+      "title": "拆层对比：桌面版一层层涨内存，终端版一层文字窗口",
+      "via": "data",
+      "useIds": [
+        "explain",
+        "data"
+      ],
+      "inputObjects": [
+        "桌面版窗口",
+        "界面/动画/窗口三层",
+        "终端窗口",
+        "内存条",
+        "4 个并发小窗"
+      ],
+      "sourceAction": "桌面版拆成“界面/动画/各种窗口”三层，内存条一层涨一截；终端版是一层文字窗口；终端复制成 4 个并发小窗，内存条冲顶抖一下",
+      "nativeSeconds": 17.667,
+      "adaptation": "内容和时间点绑定本期口播：复制场景和它 import 的小件到本期工程，按本期口播改文字、素材和 cue，再出帧检查。",
+      "limitations": [
+        "个人媒体由使用者自备。",
+        "绑定本期口播：文字、素材、时间点（cue）都是本期的，换内容属于“场景级定制”（复制场景与它 import 的小件，按新口播改文字/素材/cue），不能只换 props。",
+        "时长 17.67 秒（成片原长，不是 5 秒标准件）；预览为成片片段 1080p30，带本期字幕条。",
+        "回收时记录：冲顶用了红色，DESIGN 不允许新加红色，沉淀时改黑/紫",
+        "需换的素材：场景用到 9 个 staticFile（截图/录屏/Logo/字体/音效），清单见 source/STATIC-ASSETS.txt，素材未随包复制。",
+        "参数化方向（未做）：layers[]、meterLabel、parallelCount、cues",
+        "沉淀方式（回收判断）：需参数化后沉淀；最接近库组件：T13a StackLayers（叠层）、T14a2 A/B；缺“拆层 + 资源条跟着涨”",
+        "预览音轨取自该期不含 BGM 的混音（口播 + 本期音效），未带私人 BGM。",
+        "颜色已按规则改过：内存冲顶时的红条与红色“内存”字→墨；终端并发小窗里的绿色 “✓ task step done” 行→白。 源码与预览一致：在该期工程克隆（即 _episodes/117，改色后的那份）里改同样的颜色字面量后只重渲本段帧区间（构图、动作、时间未动），并排对比见 color-compare.jpg。右上 FredTalk AI 角标为频道品牌标，保留。 改动文件：components/s08-bkit.tsx、components/s12-Stage.tsx、components/shared.tsx。",
+        "Import ZIP, then run prepare_assets.py to restore deduplicated package assets before rendering."
+      ],
+      "timingCheck": null,
+      "styleVariants": [],
+      "retainedStyleVariants": [],
+      "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+      "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+    },
+    {
+      "id": "fred-native-t05d",
+      "label": "T05d",
+      "title": "工具并排：逐项比较，胜出格翻黑",
+      "via": "data",
+      "useIds": [
+        "explain",
+        "data"
+      ],
+      "inputObjects": [
+        "两个工具 Logo",
+        "比较维度"
+      ],
+      "sourceAction": "工具并排：逐项比较，胜出格翻黑",
+      "nativeSeconds": 5.0,
+      "adaptation": "只通过 props 换文字、素材、数量；新内容先出静帧检查容量与可读性。",
+      "limitations": [
+        "源码包保留真实实现、kit、字体与动作音效；人物素材、实际录屏与每期原片由使用者自备。",
+        "新文字、数量、媒体与口播时码需检查容量、可读性和动态。"
+      ],
+      "timingCheck": null,
+      "styleVariants": [
+        {
+          "id": "component:fred-native-t05d",
+          "variantId": "v3:fred:component:fred-native-t05d:16:9",
+          "aspect": "16:9",
+          "library": "fred",
+          "group": "fred",
+          "designTier": "shared-base-theme-adaptation-retains-original-composition",
+          "qa": "still-rendered",
+          "projectRoot": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project",
+          "note": "V3: actual current source; use real project inputs, semantic timing, true native aspect, visually audit. Still proof is not whole motion validation.",
+          "entry": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/index.tsx",
+          "entrySha256": "9d15e6595fea9fb86bb4d2b0a5ff8a4739af892fcf3c9ba9f492c8dc243ae122",
+          "composition": "P2-T05d-ToolFaceOff",
+          "mediaPolicy": "requires-user-media-or-override",
+          "sourceOriginal": [
+            ".artifacts/member-components/fred-native-16-20261012/fred-native-16-20261012/src/components/T05d-ToolFaceOff.tsx",
+            ".artifacts/member-components/fred-native-16-20261012/fred-native-16-20261012/src/kit/theme.ts",
+            ".artifacts/member-components/fred-native-16-20261012/fred-native-16-20261012/src/kit/ui.tsx",
+            ".artifacts/member-components/fred-native-16-20261012/fred-native-16-20261012/src/registry.ts"
+          ],
+          "title": "工具并排：逐项比较，胜出格翻黑",
+          "designChange": null,
+          "syntheticFixture": true,
+          "sourceFile": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-native-16-20261012/components/T05d-ToolFaceOff.tsx",
+          "sourceFileSha256": "81ae8e0fbb475363f58cef14611e2bd46387eedbecb9ac9a6464e4f499b496d1",
+          "still": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/base-v3-stills/P2-T05d-ToolFaceOff.png",
+          "stillSha256": "4f904aeb2f675ffebf6e7c14457a29432d5dfcac05b6b3d5aa721448897e5b85",
+          "sourceDependencies": [
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/editorial-v3.tsx",
+              "sha256": "f2552a8128f4bebcc1c445e2cfbe93b55ec20a4e959f524b47ccad937a9f2f92"
+            },
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-native-16-20261012/kit/theme.ts",
+              "sha256": "9e12de005af1b61cbcd7c56a2d568f8ef1f65230b3aeaf7f2eedf1cce5d4a1e6"
+            },
+            {
+              "path": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-editorial-language-v3-20261225/fred/project/src/packs/fred-native-16-20261012/kit/ui.tsx",
+              "sha256": "4604f7c938d0ef10a30c39e0d2093deb47e20f543ac0e2d6823ff25973a5d44a"
+            }
+          ]
+        }
+      ],
+      "retainedStyleVariants": [
+        {
+          "id": "component:fred-native-t05d",
+          "variantId": "fred:P2-T05d-ToolFaceOff",
+          "aspect": "16:9",
+          "library": "fred",
+          "qa": "media-fixture-rendered",
+          "composition": "P2-T05d-ToolFaceOff",
+          "projectRoot": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project",
+          "mediaPolicy": "requires-user-media-or-override",
+          "sourceOriginal": [
+            ".artifacts/member-components/fred-native-16-20261012/fred-native-16-20261012/src/components/T05d-ToolFaceOff.tsx",
+            ".artifacts/member-components/fred-native-16-20261012/fred-native-16-20261012/src/kit/theme.ts",
+            ".artifacts/member-components/fred-native-16-20261012/fred-native-16-20261012/src/kit/ui.tsx",
+            ".artifacts/member-components/fred-native-16-20261012/fred-native-16-20261012/src/registry.ts"
+          ],
+          "entry": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project/src/index.tsx",
+          "entrySha256": "9d15e6595fea9fb86bb4d2b0a5ff8a4739af892fcf3c9ba9f492c8dc243ae122",
+          "sourceFile": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/project/src/packs/fred-native-16-20261012/components/T05d-ToolFaceOff.tsx",
+          "sourceFileSha256": "81ae8e0fbb475363f58cef14611e2bd46387eedbecb9ac9a6464e4f499b496d1",
+          "note": "Use original semantic source/receipt as reference; variant packaging, real project media, native timing and full actual scene review required.",
+          "mp4": "/Volumes/macwork/Skills:Agent/不错的开源项目/FredTalk/.artifacts/doral-precision-editorial-20261225/fred-variants/synthetic-media-motion-batch/P2-T05d-ToolFaceOff.mp4",
+          "mp4Sha256": "bc34b9257b88eb812a108fa4e1c320c5526bf08f6443875ca7a683335ce27513"
+        }
+      ],
+      "retainedStyleIndexSha256": "003fc21b6dade9b075a3a0ac31c36b38a2d73dbd19e875c1b29a58839bd7a895",
+      "styleSelectionNote": "成熟原动作优先比较；V3仅为可选外观候选，不为统一风格重做已成立动作。"
+    }
+  ],
+  "notice": "这是当前本机候选，不是已选效果。查看具体原画面，并验证素材和完整时序。"
+}

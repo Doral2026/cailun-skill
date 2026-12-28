@@ -8,11 +8,19 @@
 
 [中文](./README.md) · [English](./README.en.md)
 
+## 为什么放在本地挂着跑？（大幅减少 AI Token 消耗）
+
+把整批视频直接丢给 AI，是最消耗 Token 的做法——大模型读视频需要同时消化大量画面帧和长音频，几十小时的课传上去，Token 额度很快就被吃光。
+
+但读视频里最耗资源的环节（语音转写、抽帧去重、过滤遮挡、时间轴对齐、原话与配图拼接），**完全不需要大模型来做，直接挂在自己电脑本地就能自动跑完，不花一分 AI Token**。
+
+蔡伦.skill 把这些重活全部留在本地执行：本地先砍掉约 90% 的静态重复画面并转好逐字稿，**只在最后把极少数真正发生变化的板书/PPT 帧和精简文本交给 AI 做识字与要点提炼**，用极低的 Token 消耗拿到完整带图讲义。
+
 ## 看效果
 
 - **输入**：一个装满线下分享课录屏或系列网课的本地文件夹（支持 `.mp4` / `.mov` / `.mkv` / `.ts` 等格式及多层子目录），对 Agent 说一句：「把这些课浓缩成能快速看完的文档」。
-- **传统做法**：只转语音，老师写在黑板和 PPT 上的框架、公式、案例全丢；逐帧识字，几十小时视频跑完耗时极长、成本失控；输出纯 `.md` 或 `.txt`，普通人双击根本看不到配图。
-- **蔡伦产出**：自动砍掉 90% 静态重复画面和老师走动遮挡帧，只对黑板/PPT 真正发生变化的清晰帧识字，将画面原文、关键帧原图与老师逐字原话按时间戳严丝合缝对齐，产出**离线带图 HTML 电子书 + Markdown 讲义**（点击黑板原图放大看小字、支持全文搜索与打印 PDF；多集自动汇总 `00_全课速通总览.html`）。
+- **传统做法**：把视频直接丢给 AI，Token 消耗极高、额度瞬间见底；只转语音，老师写在黑板和 PPT 上的框架、公式、案例全丢；逐帧识字，几十小时视频跑完耗时极长、成本失控；输出纯 `.md` 或 `.txt`，普通人双击根本看不到配图。
+- **蔡伦产出**：本地挂着跑完转写与去重，自动砍掉 90% 静态重复画面和老师走动遮挡帧，只对黑板/PPT 真正发生变化的清晰帧识字，将画面原文、关键帧原图与老师逐字原话按时间戳严丝合缝对齐，产出**离线带图 HTML 电子书 + Markdown 讲义**（点击黑板原图放大看小字、支持全文搜索与打印 PDF；多集自动汇总 `00_全课速通总览.html`）。
 
 这不是简单的语音转文字，也不是走马观花的视频摘要。它把“声音里讲的”和“黑板上写的”重新缝合成一本双击就能读完的书。
 
@@ -56,6 +64,23 @@
 蔡伦.skill 把几十小时视频课压成十分钟能看完的文档。
 
 MIT License · Crafted by Doral（多乐）
+
+## 🧰 更多顺手工具（Doral 出品）
+## 🧰 More handy tools (by Doral)
+
+| Repo | What it does |
+|---|---|
+| [Doral-pdf-to-pptx](https://github.com/Doral2026/Doral-pdf-to-pptx) | Turn NotebookLM-style AI slide PDFs into fully editable PPTX |
+| [Doral-slides](https://github.com/Doral2026/Doral-slides) | One prompt → fully editable .pptx deck (python-pptx) |
+| [Doral-plain-voice](https://github.com/Doral2026/Doral-plain-voice) | Strip AI tone, rewrite like a human (Chinese & English) |
+| [Doral-art-poster](https://github.com/Doral2026/Doral-art-poster) | 22 tested art-poster prompt styles, auto-routed |
+| [cailun-skill](https://github.com/Doral2026/cailun-skill) | Distill course videos into searchable notes & docs |
+| [paoding-skill](https://github.com/Doral2026/paoding-skill) | Distill messy folders & docs into SOP skills |
+| [Doral-Addictive-Storytelling](https://github.com/Doral2026/Doral-Addictive-Storytelling) | Audit & rewrite short-video scripts |
+| [Doral-ai-daily-gzh](https://github.com/Doral2026/Doral-ai-daily-gzh) | AI news → WeChat article, automated pipeline |
+| [Doral-colab-model-suite](https://github.com/Doral2026/Doral-colab-model-suite) | WAV2LIP & IndexTTS suites on Google Colab |
+
+> 全套索引见 [doral.asia](https://doral.asia) · 官网首页 [github.com/Doral2026](https://github.com/Doral2026)
 
 ## 关于作者
 
